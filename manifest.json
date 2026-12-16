@@ -1,0 +1,26 @@
+{
+  "feedVersion": 1,
+  "ruleSetVersion": "2026-12-16T12:06:39+08:00",
+  "publishedAt": "2026-12-16T12:06:39+08:00",
+  "minAppSchemaVersion": 1,
+  "rules": {
+    "path": "rules-20261216-120639.json",
+    "sha256": "30e414329f532a26b65181ed7a61096ded54c4ccf0e120f2b960a14717b3d68c",
+    "bytes": 188452
+  },
+  "summary": {
+    "cards": 7,
+    "changes": [
+      "新增卡片：富邦J卡",
+      "新增卡片：聯邦吉鶴卡",
+      "新增卡片：永豐現金回饋JCB卡",
+      "新增卡片：永豐 MITSUI OUTLET PARK 聯名卡",
+      "新增卡片：永豐幣倍卡",
+      "新增卡片：玉山 Unicard",
+      "新增卡片：玉山熊本熊卡",
+      "店家：新增 64",
+      "店家清單：新增 5"
+    ],
+    "pendingConfirmation": 8
+  }
+}

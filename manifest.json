@@ -1,12 +1,12 @@
 {
   "feedVersion": 1,
-  "ruleSetVersion": "2026-12-16T12:06:39+08:00",
-  "publishedAt": "2026-12-16T12:06:39+08:00",
+  "ruleSetVersion": "2026-12-16T12:06:36+08:00",
+  "publishedAt": "2026-12-16T14:33:03+08:00",
   "minAppSchemaVersion": 1,
   "rules": {
-    "path": "rules-20261216-120639.json",
-    "sha256": "30e414329f532a26b65181ed7a61096ded54c4ccf0e120f2b960a14717b3d68c",
-    "bytes": 188452
+    "path": "rules.json",
+    "sha256": "11299a3663cde3d8116ed2c72c499e67158bd0a5be86a7f065685c24a6b1d8f6",
+    "bytes": 188457
   },
   "summary": {
     "cards": 7,

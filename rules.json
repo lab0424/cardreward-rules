@@ -8,7 +8,7 @@
       },
       "id": "fubon-j",
       "issuer": "台北富邦銀行",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-22",
       "layers": [
         {
           "eligibility": {
@@ -251,7 +251,7 @@
           "id": "fubon-transit-topup-7",
           "kind": "percentage",
           "name": "Apple Pay 日本交通卡儲值加碼 7%（上限 200 元）",
-          "notes": "陷阱：官網只寫「加碼上限200元/戶」「每戶加碼上限200元」，沒寫是每季還是整個活動；登錄、名額、回饋都是每季，但條文沒有「每季」兩字（對照實體加碼明寫「每季每戶加碼上限1,000元」），所以採最保守讀法：整個活動期間（2026/4/1–12/31）加碼合計 200 元，這個期間是保守假設（待確認）。200 元 ÷ 7% ≈ 儲值新台幣 2,857 元就到頂，之後的儲值只剩基本 3%。陷阱：單筆要滿新台幣 2,000 元（約 1 萬日圓上下，依匯率），小額儲值完全沒有加碼。陷阱：只認 iPhone 錢包內的交通卡用 Apple Pay 綁 J 卡儲值（「並以Apple Pay綁定富邦J卡支付儲值金之金額始符合活動資格」）；售票機、實體卡儲值不算。陷阱：每季都要重新登錄（每月 18 日 16:00 開放，每月限量 10,000 名，額滿無法補登）；2026 第 4 季最後一次開放是 2026/12/18 16:00。陷阱：消費日以台灣時間計，且要在季末次月 15 日前請款入帳（第 4 季：2027/1/15）。Stacks on the base 3% (「10%回饋=基本權益最高3%+本活動加碼7%」). Bonus is paid per quarter as 刷卡金.",
+          "notes": "陷阱：銀行沒有寫明加碼上限 200 元的期間（官網只寫「加碼上限200元/戶」「每戶加碼上限200元」；登錄、名額、回饋都是每季，但條文沒有「每季」兩字，對照同頁實體加碼明寫「每季每戶加碼上限1,000元」），App 以對持卡人最保守的整個活動期間（2026/4/1–12/31）加碼合計 200 元計算。200 元 ÷ 7% ≈ 儲值新台幣 2,857 元就到頂，之後的儲值只剩基本 3%。陷阱：單筆要滿新台幣 2,000 元（約 1 萬日圓上下，依匯率），小額儲值完全沒有加碼。陷阱：只認 iPhone 錢包內的交通卡用 Apple Pay 綁 J 卡儲值（「並以Apple Pay綁定富邦J卡支付儲值金之金額始符合活動資格」）；售票機、實體卡儲值不算。陷阱：每季都要重新登錄（每月 18 日 16:00 開放，每月限量 10,000 名，額滿無法補登）；2026 第 4 季最後一次開放是 2026/12/18 16:00。陷阱：消費日以台灣時間計，且要在季末次月 15 日前請款入帳（第 4 季：2027/1/15）。Stacks on the base 3% (「10%回饋=基本權益最高3%+本活動加碼7%」). Bonus is paid per quarter as 刷卡金.",
           "paymentHint": "只有 iPhone 錢包內的 Suica／PASMO／ICOCA、用 Apple Pay 綁 J 卡儲值才算；單筆滿新台幣 2,000 元並先登錄，加碼最多 200 元",
           "period": {
             "dateBasis": "transactionDate",
@@ -270,7 +270,7 @@
             "scope": "perQuarter",
             "url": "https://ebankcld.taipeifubon.com.tw/start/FubonPlus?taskId=NCCAG005"
           },
-          "verification": "pendingConfirmation",
+          "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2026-12-31",
@@ -280,7 +280,7 @@
       ],
       "name": "富邦J卡",
       "network": "JCB",
-      "notes": "【把關重點】(1) 官網所有回饋活動都只到 2026/12/31，2027 年條款還沒公布（頁面上的 2027 日期只有請款期限 2027/1/15 和環球影城兌換活動到 2027/7/31），2027/1/1 起的消費目前沒有任何規則可算。(2) 基本 3% 要有富邦帳戶自扣或電子帳單，否則 0.5%。(3) 實體加碼 3%、交通卡加碼 7% 都要每季登錄、有名額。(4) 交通卡加碼上限 200 元的期間官網沒寫，以整個活動期間 200 元保守估算。(5) 國外交易手續費：官方只寫「加計本行應向各該國際組織給付之手續費（各國際組織收取費率係依該組織規定，調整亦同），及發卡機構以交易金額百分之0.5計算之國外交易服務費後結付」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這個數字是保守假設。Network JCB: the product page lists the JCB airport transfer benefit for the J card (「刷J卡…以JCB官網公告為準」). Rounding: J Cash 「現金回饋金額未足1元採無條件捨去計算至整數」 per statement; J Points per transaction; rates are the same for both variants. Read 2026-12-16 from the official product page (full HTML text), the fee schedule PDF and the cardholder handbook PDF.",
+      "notes": "【把關重點】(1) 官網所有回饋活動都只到 2026/12/31，2027 年條款還沒公布（頁面上的 2027 日期只有請款期限 2027/1/15 和環球影城兌換活動到 2027/7/31），2027/1/1 起的消費目前沒有任何規則可算。(2) 基本 3% 要有富邦帳戶自扣或電子帳單，否則 0.5%。(3) 實體加碼 3%、交通卡加碼 7% 都要每季登錄、有名額。(4) 陷阱：銀行沒有寫明日本交通卡加碼上限 200 元是每季還是整個活動（條文只寫「加碼上限200元/戶」「每戶加碼上限200元」，同頁實體加碼則明寫「每季每戶加碼上限1,000元」），App 以對持卡人最保守的整個活動期間（2026/4/1–12/31）合計 200 元計算。(5) 陷阱：銀行沒有寫明國際組織收取的費率與國外交易手續費合計（信用卡約定條款第十六條、信用卡主要費用說明、會員權益手冊都只寫加計國際組織手續費「各國際組織收取費率係依該組織規定，調整亦同」及 0.5% 國外交易服務費），App 以對持卡人最保守的常見較高合計 1.5%（0.5% + 國際組織 1%）計算。Network JCB: the product page lists the JCB airport transfer benefit for the J card (「刷J卡…以JCB官網公告為準」). Rounding: J Cash 「現金回饋金額未足1元採無條件捨去計算至整數」 per statement; J Points per transaction; rates are the same for both variants. Read 2026-12-16 from the official product page (full HTML text), the fee schedule PDF and the cardholder handbook PDF. Re-checked 2026-12-22: the card agreement (第十六條, which points to the website), the 法定揭露 fee list (its credit card entry is the same fee schedule PDF), the handbook and other Fubon card pages state no organisation rate; the transit campaign has no terms beyond the product page.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -307,6 +307,11 @@
           "retrievedAt": "2026-12-16T10:30:00+08:00",
           "title": "富邦信用卡會員權益手冊（115年7月版）",
           "url": "https://www.fubon.com/banking/document/personal/credit_card/TW/card_rights_02.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T11:55:00+08:00",
+          "title": "台北富邦銀行 信用卡約定條款（第十六條 國外交易授權結匯）",
+          "url": "https://www.fubon.com/banking/document/personal/credit_card/TW/creditcard_provision.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -321,7 +326,7 @@
           "scope": "always"
         }
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -331,13 +336,15 @@
       },
       "id": "ubot-jihe",
       "issuer": "聯邦銀行",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-22",
       "layers": [
         {
           "eligibility": {
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
               ]
             },
             "originalCurrencies": [
@@ -367,12 +374,22 @@
               "field": "window.end",
               "quote": "活動期間：115/7/1-115/12/31",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "jihe-jpy-2_5",
           "kind": "percentage",
           "name": "日幣消費 2.5%",
-          "notes": "陷阱：認的是帳單幣別為日幣；在日本結帳若選新台幣（DCC），就不是日幣請款，拿不到 2.5%。陷阱：交通卡儲值不是一般消費，不給 2.5%。陷阱：以入帳日計月，12 月底的消費若 2027/1 才入帳，可能不在這檔活動期間內。 No cap. The test is the billing currency: general spending billed in JPY, whatever the country or channel. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). Transit card top-ups are not general spending (「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」). Apple Pay is included because the bank presents the mobile-payment bonus as an addition to this 2.5% (「日幣消費2.5%(無上限)+行動支付(Google Pay/Apple Pay)最高加碼2.5%」); QUICPay is not mentioned for this layer and is left out. The window is the period printed on the 2026 H2 campaign page; the card detail page lists 日幣消費 2.5% under 一般消費回饋無上限 without a date, and no 2027 page exists yet.",
+          "notes": "陷阱：認的是帳單幣別為日幣；在日本結帳若選新台幣（DCC），就不是日幣請款，拿不到 2.5%。陷阱：交通卡儲值不是一般消費，不給 2.5%。陷阱：聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」，依商店行業代碼（MCC）判斷、沒有限定台灣，所以日本 7-Eleven／全家／LAWSON 與速食店（麥當勞、松屋、すき家等）都不給 2.5%；停車場也不算，但 App 沒有停車場名單，請自行扣除。陷阱：以入帳日計月，12 月底的消費若 2027/1 才入帳，可能不在這檔活動期間內。 No cap. The test is the billing currency: general spending billed in JPY, whatever the country or channel. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). Transit card top-ups are not general spending (「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」). Apple Pay is included because the bank presents the mobile-payment bonus as an addition to this 2.5% (「日幣消費2.5%(無上限)+行動支付(Google Pay/Apple Pay)最高加碼2.5%」); QUICPay is not mentioned for this layer and is left out. The window is the period printed on the 2026 H2 campaign page; the card detail page lists 日幣消費 2.5% under 一般消費回饋無上限 without a date, and no 2027 page exists yet. General spending follows UBOT's 一般消費定義 (source 5), which the campaign terms incorporate (「上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。」) and which applies to the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」) by MCC (「註2：消費類別依商店請款時提供予本行之行業代碼(MCC CODE)進行判斷認列」); convenience stores and fast-food restaurants are excluded via merchant sets, parking cannot be listed.",
           "paymentHint": "以日幣結帳（不要選台幣 DCC）",
           "period": {
             "dateBasis": "postingDate",
@@ -389,8 +406,27 @@
         {
           "eligibility": {
             "excludeOriginalCurrencies": [
-              "JPY"
+              "JPY",
+              "TWD",
+              "EUR",
+              "GBP",
+              "CHF",
+              "SEK",
+              "DKK",
+              "NOK",
+              "ISK",
+              "PLN",
+              "CZK",
+              "HUF",
+              "RON",
+              "BGN"
             ],
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
+              ]
+            },
             "paymentMethods": [
               "physicalCard",
               "online"
@@ -414,12 +450,27 @@
               "field": "window.end",
               "quote": "活動期間：115/7/1-115/12/31",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.excludeOriginalCurrencies",
+              "quote": "國外一般消費1%回饋：凡信用卡帳單「消費地金額及幣別」以外幣(不含日幣)請款之一般消費即享國外消費1%回饋，回饋無上限。",
+              "sourceIndex": 0
             }
           ],
           "id": "jihe-foreign-1",
           "kind": "percentage",
           "name": "國外消費（非日幣）1%",
-          "notes": "No cap. General spending billed in a foreign currency other than JPY. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). The bank's text does not mention Apple Pay or QUICPay for this layer, so they are left out of paymentMethods.",
+          "notes": "陷阱：認的是帳單「消費地金額及幣別」為外幣（不含日幣）；在國外選台幣結帳（DCC）不算。陷阱：聯邦的一般消費定義排除便利超商、速食店、停車場（依 MCC、沒有限定台灣），這些店不給 1%。陷阱：「部分歐洲地區國家實體商店交易不列入計算」（歐盟、英國、冰島、列支敦斯登、挪威等），App 分不出歐洲的實體店與網站，以對持卡人最保守的算法計算：歐元、英鎊、瑞士法郎與北歐、東歐等歐洲貨幣的消費一律不估 1%。 No cap. General spending billed in a foreign currency other than JPY. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). The bank's text does not mention Apple Pay or QUICPay for this layer, so they are left out of paymentMethods. TWD is excluded because the reward needs billing in a foreign currency (「以外幣(不含日幣)請款」). European physical stores are excluded by the bank (「上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。」); the model cannot tell European shops from websites, so purchases in European currencies (EUR, GBP, CHF, SEK, DKK, NOK, ISK, PLN, CZK, HUF, RON, BGN) are left out entirely (conservative; online purchases in those currencies would in fact count).",
           "paymentHint": "實體卡最保險",
           "period": {
             "dateBasis": "postingDate",
@@ -444,7 +495,9 @@
             ],
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
               ]
             },
             "minSpendPerTransaction": {
@@ -483,12 +536,22 @@
               "field": "window.end",
               "quote": "活動期間115/7/1-115/12/31，自完成登錄起活動期間於日本實體商店(不含網路交易、交通類交易)使用聯邦吉鶴卡綁定Google Pay/Apple Pay單筆感應支付換算台幣100元含以上,享活動加碼1.5%回饋(每月歸戶回饋上限600元)。",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "jihe-mobile-1_5",
           "kind": "percentage",
           "name": "日本實體店 Apple Pay 登錄加碼 1.5%",
-          "notes": "陷阱：官網明寫「此活動不適用QUICPay交易」。在日本用 Apple Pay，店員若按 QUICPay（或你說「クイックペイで」）就不算；要說「タッチ決済／JCBコンタクトレス」走 NFC 感應。陷阱：要先登錄（一次即可），登錄前的月份不回溯：當月才登錄，之前月份的消費不補。陷阱：每月回饋上限 600 元（約當月新台幣 40,000 元）。陷阱：只算日本實體商店的感應交易，網路交易、交通類交易（車票、交通卡儲值）不算；單筆入帳金額要滿新台幣 100 元。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之消費」），12 月底的消費若 2027/1 才入帳，可能不在活動期間內。 Stacks on the JPY 2.5%. Cap 600 TWD of bonus per household per month. Only contactless payments with the card in Apple Pay / Google Pay; the bank states 「此活動不適用QUICPay交易」, so an Apple Pay payment that the terminal routes through QUICPay does not count. Japan physical stores only, excluding online and transport transactions (「不含網路交易、交通類交易」; the transit top-up set is excluded here, other transport merchants such as railway tickets are also excluded by the bank but cannot be listed). Each transaction must be at least 100 TWD as posted. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). The bank's examples describe the month by spending dates (115/7/1-115/7/31) while the common notes say posted spending; posting date is used.",
+          "notes": "陷阱：銀行沒有寫明這項加碼是否也套用一般消費定義（排除便利超商、速食店），App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 與速食店不估這項加碼。陷阱：官網明寫「此活動不適用QUICPay交易」。在日本用 Apple Pay，店員若按 QUICPay（或你說「クイックペイで」）就不算；要說「タッチ決済／JCBコンタクトレス」走 NFC 感應。陷阱：要先登錄（一次即可），登錄前的月份不回溯：當月才登錄，之前月份的消費不補。陷阱：每月回饋上限 600 元（約當月新台幣 40,000 元）。陷阱：只算日本實體商店的感應交易，網路交易、交通類交易（車票、交通卡儲值）不算；單筆入帳金額要滿新台幣 100 元。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之消費」），12 月底的消費若 2027/1 才入帳，可能不在活動期間內。 Stacks on the JPY 2.5%. Cap 600 TWD of bonus per household per month. Only contactless payments with the card in Apple Pay / Google Pay; the bank states 「此活動不適用QUICPay交易」, so an Apple Pay payment that the terminal routes through QUICPay does not count. Japan physical stores only, excluding online and transport transactions (「不含網路交易、交通類交易」; the transit top-up set is excluded here, other transport merchants such as railway tickets are also excluded by the bank but cannot be listed). Each transaction must be at least 100 TWD as posted. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). The bank's examples describe the month by spending dates (115/7/1-115/7/31) while the common notes say posted spending; posting date is used. The bonus terms do not say whether UBOT's 一般消費定義 applies; the definition covers the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」), so convenience stores and fast-food restaurants are conservatively excluded.",
           "paymentHint": "Apple Pay 要走 NFC 感應（JCB Contactless），走 QUICPay 不算；先登錄",
           "period": {
             "dateBasis": "postingDate",
@@ -520,7 +583,9 @@
             ],
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
               ]
             },
             "minSpendPerTransaction": {
@@ -565,12 +630,22 @@
               "field": "window.end",
               "quote": "活動期間115/7/1-115/12/31，前月聯邦銀行信用卡帳單金額(帳單應繳總額)滿3萬元含以上，當月於日本實體商店(不含網路交易、交通類交易)使用聯邦吉鶴卡綁定Google Pay/Apple Pay單筆感應支付換算台幣100元含以上,享活動加碼1%回饋(每月歸戶回饋上限200元)。",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "jihe-mobile-bill-1",
           "kind": "percentage",
           "name": "日本實體店 Apple Pay 前月帳單滿 3 萬加碼 1%",
-          "notes": "陷阱：官網明寫「此活動不適用QUICPay交易」。在日本用 Apple Pay，店員若按 QUICPay（或你說「クイックペイで」）就不算；要說「タッチ決済／JCBコンタクトレス」走 NFC 感應。陷阱：要前一個月的聯邦信用卡帳單應繳總額滿 3 萬元才有，每月上限 200 元。陷阱：只算日本實體商店的感應交易，網路交易、交通類交易（車票、交通卡儲值）不算；單筆入帳金額要滿新台幣 100 元。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之消費」），12 月底的消費若 2027/1 才入帳，可能不在活動期間內。 No registration. Needs the previous month's UBOT card statement total (帳單應繳總額) of 30,000 TWD or more (user condition, asked each month). Own cap 200 TWD per month, separate from the 1.5% layer's 600 (「除原始活動加碼1%回饋(每月歸戶回饋上限200元)，再享登錄活動加碼1.5%回饋(每月歸戶回饋上限600元)」). Only contactless payments with the card in Apple Pay / Google Pay; the bank states 「此活動不適用QUICPay交易」, so an Apple Pay payment that the terminal routes through QUICPay does not count. Japan physical stores only, excluding online and transport transactions (「不含網路交易、交通類交易」; the transit top-up set is excluded here, other transport merchants such as railway tickets are also excluded by the bank but cannot be listed). Each transaction must be at least 100 TWD as posted. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). ",
+          "notes": "陷阱：銀行沒有寫明這項加碼是否也套用一般消費定義（排除便利超商、速食店），App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 與速食店不估這項加碼。陷阱：官網明寫「此活動不適用QUICPay交易」。在日本用 Apple Pay，店員若按 QUICPay（或你說「クイックペイで」）就不算；要說「タッチ決済／JCBコンタクトレス」走 NFC 感應。陷阱：要前一個月的聯邦信用卡帳單應繳總額滿 3 萬元才有，每月上限 200 元。陷阱：只算日本實體商店的感應交易，網路交易、交通類交易（車票、交通卡儲值）不算；單筆入帳金額要滿新台幣 100 元。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之消費」），12 月底的消費若 2027/1 才入帳，可能不在活動期間內。 No registration. Needs the previous month's UBOT card statement total (帳單應繳總額) of 30,000 TWD or more (user condition, asked each month). Own cap 200 TWD per month, separate from the 1.5% layer's 600 (「除原始活動加碼1%回饋(每月歸戶回饋上限200元)，再享登錄活動加碼1.5%回饋(每月歸戶回饋上限600元)」). Only contactless payments with the card in Apple Pay / Google Pay; the bank states 「此活動不適用QUICPay交易」, so an Apple Pay payment that the terminal routes through QUICPay does not count. Japan physical stores only, excluding online and transport transactions (「不含網路交易、交通類交易」; the transit top-up set is excluded here, other transport merchants such as railway tickets are also excluded by the bank but cannot be listed). Each transaction must be at least 100 TWD as posted. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入).  The bonus terms do not say whether UBOT's 一般消費定義 applies; the definition covers the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」), so convenience stores and fast-food restaurants are conservatively excluded.",
           "paymentHint": "Apple Pay 要走 NFC 感應（JCB Contactless），走 QUICPay 不算",
           "period": {
             "dateBasis": "postingDate",
@@ -655,7 +730,9 @@
             ],
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
               ]
             },
             "paymentMethods": [
@@ -691,12 +768,22 @@
               "field": "window.end",
               "quote": "活動期間115/7/1-115/12/31，新戶於活動期間申辦且核卡，並於日本實體商店交易，享新戶活動加碼3%回饋(活動期間歸戶回饋上限600元)。",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "jihe-newcustomer-3",
           "kind": "percentage",
           "name": "新戶日本實體消費加碼 3%",
-          "notes": "陷阱：只有 2026/7/1–12/31 申辦且核卡的新戶（核卡前 6 個月沒有任何聯邦信用卡）才有；上限是整個活動期間合計 600 元；網路、交通類交易不算。 Only for new customers who applied and were approved within the campaign (「新戶定義：核卡前6個月內未曾持有任一聯邦信用卡者」) (user condition). Cap 600 TWD for the whole campaign. Japan physical stores, excluding online and transport transactions (「日本實體商店係指於日本當地商店之消費，排除網路、交通類交易」). Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). The bank's text does not mention Apple Pay or QUICPay, so they are left out of paymentMethods.",
+          "notes": "陷阱：銀行沒有寫明這項加碼是否也套用一般消費定義（排除便利超商、速食店），App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 與速食店不估這項加碼。陷阱：只有 2026/7/1–12/31 申辦且核卡的新戶（核卡前 6 個月沒有任何聯邦信用卡）才有；上限是整個活動期間合計 600 元；網路、交通類交易不算。 Only for new customers who applied and were approved within the campaign (「新戶定義：核卡前6個月內未曾持有任一聯邦信用卡者」) (user condition). Cap 600 TWD for the whole campaign. Japan physical stores, excluding online and transport transactions (「日本實體商店係指於日本當地商店之消費，排除網路、交通類交易」). Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). The bank's text does not mention Apple Pay or QUICPay, so they are left out of paymentMethods. The bonus terms do not say whether UBOT's 一般消費定義 applies; the definition covers the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」), so convenience stores and fast-food restaurants are conservatively excluded.",
           "paymentHint": "官網沒寫 Apple Pay 算不算，用實體卡最保險",
           "period": {
             "dateBasis": "postingDate",
@@ -747,8 +834,8 @@
           "id": "jihe-transit-topup-1_5",
           "kind": "percentage",
           "name": "日本三大交通卡儲值 1.5%",
-          "notes": "陷阱：官網只寫「使用聯邦吉鶴卡日幣儲值SUICA、ICOCA 、PASMO」，整頁和常見問題都沒寫支付方式，也沒寫在 iPhone 錢包用 Apple Pay 儲值算不算；保守視為不算，所以只列實體卡，這是保守假設（待確認）。用 Apple Pay 儲值的金額在估算中不會有這 1.5%。陷阱：交通卡儲值不是一般消費，拿不到日幣 2.5%（「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」），也不算行動支付加碼（交通類交易排除），所以儲值最多只有 1.5%，沒登錄就是 0。陷阱：每個月都要重新登錄，每月 15 日 10:00 才開放、限量 10,000 名，當月消費要當月登錄，不能回溯；12 月登錄時段是 2026/12/15 10:00–12/31 23:59。陷阱：帳單明細要顯示銀行認定的交易名稱，否則不算；商店要在次月 10 日前請款。No cap is stated. By transaction date (「交易日以帳單所載之『消費日』為準」).",
-          "paymentHint": "官網沒寫 Apple Pay 錢包內儲值算不算；要當月先登錄，且儲值拿不到日幣 2.5%",
+          "notes": "陷阱：銀行沒有寫明在 iPhone 錢包用 Apple Pay（或在交通卡 App 綁卡）儲值算不算，App 以對持卡人最保守的算法計算：只有實體卡儲值估 1.5%，Apple Pay 與 App 內儲值都不估（官網只寫「使用聯邦吉鶴卡日幣儲值SUICA、ICOCA 、PASMO」，活動注意事項、常見問題與登錄頁都沒寫支付方式，2026-12-22 再查一次仍然沒有）。陷阱：交通卡儲值不是一般消費，拿不到日幣 2.5%（「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」），也不算行動支付加碼（交通類交易排除），所以儲值最多只有 1.5%，沒登錄就是 0。陷阱：每個月都要重新登錄，每月 15 日 10:00 才開放、限量 10,000 名，當月消費要當月登錄，不能回溯；12 月登錄時段是 2026/12/15 10:00–12/31 23:59。陷阱：帳單明細要顯示銀行認定的交易名稱，否則不算；商店要在次月 10 日前請款。No cap is stated. By transaction date (「交易日以帳單所載之『消費日』為準」). Payment method: the terms, the FAQ and the registration page never name one; final conservative rule = physical card only (Apple Pay in Wallet and in-app card top-ups are not estimated).",
+          "paymentHint": "官網沒寫 Apple Pay 錢包內儲值算不算，App 只估實體卡；要當月先登錄，且儲值拿不到日幣 2.5%",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
@@ -769,7 +856,7 @@
             "scope": "perMonth",
             "url": "https://cardweb.ubot.com.tw/register_extra"
           },
-          "verification": "pendingConfirmation",
+          "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2026-12-31",
@@ -779,7 +866,7 @@
       ],
       "name": "聯邦吉鶴卡",
       "network": "JCB",
-      "notes": "【把關重點】(1) 所有日本活動都只到 2026/12/31（115/12/31），2027 年條款還沒公布（activity.ubot.com.tw/2027JiHoCard/ 是 404，2026 頁面也沒有延長公告），2027/1/1 起的消費目前沒有規則可算。(2) Apple Pay 加碼不適用 QUICPay。(3) 熱門商店、新戶加碼的 600 元是整個活動期間的上限。(4) 交通卡儲值只有 1.5%、要每月登錄，且官網沒寫 Apple Pay 儲值算不算（保守不算）。(5) 指定國家加碼 3%（四張卡合併累計、每月限 1,350 名、7–11 月已額滿）不列入估算，見 unmodelledBenefits。(6) 回饋是刷卡金，次月 15 日入帳，只能折抵消費，停卡歸零。Network JCB: 「目前JCB國際組織之信用卡尚不支援Samsung Pay。現行聯邦吉鶴卡僅支援Apple Pay及Google Pay。」 (FAQ, source 4). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 3). Read 2026-12-16 from the official pages (full HTML text).",
+      "notes": "【把關重點】(1) 所有日本活動都只到 2026/12/31（115/12/31），2027 年條款還沒公布（activity.ubot.com.tw/2027JiHoCard/ 是 404，2026 頁面也沒有延長公告），2027/1/1 起的消費目前沒有規則可算。(2) Apple Pay 加碼不適用 QUICPay。(3) 熱門商店、新戶加碼的 600 元是整個活動期間的上限。(4) 交通卡儲值只有 1.5%、要每月登錄。(5) 指定國家加碼 3%（四張卡合併累計、每月限 1,350 名）官網顯示 7–12 月名額都已額滿（「12月符合活動回饋名額已額滿」），不列入估算，見 unmodelledBenefits。(6) 回饋是刷卡金，次月 15 日入帳，只能折抵消費，停卡歸零。(7) 聯邦的一般消費定義排除便利超商、速食店、停車場與各種儲／加值，依 MCC 判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店（麥當勞、松屋、すき家等）沒有日幣 2.5% 與外幣 1%；熱門商店 3% 是銀行明列 7-ELEVEN、FamilyMart、LAWSON，照算。陷阱：銀行沒有寫明在 iPhone 錢包用 Apple Pay（或在交通卡 App 綁卡）儲值 Suica／ICOCA／PASMO 算不算交通卡儲值 1.5%，App 以對持卡人最保守的算法計算：只有實體卡儲值估 1.5%，Apple Pay 與 App 內儲值都不估。陷阱：銀行沒有寫明行動支付加碼（1.5%、1%）與新戶加碼 3% 是否也套用一般消費定義，App 以對持卡人最保守的算法計算：日本便利超商與速食店不估這三項加碼。陷阱：外幣 1% 不含「部分歐洲地區國家實體商店交易」，App 分不出歐洲的實體店與網站，以對持卡人最保守的算法計算：歐元、英鎊、瑞士法郎與北歐、東歐等歐洲貨幣的消費一律不估 1%。陷阱：停車場也不算一般消費，App 沒有停車場名單，日本停車場刷卡的 2.5% 請自行扣除。Network JCB: 「目前JCB國際組織之信用卡尚不支援Samsung Pay。現行聯邦吉鶴卡僅支援Apple Pay及Google Pay。」 (FAQ, source 4). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 3). Read 2026-12-16 from the official pages (full HTML text); re-read 2026-12-22 (campaign terms, FAQ, overseas page, 一般消費定義 source 5, registration page).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -793,7 +880,7 @@
       "shortName": "吉鶴",
       "sources": [
         {
-          "retrievedAt": "2026-12-16T10:30:00+08:00",
+          "retrievedAt": "2026-12-22T11:56:00+08:00",
           "title": "聯邦銀行 吉鶴卡 玩日本（日本旅遊祭最高11%、交通卡儲值1.5%）",
           "url": "https://activity.ubot.com.tw/2026JiHoCard/japan.htm"
         },
@@ -803,7 +890,7 @@
           "url": "https://card.ubot.com.tw/ecard_source/html/CardDetail/cardDetail202.htm"
         },
         {
-          "retrievedAt": "2026-12-16T10:30:00+08:00",
+          "retrievedAt": "2026-12-22T11:56:00+08:00",
           "title": "聯邦銀行 115年下半年海外最高14%回饋（指定國家加碼3%）",
           "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm"
         },
@@ -813,13 +900,18 @@
           "url": "https://web.ubot.com.tw/UB/20110520/img/11312.pdf"
         },
         {
-          "retrievedAt": "2026-12-16T10:30:00+08:00",
+          "retrievedAt": "2026-12-22T11:56:00+08:00",
           "title": "聯邦銀行 吉鶴卡 常見問題",
           "url": "https://activity.ubot.com.tw/2026JiHoCard/faq.htm"
+        },
+        {
+          "retrievedAt": "2026-12-22T11:56:00+08:00",
+          "title": "聯邦銀行 信用卡 一般消費定義",
+          "url": "https://card.ubot.com.tw/ecard_source/html/AnnounceDescription/nofeedback.htm"
         }
       ],
       "unmodelledBenefits": [
-        "指定國家（日本、韓國、泰國、美國、加拿大、墨西哥）實體店單月一般消費超過新台幣 15,000 元的部分加碼 3%，每戶每月上限 1,000 元，2026/7/1–12/31；需消費當月登錄（https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx，一般登錄活動專區→『115XX指定卡別海外加碼』），每月只回饋 1,350 名、官網顯示 7–11 月都已額滿。未列入估算：門檻與上限是吉鶴卡、賴點卡、M卡、M世界卡合併累計，且限量名額依登錄與達標先後，App 無法判斷。",
+        "指定國家（日本、韓國、泰國、美國、加拿大、墨西哥）實體店單月一般消費超過新台幣 15,000 元的部分加碼 3%，每戶每月上限 1,000 元，2026/7/1–12/31；需消費當月登錄（https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx，一般登錄活動專區→『115XX指定卡別海外加碼』），每月只回饋 1,350 名、官網顯示 7–12 月都已額滿（「12月符合活動回饋名額已額滿」）。未列入估算：門檻與上限是吉鶴卡、賴點卡、M卡、M世界卡合併累計，且限量名額依登錄與達標先後，App 無法判斷。",
         "國內一般消費 1%；國內指定日系名店加碼 4%（每月上限 500 元）；新戶聯邦帳戶自動扣繳國內加碼 0.5%",
         "日本三越伊勢丹、多慶屋、關西機場、近鐵百貨等精選通路優惠；日本清酒莊優惠",
         "吉鶴卡週年慶國內消費活動（2026/10/1–2027/3/31，抽金鶴卡、滿額加碼 2%）"
@@ -836,7 +928,7 @@
           "scope": "campaign"
         }
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [
@@ -1526,10 +1618,15 @@
       },
       "id": "sinopac-duobei",
       "issuer": "永豐銀行",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-22",
       "layers": [
         {
           "eligibility": {
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores"
+              ]
+            },
             "paymentMethods": [
               "physicalCard",
               "applePay",
@@ -1564,12 +1661,17 @@
               "field": "eligibility.paymentMethods",
               "quote": "三、指定行動支付：需持幣倍卡綁定Apple Pay／Google Pay行動支付之一般消費，且信用卡帳單明細須有明確顯示指定支付名稱，始符合指定行動支付消費認定資格。",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "連鎖便利商店（含儲值、繳費、便利商店 APP 、網站等）之實體門市或線上消費。",
+              "sourceIndex": 4
             }
           ],
           "id": "duobei-foreign-2",
           "kind": "percentage",
           "name": "國外消費 2%",
-          "notes": "注意：2% 回饋金是存入永豐外幣帳戶（不是折抵帳單）；分期交易沒有回饋；依當期帳單已入帳金額計算。回饋時仍須持有有效的永豐臺幣及外幣帳戶、維持自動扣繳與電子／行動帳單，否則不符回饋資格。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。QUICPay 官網完全沒提，未列入。 No cap (無上限). Overseas = merchant registered abroad, spent abroad, or charged the foreign transaction fee; in-store and foreign websites both count. The reward is paid into the cardholder's SinoPac foreign-currency account (「國外消費2%回饋金將存入您的外幣存款帳戶」), not as statement credit. Instalment purchases get nothing. Apple Pay is included because the bank treats Apple Pay purchases as 一般消費 (new-applicant bonus terms); QUICPay is not mentioned anywhere, so it is left out. Counted per statement on posted purchases (「依當期信用卡帳單已入帳且符合之消費金額計算」). Rounding is not stated. The domestic 1% is not modelled (unmodelledBenefits).",
+          "notes": "陷阱：永豐 2026 下半年一般消費定義排除「連鎖便利商店（含儲值、繳費、便利商店 APP 、網站等）之實體門市或線上消費」，沒有限定台灣，App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 不估這項回饋。注意：2% 回饋金是存入永豐外幣帳戶（不是折抵帳單）；分期交易沒有回饋；依當期帳單已入帳金額計算。回饋時仍須持有有效的永豐臺幣及外幣帳戶、維持自動扣繳與電子／行動帳單，否則不符回饋資格。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。QUICPay 官網完全沒提，未列入。 No cap (無上限). Overseas = merchant registered abroad, spent abroad, or charged the foreign transaction fee; in-store and foreign websites both count. The reward is paid into the cardholder's SinoPac foreign-currency account (「國外消費2%回饋金將存入您的外幣存款帳戶」), not as statement credit. Instalment purchases get nothing. Apple Pay is included because the bank treats Apple Pay purchases as 一般消費 (new-applicant bonus terms); QUICPay is not mentioned anywhere, so it is left out. Counted per statement on posted purchases (「依當期信用卡帳單已入帳且符合之消費金額計算」). Rounding is not stated. The domestic 1% is not modelled (unmodelledBenefits). Limited to 一般消費 (「限一般消費且不含保費代繳」); the 2026H2 一般消費定義 (source 4) excludes chain convenience stores without limiting it to Taiwan, so Japanese convenience stores are excluded.",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -1593,6 +1695,11 @@
             "excludeOriginalCurrencies": [
               "TWD"
             ],
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores"
+              ]
+            },
             "paymentMethods": [
               "physicalCard"
             ],
@@ -1640,12 +1747,17 @@
               "field": "eligibility.userConditions",
               "quote": "（兩項條件需同時達成始符合資格，若僅完成其中一項則不符資格）",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "連鎖便利商店（含儲值、繳費、便利商店 APP 、網站等）之實體門市或線上消費。",
+              "sourceIndex": 4
             }
           ],
           "id": "duobei-select-4-instore",
           "kind": "percentage",
           "name": "精選通路 國外實體 +4%",
-          "notes": "注意（陷阱）：(1) 百貨公司／商場內的店、透過第三方支付平台（如支付寶）、帳單沒顯示實際店名、實體店以網路交易請款，都不給 +4%（銀行依收單機構的行業代號與實體交易註記判斷）；(2) 選新臺幣結帳（DCC）不算；(3) 每帳單週期上限 800 元，和網購、旅遊等所有精選通路及三種幣別的幣倍卡共用，約等於每期 2 萬元消費；(4) 兩項任務要同時達成，資產條件每月重新看；(5) 官網沒寫 Apple Pay 感應是否保留實體交易註記，也沒提 QUICPay，保守只列實體卡；(6) 依當期帳單已入帳金額計算。回饋時仍須持有有效的永豐臺幣及外幣帳戶、維持自動扣繳與電子／行動帳單，否則不符回饋資格。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。 Needs BOTH tasks (userConditions): task 1 = SinoPac TWD and FX accounts set as autopay with a successful debit, plus e-/mobile statement with the paper statement cancelled; task 2 = previous month's average assets at SinoPac >= NT$100,000 OR 大戶/大戶Plus level in the current month. Cap NT$800 per billing cycle (「上限800元/帳單週期」), one cap for all 精選通路 (overseas in-store, the listed online stores, travel channels incl. domestic ones) and all three currency cards, so spending this app does not see also uses it (cap group). Counted on purchases posted in the statement cycle (「依當期信用卡帳單已入帳且符合之消費金額計算」); the campaign window is by transaction date (「一般消費定義係以消費日為準」). No registration is mentioned. Overseas in-store = 「交易地區非臺灣，且非新臺幣之實體商店一般消費」 (TWD/DCC purchases excluded). Judged by the acquirer's merchant category and in-store flag: stores inside department stores or malls, third-party payment platforms (e.g. Alipay), statements that do not show the real store name, and in-store merchants billing as online do NOT count. The text does not say whether Apple Pay contactless keeps the in-store flag and never mentions QUICPay, so only the physical card is listed. Stacks on the 2% (total 6%).",
+          "notes": "陷阱：永豐 2026 下半年一般消費定義排除「連鎖便利商店（含儲值、繳費、便利商店 APP 、網站等）之實體門市或線上消費」，沒有限定台灣，App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 不估這項回饋。注意（陷阱）：(1) 百貨公司／商場內的店、透過第三方支付平台（如支付寶）、帳單沒顯示實際店名、實體店以網路交易請款，都不給 +4%（銀行依收單機構的行業代號與實體交易註記判斷）；(2) 選新臺幣結帳（DCC）不算；(3) 每帳單週期上限 800 元，和網購、旅遊等所有精選通路及三種幣別的幣倍卡共用，約等於每期 2 萬元消費；(4) 兩項任務要同時達成，資產條件每月重新看；(5) 官網沒寫 Apple Pay 感應是否保留實體交易註記，也沒提 QUICPay，保守只列實體卡；(6) 依當期帳單已入帳金額計算。回饋時仍須持有有效的永豐臺幣及外幣帳戶、維持自動扣繳與電子／行動帳單，否則不符回饋資格。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。 Needs BOTH tasks (userConditions): task 1 = SinoPac TWD and FX accounts set as autopay with a successful debit, plus e-/mobile statement with the paper statement cancelled; task 2 = previous month's average assets at SinoPac >= NT$100,000 OR 大戶/大戶Plus level in the current month. Cap NT$800 per billing cycle (「上限800元/帳單週期」), one cap for all 精選通路 (overseas in-store, the listed online stores, travel channels incl. domestic ones) and all three currency cards, so spending this app does not see also uses it (cap group). Counted on purchases posted in the statement cycle (「依當期信用卡帳單已入帳且符合之消費金額計算」); the campaign window is by transaction date (「一般消費定義係以消費日為準」). No registration is mentioned. Overseas in-store = 「交易地區非臺灣，且非新臺幣之實體商店一般消費」 (TWD/DCC purchases excluded). Judged by the acquirer's merchant category and in-store flag: stores inside department stores or malls, third-party payment platforms (e.g. Alipay), statements that do not show the real store name, and in-store merchants billing as online do NOT count. The text does not say whether Apple Pay contactless keeps the in-store flag and never mentions QUICPay, so only the physical card is listed. Stacks on the 2% (total 6%). Limited to 一般消費 (「限一般消費且不含保費代繳」); the 2026H2 一般消費定義 (source 4) excludes chain convenience stores without limiting it to Taiwan, so Japanese convenience stores are excluded.",
           "paymentHint": "實體卡最保險；百貨／商場內的店、帳單沒顯示店名的不算；請選當地幣別結帳",
           "period": {
             "dateBasis": "postingDate",
@@ -1711,19 +1823,24 @@
               "field": "eligibility.merchants",
               "quote": "網購消費：日本三大交通卡(SUICA、PASMO、ICOCA)儲值、大國藥妝、Sugi藥妝、Rakuten、Mercari、Amazon、iHerb、Selfridges、eBay、淘寶、Gmarket、Olive Young",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.paymentMethods",
+              "quote": "三、加碼回饋係依據收單機構登記之行業代號及實體交易註記進行判斷。",
+              "sourceIndex": 0
             }
           ],
           "id": "duobei-select-4-online-jp",
           "kind": "percentage",
           "name": "精選通路 網購（交通卡儲值等）+4%",
-          "notes": "注意（陷阱）：官網只把日本三大交通卡儲值、大國藥妝、Sugi藥妝、Rakuten、Mercari 列在精選通路「網購消費」，沒有寫支付方式；保守處理：只有網路交易算，用 Apple Pay 錢包儲值 Suica／PASMO／ICOCA 不列入試算（實際可能有，但官網沒有白紙黑字）。「Rakuten」未說明是否含樂天旅遊，保守只算樂天市場。和國外實體共用每期 800 元上限。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。 Needs BOTH tasks (userConditions): task 1 = SinoPac TWD and FX accounts set as autopay with a successful debit, plus e-/mobile statement with the paper statement cancelled; task 2 = previous month's average assets at SinoPac >= NT$100,000 OR 大戶/大戶Plus level in the current month. Cap NT$800 per billing cycle (「上限800元/帳單週期」), one cap for all 精選通路 (overseas in-store, the listed online stores, travel channels incl. domestic ones) and all three currency cards, so spending this app does not see also uses it (cap group). Counted on purchases posted in the statement cycle (「依當期信用卡帳單已入帳且符合之消費金額計算」); the campaign window is by transaction date (「一般消費定義係以消費日為準」). No registration is mentioned. Listed under 網購消費; only `online` is listed as payment method (conservative reading, bank silent on the payment method).",
-          "paymentHint": "官網把交通卡儲值列在「網購消費」，沒寫 Apple Pay 錢包內儲值算不算；保守視為不算",
+          "notes": "陷阱：銀行沒有寫明在 iPhone 錢包用 Apple Pay 儲值 Suica／PASMO／ICOCA 算不算精選通路「網購消費」，App 以對持卡人最保守的算法計算：只有網路刷卡（例如在交通卡 App 綁卡儲值）估 +4%，Apple Pay 錢包內儲值不估（產品頁、活動頁與注意事項第五條都沒寫支付方式，只寫「加碼回饋係依據收單機構登記之行業代號及實體交易註記進行判斷」，2026-12-22 再查一次仍然沒有）。陷阱：銀行沒有寫明「Rakuten」是否含樂天旅遊，App 以對持卡人最保守的算法計算：只算樂天市場。和國外實體共用每期 800 元上限。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。 Needs BOTH tasks (userConditions): task 1 = SinoPac TWD and FX accounts set as autopay with a successful debit, plus e-/mobile statement with the paper statement cancelled; task 2 = previous month's average assets at SinoPac >= NT$100,000 OR 大戶/大戶Plus level in the current month. Cap NT$800 per billing cycle (「上限800元/帳單週期」), one cap for all 精選通路 (overseas in-store, the listed online stores, travel channels incl. domestic ones) and all three currency cards, so spending this app does not see also uses it (cap group). Counted on purchases posted in the statement cycle (「依當期信用卡帳單已入帳且符合之消費金額計算」); the campaign window is by transaction date (「一般消費定義係以消費日為準」). No registration is mentioned. Listed under 網購消費; only `online` is listed as payment method: final conservative rule, the bank never names a payment method for these channels (re-read 2026-12-22).",
+          "paymentHint": "官網沒寫 Apple Pay 錢包內儲值算不算，App 只估網路刷卡（交通卡 App 綁卡儲值）",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
           },
           "rate": 0.04,
-          "verification": "pendingConfirmation",
+          "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2026-12-31",
@@ -1736,6 +1853,11 @@
             "unit": "reward"
           },
           "eligibility": {
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores"
+              ]
+            },
             "paymentMethods": [
               "applePay"
             ],
@@ -1769,12 +1891,17 @@
               "field": "window.end",
               "quote": "活動時間：2026/7/1~2026/12/31",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "連鎖便利商店（含儲值、繳費、便利商店 APP 、網站等）之實體門市或線上消費。",
+              "sourceIndex": 4
             }
           ],
           "id": "duobei-newapply-applepay-2",
           "kind": "percentage",
           "name": "新申辦 Apple Pay +2%",
-          "notes": "注意：只有 2026/7/1–12/31 期間新申辦（含加辦不同幣別）的卡才有；帳單明細要顯示 Apple Pay 名稱；每消費月上限 200 元（約 1 萬元消費）；QUICPay 官網沒提。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。 Only for cards applied for during 2026/7/1–12/31 (new customers, existing customers, or an extra currency card all count) — userCondition. Apple Pay / Google Pay 一般消費, domestic or overseas; the statement line must show the payment name. Cap NT$200 per spending month (「回饋以消費月份計算」; the terms also say 「依當月已入帳且符合之消費金額計算」, so a purchase posted in a later month may be counted there). QUICPay is not mentioned.",
+          "notes": "陷阱：永豐 2026 下半年一般消費定義排除「連鎖便利商店（含儲值、繳費、便利商店 APP 、網站等）之實體門市或線上消費」，沒有限定台灣，App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 不估這項回饋。注意：只有 2026/7/1–12/31 期間新申辦（含加辦不同幣別）的卡才有；帳單明細要顯示 Apple Pay 名稱；每消費月上限 200 元（約 1 萬元消費）；QUICPay 官網沒提。注意：活動到 2026/12/31 為止，官網尚未公布 2027 年條款。 Only for cards applied for during 2026/7/1–12/31 (new customers, existing customers, or an extra currency card all count) — userCondition. Apple Pay / Google Pay 一般消費, domestic or overseas; the statement line must show the payment name. Cap NT$200 per spending month (「回饋以消費月份計算」; the terms also say 「依當月已入帳且符合之消費金額計算」, so a purchase posted in a later month may be counted there). QUICPay is not mentioned. Limited to 一般消費 (「限一般消費且不含保費代繳」); the 2026H2 一般消費定義 (source 4) excludes chain convenience stores without limiting it to Taiwan, so Japanese convenience stores are excluded.",
           "paymentHint": "限 Apple Pay（帳單須顯示支付名稱）；QUICPay 官網沒寫",
           "period": {
             "dateBasis": "transactionDate",
@@ -1791,7 +1918,7 @@
       ],
       "name": "永豐幣倍卡",
       "network": "Mastercard",
-      "notes": "Resolved 2026-12-16 per the owner's instruction (no questions). Network: Mastercard — the official card-list page shows the 幣倍卡 card face with the Mastercard logo (image https://bank.sinopac.com/upload/sinopac/picture/1a031bf87bf00000132f.png, viewed). Traps: every reward campaign ends 2026-12-31 and no 2027 terms are published; 精選通路 +4% excludes stores inside department stores/malls, third-party payment and statements without the real store name; rewards need the accounts, autopay and e-statement still valid at payout (第十條); the 2% is paid in foreign currency to the FX account; 1.5% fee is charged even when paying in the card's own currency or in TWD abroad; the 2026下半年一般消費定義 excludes instalments and 信用卡自動儲值金 (the 精選 list names Suica/PASMO/ICOCA top-up separately). Read 2026-12-15 with curl from the official product page and event page (full text). All reward campaigns end 2026-12-31 (base 1%/2%, 精選通路 +4%, new-applicant Apple Pay +2%; 全球狂歡季 2026/9/1–12/31). 2027 terms: NOT published — neither page shows a 2027 campaign period, and the bank's 「信用卡契約及2027年權益及服務調整」 PDF (source 2) does not mention 幣倍卡 rewards. Foreign fee 1.5% also when paying in the card's foreign currency or in TWD abroad (「若選擇以新臺幣結帳，交易仍將依該卡約定外幣入帳，並皆需收取1.5%國外交易服務費」). Rounding of the cash-back is not stated on the pages (rounding mode none). The registration page (mma.sinopac.com, code XI46) is a dynamic page and was not readable; its facts come from the product page. QUICPay is not mentioned by the bank.",
+      "notes": "陷阱：銀行沒有寫明在 iPhone 錢包用 Apple Pay 儲值 Suica／PASMO／ICOCA 算不算精選通路「網購消費」+4%，App 以對持卡人最保守的算法計算：只有網路刷卡（交通卡 App 綁卡儲值）估 +4%，Apple Pay 錢包內儲值不估。陷阱：銀行沒有寫明「Rakuten」是否含樂天旅遊，App 以對持卡人最保守的算法計算：只算樂天市場。陷阱：永豐一般消費定義排除連鎖便利商店，沒有限定台灣，App 把日本 7-Eleven／全家／LAWSON 當成沒有 2%、精選 +4% 與新申辦 +2%。 Network: Mastercard — the official card-list page shows the 幣倍卡 card face with the Mastercard logo (image https://bank.sinopac.com/upload/sinopac/picture/1a031bf87bf00000132f.png, viewed). Traps: every reward campaign ends 2026-12-31 and no 2027 terms are published; 精選通路 +4% excludes stores inside department stores/malls, third-party payment and statements without the real store name; rewards need the accounts, autopay and e-statement still valid at payout (第十條); the 2% is paid in foreign currency to the FX account; 1.5% fee is charged even when paying in the card's own currency or in TWD abroad; the 2026下半年一般消費定義 excludes instalments and 信用卡自動儲值金 (the 精選 list names Suica/PASMO/ICOCA top-up separately). Read 2026-12-15 with curl from the official product page and event page (full text). All reward campaigns end 2026-12-31 (base 1%/2%, 精選通路 +4%, new-applicant Apple Pay +2%; 全球狂歡季 2026/9/1–12/31). 2027 terms: NOT published — neither page shows a 2027 campaign period, and the bank's 「信用卡契約及2027年權益及服務調整」 PDF (source 2) does not mention 幣倍卡 rewards. Foreign fee 1.5% also when paying in the card's foreign currency or in TWD abroad (「若選擇以新臺幣結帳，交易仍將依該卡約定外幣入帳，並皆需收取1.5%國外交易服務費」). Rounding of the cash-back is not stated on the pages (rounding mode none). The registration page (mma.sinopac.com, code XI46) is a dynamic page and was not readable; its facts come from the product page. QUICPay is not mentioned by the bank. Re-read 2026-12-22 (product page, event page, 2026H2 一般消費定義): no payment method is named for the 精選通路 online channels; chain convenience stores are excluded from 一般消費.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -1805,12 +1932,12 @@
       "shortName": "幣倍",
       "sources": [
         {
-          "retrievedAt": "2026-12-15T19:40:00+08:00",
+          "retrievedAt": "2026-12-22T11:56:00+08:00",
           "title": "永豐幣倍卡 產品頁（永豐銀行）",
           "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html"
         },
         {
-          "retrievedAt": "2026-12-15T19:40:00+08:00",
+          "retrievedAt": "2026-12-22T11:56:00+08:00",
           "title": "永豐幣倍卡 活動頁（幣倍享回饋／全球狂歡季）",
           "url": "https://bank.sinopac.com/sinopacBT/webevents/2003_dualcc/index.html"
         },
@@ -1825,7 +1952,7 @@
           "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/list.html"
         },
         {
-          "retrievedAt": "2026-12-15T19:40:00+08:00",
+          "retrievedAt": "2026-12-22T11:56:00+08:00",
           "title": "永豐銀行 2026下半年一般消費定義",
           "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/news/20260421090303483000000000000890.html"
         }
@@ -1854,7 +1981,7 @@
           "scope": "campaign"
         }
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [
@@ -2664,7 +2791,7 @@
       },
       "id": "esun-kumamon",
       "issuer": "玉山銀行",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-22",
       "layers": [
         {
           "eligibility": {
@@ -2748,12 +2875,27 @@
               "field": "window.end",
               "quote": "活動期間：2026/7/1~2026/12/31",
               "sourceIndex": 1
+            },
+            {
+              "field": "cap.limit",
+              "quote": "指定日本商店加碼6%現金回饋，每歸戶每期回饋上限500元 (於2027/1/1起指定商店加碼6%每期回饋上限調整為400元)。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "cap.period",
+              "quote": "現金回饋金額於每月帳單結帳日當天計算，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "cap.groupId",
+              "quote": "加碼6%每歸戶每期回饋上限400元(與其他日本、韓國指定商店加碼回饋合併計算)",
+              "sourceIndex": 0
             }
           ],
           "id": "kuma-designated-6-2026h2",
           "kind": "percentage",
           "name": "指定日本商店加碼 6%（2026 下半年）",
-          "notes": "陷阱：上限 2026 年每期 500 元，「於2027/1/1起」每期 400 元，官網沒說跨年那一期（12 月刷、1 月結帳）用哪個上限，也沒說兩段是否各算一次；App 把 2026 與 2027 的指定商店 6% 放在同一個每期 400 元上限估算（保守），12 月結帳的帳單實際最多可拿 500 元。陷阱：要先登錄（esun.co/Hppc9），2025 年登錄過的 2026 年要重登。陷阱：帳單上的店名要含指定店名（例如 JOJOEN、MATSUMOTO KIYOSHI）；開在百貨、購物中心、飯店、車站、美食街裡的分店，帳單看不出店名就不算。陷阱：樂天旅遊只限日文版網站訂房，切到中文版會變成台灣網站交易。陷阱：回饋條文只寫「刷卡」，沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。 Assumed value: the bank states 500 per household per statement for 2026 (「指定日本商店加碼6%現金回饋，每歸戶每期回饋上限500元。」) and 400 from 2027-01-01 (「(於2027/1/1起指定商店加碼6%每期回饋上限調整為400元)」) without saying which cap the statement spanning the new year gets; separate 500 and 400 caps could pay up to 900 in that statement, so all designated 6% layers share one 400 cap (most conservative). Stacks on the 2.5% (最高 8.5%). Window by transaction date (the page does not say; transaction date keeps the 2026 and 2027 layers apart, so no purchase gets both). Rewards are computed per statement on the closing day (「現金回饋金額於每月帳單結帳日當天計算」), so periods count by posting date.",
+          "notes": "陷阱：銀行沒有寫明跨年那一期帳單（2026 年 12 月刷、2027 年 1 月結帳）用 500 元還是 400 元上限、兩段是否各算一次，App 以對持卡人最保守的「2026 與 2027 指定商店 6% 合計每期 400 元」計算。官網寫回饋「於每月帳單結帳日當天計算」，且「於2027/1/1起」每期上限 400 元、與日本、韓國指定商店合併計算，所以 2027 年結帳的帳單合計 400 元；2026 年內結帳的帳單銀行上限是 500 元，App 也用 400 元，會少估最多 100 元。陷阱：要先登錄（esun.co/Hppc9），2025 年登錄過的 2026 年要重登。陷阱：帳單上的店名要含指定店名（例如 JOJOEN、MATSUMOTO KIYOSHI）；開在百貨、購物中心、飯店、車站、美食街裡的分店，帳單看不出店名就不算。陷阱：樂天旅遊只限日文版網站訂房，切到中文版會變成台灣網站交易。陷阱：回饋條文只寫「刷卡」，沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。 Final conservative value: the bank states 500 per household per statement for 2026 (「指定日本商店加碼6%現金回饋，每歸戶每期回饋上限500元。」) and 400 from 2027-01-01 (「(於2027/1/1起指定商店加碼6%每期回饋上限調整為400元)」) without saying which cap the statement spanning the new year gets; rewards are computed on the statement closing day (「現金回饋金額於每月帳單結帳日當天計算」), so a statement closing in 2027 gets the shared 400 cap. Separate 500 and 400 caps could pay up to 900 in that statement, so all designated 6% layers share one 400 cap (most conservative; 2026-closing statements are understated by up to 100). Stacks on the 2.5% (最高 8.5%). Window by transaction date (the page does not say; transaction date keeps the 2026 and 2027 layers apart, so no purchase gets both). Rewards are computed per statement on the closing day (「現金回饋金額於每月帳單結帳日當天計算」), so periods count by posting date.",
           "paymentHint": "實體卡最保險；帳單店名要含店名，百貨／車站／美食街內的分店可能不算",
           "period": {
             "dateBasis": "postingDate",
@@ -2766,7 +2908,7 @@
             "scope": "perCampaign",
             "url": "https://esun.co/Hppc9"
           },
-          "verification": "pendingConfirmation",
+          "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2026-12-31",
@@ -2958,7 +3100,7 @@
       ],
       "name": "玉山熊本熊卡",
       "network": "JCB",
-      "notes": "【把關重點】(1) 日本一般 2.5% 到 2027/6/30；指定商店 6% 到 2027/3/31，之後的條款還沒公布。(2) 指定商店 6% 上限 2026 年每期 500 元，2027/1/1 起每期 400 元且日本、韓國、台灣指定商店與日本 PayPay 合計；官網沒說跨年那一期怎麼算，App 一律用合計 400 元估算（保守）。(3) 2027/1–3 月的 6% 要登錄：esun.co/7SJqP 與 esun.co/Hppc9 都登錄最保險。(4) 國外交易服務費 1.5%；PayPay 只寫 2026 年免收，App 一律扣 1.5% 估算（2026 年實際免收）。(5) 回饋條文只寫刷卡，沒提 Apple Pay，App 只算實體卡與網路刷卡。(6) 回饋於當期帳單折抵、逐筆無條件捨去；商店晚請款跨到不同期帳單不合併計算。(7) 雙幣卡在國外以日圓繳款。 Foreign fee: 「持熊本熊卡(含一般卡與雙幣卡)於國外消費，皆需收取1.5%國外交易服務費。」. PayPay waiver stated for 2026 only (「含日本PayPay消費3.5%+免收1.5%國外交易服務費」); fee overrides cannot carry dates, so none is set. Rounding: 「每期帳單現金回饋採逐筆消費無條件捨去法計算至新臺幣元」. Apple Pay is supported by the card (product page FAQ); Google Pay is not supported for JCB cards.",
+      "notes": "【把關重點】(1) 日本一般 2.5% 到 2027/6/30；指定商店 6% 到 2027/3/31，之後的條款還沒公布。(2) 指定商店 6% 上限 2026 年每期 500 元，2027/1/1 起每期 400 元且日本、韓國、台灣指定商店與日本 PayPay 合計；陷阱：銀行沒有寫明跨年那一期（2026 年 12 月刷、2027 年結帳）的上限怎麼算，App 以對持卡人最保守的「2026 與 2027 指定商店 6% 合計每期 400 元」計算（官網寫回饋在帳單結帳日當天計算；2026 年內結帳的帳單實際上限 500 元，App 會少估最多 100 元）。(3) 2027/1–3 月的 6% 要登錄：esun.co/7SJqP 與 esun.co/Hppc9 都登錄最保險。(4) 國外交易服務費 1.5%；PayPay 只寫 2026 年免收，App 一律扣 1.5% 估算（2026 年實際免收）。(5) 回饋條文只寫刷卡，沒提 Apple Pay，App 只算實體卡與網路刷卡。(6) 回饋於當期帳單折抵、逐筆無條件捨去；商店晚請款跨到不同期帳單不合併計算。(7) 雙幣卡在國外以日圓繳款。 Foreign fee: 「持熊本熊卡(含一般卡與雙幣卡)於國外消費，皆需收取1.5%國外交易服務費。」. PayPay waiver stated for 2026 only (「含日本PayPay消費3.5%+免收1.5%國外交易服務費」); fee overrides cannot carry dates, so none is set. Rounding: 「每期帳單現金回饋採逐筆消費無條件捨去法計算至新臺幣元」. Apple Pay is supported by the card (product page FAQ); Google Pay is not supported for JCB cards.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -2973,12 +3115,12 @@
       "shortName": "熊本熊",
       "sources": [
         {
-          "retrievedAt": "2026-12-16T11:28:21+08:00",
+          "retrievedAt": "2026-12-22T11:57:05+08:00",
           "title": "玉山熊本熊卡｜玉山銀行（產品頁：優惠總覽、遊日本、遊韓國、遊台灣、綁PayPay、注意事項）",
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card"
         },
         {
-          "retrievedAt": "2026-12-16T11:28:21+08:00",
+          "retrievedAt": "2026-12-22T11:57:05+08:00",
           "title": "2026年玉山熊本熊卡-日本旅遊消費最高享8.5%回饋",
           "url": "https://event.esunbank.com.tw/credit/kumamon-card/japan-discount.html"
         },
@@ -2988,7 +3130,7 @@
           "url": "https://event.esunbank.com.tw/credit/kumamon-card/japan-discount-paypay.html"
         },
         {
-          "retrievedAt": "2026-12-16T11:28:21+08:00",
+          "retrievedAt": "2026-12-22T11:57:05+08:00",
           "title": "玉山熊本熊卡 熊友問答 FAQ",
           "url": "https://event.esunbank.com.tw/credit/kumamon-card/faq.html"
         }
@@ -2998,7 +3140,7 @@
         "2027/1/1–3/31 韓國實體消費 2.5%（需登錄 esun.co/7SJqP、累積滿 NT$6,666）與韓國、台灣（街口支付）指定商店 6%：和日本指定商店 6% 合計每期上限 400 元，App 不估韓國與台灣消費",
         "首刷禮、抽日本機票、線上換日圓優惠序號等限時活動，以官網為準"
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -5611,7 +5753,8 @@
           "eligibility": {
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores"
               ]
             },
             "paymentMethods": [
@@ -5620,7 +5763,208 @@
               "online"
             ],
             "regions": [
-              "ANY"
+              "TW",
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GL",
+              "GM",
+              "GN",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WS",
+              "XK",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
             ]
           },
           "evidence": [
@@ -5628,12 +5972,100 @@
               "field": "rate",
               "quote": "不限通路一般消費一律0.5%現金回饋，回饋無上限！",
               "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "ileo-base-0_5",
           "kind": "percentage",
           "name": "一般消費 0.5%",
-          "notes": "陷阱：分期付款交易（含 iLEO 零利率分期）不回饋。陷阱：一銀的「一般消費」定義排除自動加值等項目（定義檔被網站擋住讀不到），App 保守不算 Suica 等交通卡儲值。 Card benefit with no end date (「原卡片權益0.5%回饋無上限」). Cashback is shown on the statement and offsets the next statements' iLEO spending; unused cashback expires after 12 months.",
+          "notes": "陷阱：分期付款交易（含 iLEO 零利率分期）不回饋。陷阱：一銀的「一般消費」定義（常見問答，本行最新公告）排除自動加值金、超商消費、部分歐洲國家實體商店等；App 不算 Suica 等交通卡儲值、日本便利商店，歐洲這些國家只算網購。 Card benefit with no end date (「原卡片權益0.5%回饋無上限」). Cashback is shown on the statement and offsets the next statements' iLEO spending; unused cashback expires after 12 months.",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.005,
+          "verification": "verified"
+        },
+        {
+          "eligibility": {
+            "channels": [
+              "online"
+            ],
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay",
+              "online"
+            ],
+            "regions": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "IS",
+              "LI",
+              "NO",
+              "GB"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "不限通路一般消費一律0.5%現金回饋，回饋無上限！",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 5
+            }
+          ],
+          "id": "ileo-base-0_5-europe-online",
+          "kind": "percentage",
+          "name": "一般消費 0.5%（歐洲網購）",
+          "notes": "歐洲部分國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）只有網購算一般消費，實體商店不算。 Online-only twin of ileo-base-0_5 for the countries whose in-store spending First Bank excludes.",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -5651,7 +6083,8 @@
             ],
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores"
               ]
             },
             "paymentMethods": [
@@ -5660,7 +6093,207 @@
               "online"
             ],
             "regions": [
-              "FOREIGN"
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GL",
+              "GM",
+              "GN",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WS",
+              "XK",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
             ]
           },
           "evidence": [
@@ -5688,12 +6321,142 @@
               "field": "eligibility.excludeOriginalCurrencies",
               "quote": "外幣交易回饋之交易不包含在國外交易但以新臺幣結帳者。",
               "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "海外實體消費外幣回饋，自2025/1/1起排除部分歐洲地區國家實體商店消費(註)",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "ileo-foreign-currency-1_5-2026h2",
           "kind": "percentage",
           "name": "海外外幣消費加碼 1.5%",
-          "notes": "陷阱：加碼 1.5% 每期帳單上限 500 元，和國內指定通路（LINE Pay、街口、momo、蝦皮、電信、串流、航空公司、旅行社、KKday、Klook、外送等）共用；國內這些消費也會吃掉額度，App 看不到，可能高估。陷阱：在國外以新臺幣結帳（DCC）不算。陷阱：分期付款交易不回饋。陷阱：歐洲部分國家實體商店排除（日本不受影響）。陷阱：Apple Pay 只有在「愛饗樂」等指定通路綁定時才給 2%，官網沒提 QUICPay，App 不算。陷阱：官網沒寫活動期間看消費日還是請款日；App 以消費日計，12 月底的消費若 2027 年才請款，可能不算。陷阱：2027 年的 iLEO 加碼條款官網尚未公布，2027/1/1 起 App 只算基本 0.5%。 Foreign-currency purchases are an 指定通路 (愛饗樂: 「海外外幣消費」); the overseas page states the same 2% (活動內容：活動期間持iLEO信用卡消費，享海外外幣(含實體商店/海外網購)2%現金回饋(含0.5%回饋無上限，加碼1.5%回饋上限500元)。). Statement cap, so periods count by posting date.",
+          "notes": "陷阱：加碼 1.5% 每期帳單上限 500 元，和國內指定通路（LINE Pay、街口、momo、蝦皮、電信、串流、航空公司、旅行社、KKday、Klook、外送等）共用；國內這些消費也會吃掉額度，App 看不到，可能高估。陷阱：在國外以新臺幣結帳（DCC）不算。陷阱：分期付款交易不回饋。陷阱：歐洲部分國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）實體商店排除，App 在這些國家只算網購（日本不受影響）。陷阱：一般消費定義排除「超商消費」，App 不算日本便利商店。陷阱：Apple Pay 只有在「愛饗樂」等指定通路綁定時才給 2%，官網沒提 QUICPay，App 不算。陷阱：官網沒寫活動期間看消費日還是請款日；App 以消費日計，12 月底的消費若 2027 年才請款，可能不算。陷阱：2027 年的 iLEO 加碼條款官網尚未公布，2027/1/1 起 App 只算基本 0.5%。 Foreign-currency purchases are an 指定通路 (愛饗樂: 「海外外幣消費」); the overseas page states the same 2% (活動內容：活動期間持iLEO信用卡消費，享海外外幣(含實體商店/海外網購)2%現金回饋(含0.5%回饋無上限，加碼1.5%回饋上限500元)。). Statement cap, so periods count by posting date.",
+          "paymentHint": "用當地貨幣（日圓）結帳，不要選新臺幣（DCC）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.015,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2026-12-31",
+            "start": "2026-07-01"
+          }
+        },
+        {
+          "cap": {
+            "groupId": "ileo-designated-1_5"
+          },
+          "eligibility": {
+            "channels": [
+              "online"
+            ],
+            "excludeOriginalCurrencies": [
+              "TWD"
+            ],
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay",
+              "online"
+            ],
+            "regions": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "IS",
+              "LI",
+              "NO",
+              "GB"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "指定通路一般消費享2％現金回饋 (原卡片權益0.5%回饋無上限，本活動加碼1.5%每期帳單回饋上限500元）",
+              "sourceIndex": 2
+            },
+            {
+              "field": "cap.limit",
+              "quote": "活動期間指定通路消費除本卡原有一般消費回饋之0.5%外，再加碼1.5%現金回饋，合計最高2%回饋，每戶每期帳單指定通路加碼1.5%回饋上限500元。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "window.start",
+              "quote": "外幣及指定通路一般消費享2%現金回饋 活動期間 2026.7.1~2026.12.31",
+              "sourceIndex": 2
+            },
+            {
+              "field": "window.end",
+              "quote": "外幣及指定通路一般消費享2%現金回饋 活動期間 2026.7.1~2026.12.31",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.excludeOriginalCurrencies",
+              "quote": "外幣交易回饋之交易不包含在國外交易但以新臺幣結帳者。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "海外實體消費外幣回饋，自2025/1/1起排除部分歐洲地區國家實體商店消費(註)",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 5
+            }
+          ],
+          "id": "ileo-foreign-currency-1_5-2026h2-europe-online",
+          "kind": "percentage",
+          "name": "海外外幣消費加碼 1.5%（歐洲網購）",
+          "notes": "歐洲部分國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）只有網購算一般消費，實體商店不算。 Online-only twin of ileo-foreign-currency-1_5-2026h2 for the countries whose in-store spending First Bank excludes.",
           "paymentHint": "用當地貨幣（日圓）結帳，不要選新臺幣（DCC）",
           "period": {
             "dateBasis": "postingDate",
@@ -5721,14 +6484,215 @@
             ],
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores"
               ]
             },
             "paymentMethods": [
               "physicalCard"
             ],
             "regions": [
-              "FOREIGN"
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GL",
+              "GM",
+              "GN",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WS",
+              "XK",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
             ],
             "userConditions": [
               {
@@ -5757,12 +6721,22 @@
               "field": "window.end",
               "quote": "消費交易日須介於2026.7.1~2026.12.31且請款入帳日須於2027.1.15 前始得列入計算。",
               "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "ileo-foreign-instore-1-2026h2",
           "kind": "percentage",
           "name": "海外實體商店加碼 1%",
-          "notes": "陷阱：要用一銀帳戶（含 iLEO 數位帳戶）自動扣繳卡費＋電子帳單，紙本帳單併行不回饋。陷阱：活動摘要寫「限以實體卡及當地幣別結帳」，注意事項卻寫可用感應式刷卡（含 Apple Pay），兩處不一致，App 只算實體卡（保守）。陷阱：消費日要在 2026/12/31 前，而且 2027/1/15 前請款入帳才算；12 月底的消費若商店晚請款就沒有。陷阱：每期帳單上限 200 元；只限外幣、面對面交易（網購不算）；儲值不算；歐洲部分國家排除（日本不受影響）。陷阱：2027 年的 iLEO 加碼條款官網尚未公布，2027/1/1 起 App 只算基本 0.5%。 Activity by transaction date (「活動以「消費日」為準」); the cap is per statement, so the period counts by posting date. Detailed terms: 「使用實體信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay、Samsung Pay、Google Pay)消費」 vs summary 「限以實體卡及當地幣別結帳」.",
+          "notes": "陷阱：要用一銀帳戶（含 iLEO 數位帳戶）自動扣繳卡費＋電子帳單，紙本帳單併行不回饋。陷阱：活動摘要寫「限以實體卡及當地幣別結帳」，注意事項卻寫可用感應式刷卡（含 Apple Pay），兩處不一致，App 只算實體卡（保守）。陷阱：消費日要在 2026/12/31 前，而且 2027/1/15 前請款入帳才算；12 月底的消費若商店晚請款就沒有。陷阱：每期帳單上限 200 元；只限外幣、面對面交易（網購不算）；儲值不算；歐洲部分國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）排除（日本不受影響）；一般消費定義排除「超商消費」，App 不算日本便利商店。陷阱：2027 年的 iLEO 加碼條款官網尚未公布，2027/1/1 起 App 只算基本 0.5%。 Activity by transaction date (「活動以「消費日」為準」); the cap is per statement, so the period counts by posting date. Detailed terms: 「使用實體信用卡過卡或感應式刷卡(含使用該卡加入Apple Pay、Samsung Pay、Google Pay)消費」 vs summary 「限以實體卡及當地幣別結帳」.",
           "paymentHint": "實體卡最保險；用日圓結帳",
           "period": {
             "dateBasis": "postingDate",
@@ -5784,7 +6758,8 @@
           "eligibility": {
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores"
               ]
             },
             "minSpendPerTransaction": {
@@ -5795,7 +6770,208 @@
               "applePay"
             ],
             "regions": [
-              "ANY"
+              "TW",
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GL",
+              "GM",
+              "GN",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WS",
+              "XK",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
             ],
             "userConditions": [
               {
@@ -5829,12 +7005,22 @@
               "field": "window.end",
               "quote": "指定行動支付最高3%回饋 活動期間 2026.7.1~2026.12.31",
               "sourceIndex": 3
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 5
             }
           ],
           "id": "ileo-mobilepay-1-2026h2",
           "kind": "percentage",
           "name": "指定行動支付單筆滿千加碼 1%",
-          "notes": "陷阱：要用一銀帳戶（含 iLEO 數位帳戶）自動扣繳卡費＋電子帳單，紙本帳單併行不回饋。陷阱：單筆以帳單上的新臺幣金額計，日幣換算後差一點沒滿 NT$1,000 就沒有。陷阱：每期帳單上限 200 元。陷阱：官網沒限國內或國外，App 也算日本的 Apple Pay；官網沒提 QUICPay，App 不算。陷阱：官網沒寫活動期間看消費日還是請款日；App 以消費日計，12 月底的消費若 2027 年才請款，可能不算。陷阱：2027 年的 iLEO 加碼條款官網尚未公布，2027/1/1 起 App 只算基本 0.5%。 Designated wallets: 「台灣Pay(含台灣行動支付)/LINE Pay/街口支付與 Apple /Google /Samsung Pay」; only Apple Pay is a payment method in this app.",
+          "notes": "陷阱：要用一銀帳戶（含 iLEO 數位帳戶）自動扣繳卡費＋電子帳單，紙本帳單併行不回饋。陷阱：單筆以帳單上的新臺幣金額計，日幣換算後差一點沒滿 NT$1,000 就沒有。陷阱：每期帳單上限 200 元。陷阱：一般消費定義排除部分歐洲國家實體商店與「超商消費」；這一層每期上限 200 元，拆出歐洲網購會重複算上限，App 在歐洲這些國家整層不算，也不算日本便利商店。陷阱：官網沒限國內或國外，App 也算日本的 Apple Pay；官網沒提 QUICPay，App 不算。陷阱：官網沒寫活動期間看消費日還是請款日；App 以消費日計，12 月底的消費若 2027 年才請款，可能不算。陷阱：2027 年的 iLEO 加碼條款官網尚未公布，2027/1/1 起 App 只算基本 0.5%。 Designated wallets: 「台灣Pay(含台灣行動支付)/LINE Pay/街口支付與 Apple /Google /Samsung Pay」; only Apple Pay is a payment method in this app.",
           "paymentHint": "Apple Pay 感應，單筆滿 NT$1,000（以帳單新臺幣金額計）",
           "period": {
             "dateBasis": "postingDate",
@@ -5851,7 +7037,7 @@
       ],
       "name": "iLEO信用卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 基本 0.5% 無上限；海外外幣加碼 1.5%（合計 2%）、海外實體加碼 1%、指定行動支付單筆滿千加碼 1% 都只到 2026/12/31，2027 年條款官網尚未公布。(2) 海外外幣加碼和國內指定通路共用每期帳單 500 元上限，App 看不到國內消費，可能高估。(3) 海外實體 1% 與行動支付 1% 都要一銀帳戶自動扣繳卡費＋電子帳單。(4) 在國外以新臺幣結帳（DCC）不算外幣回饋；分期不回饋。(5) 陷阱：國外交易手續費官網只寫「發卡機構以交易金額百分之零點五計算之國外交易服務費」加國際組織手續費，沒寫總額，App 以常見總額 1.5%（Mastercard 1% + 一銀 0.5%）估算。(6) 回饋金列在當期帳單，折抵次期起的 iLEO 新增一般消費，12 個月未折抵歸零。 Foreign fee assumed: 「加計發卡機構應向各該國際組織給付之手續費及發卡機構以交易金額百分之零點五計算之國外交易服務費後結付」 (network share not stated; 1% assumed). Rounding: 「現金回饋計算至新臺幣元為止，小數點第一位將無條件捨去」 (floor; per transaction is the conservative reading).",
+      "notes": "【把關重點】(1) 基本 0.5% 無上限；海外外幣加碼 1.5%（合計 2%）、海外實體加碼 1%、指定行動支付單筆滿千加碼 1% 都只到 2026/12/31，2027 年條款官網尚未公布。(2) 海外外幣加碼和國內指定通路共用每期帳單 500 元上限，App 看不到國內消費，可能高估。(3) 海外實體 1% 與行動支付 1% 都要一銀帳戶自動扣繳卡費＋電子帳單。(4) 在國外以新臺幣結帳（DCC）不算外幣回饋；分期不回饋。(5) 陷阱：銀行沒有寫明國際組織手續費的費率和國外交易手續費總額（信用卡約定條款第十六條與「利率及各項費用說明」只寫「加計發卡機構應向各該國際組織給付之手續費及發卡機構以交易金額百分之零點五計算之國外交易服務費後結付」，常見問答、卡片使用須知與簽帳金融卡約定事項也沒寫國際組織費率），App 以對持卡人最保守的常見總額 1.5%（國際組織 1% + 一銀 0.5%）計算。(6) 回饋金列在當期帳單，折抵次期起的 iLEO 新增一般消費，12 個月未折抵歸零。(7) 陷阱：一銀最新公告的「一般消費」定義排除部分歐洲國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）的實體商店消費，這張卡不在例外卡別內，App 在這些國家只算網購。陷阱：同一定義把「超商消費」列為排除，銀行沒有寫明是否只限國內，App 以對持卡人最保守的算法不算日本便利商店（7-Eleven、全家、LAWSON）。陷阱：定義只寫排除「自動加值金」，銀行沒有寫明 Suica／PASMO／ICOCA 等日本交通卡儲值算不算一般消費，App 以對持卡人最保守的算法不算。 Foreign fee: First Bank states only the formula (organisation fee + 0.5%); 1.5% total is the conservative final value. Rounding: 「現金回饋計算至新臺幣元為止，小數點第一位將無條件捨去」 (floor; per transaction is the conservative reading).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -5888,6 +7074,16 @@
           "retrievedAt": "2026-12-22T09:30:57+08:00",
           "title": "利率及各項費用說明 | 第一銀行（國外交易結匯）",
           "url": "https://card.firstbank.com.tw/sites/card/CardRateFee"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "常見問答 | 第一銀行（一般消費定義：本行最新公告）",
+          "url": "https://card.firstbank.com.tw/sites/card/CardFaq"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "第一銀行 信用卡約定條款（202406，第十六條 國外交易授權結匯）",
+          "url": "https://card.firstbank.com.tw/sites/card/files/1565691134462"
         }
       ],
       "unmodelledBenefits": [
@@ -5902,7 +7098,7 @@
           "scope": "always"
         }
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -6475,7 +7671,7 @@
       ],
       "name": "滙豐Live+現金回饋卡",
       "network": "Visa",
-      "notes": "【把關重點】(1) App 只估一般消費 0.88% 與自動扣繳加碼 1%（每期上限 200 點）；日本餐廳等加碼（三大通路 3%、精選國家餐飲 1%，最高 5.88%）依商店類別代碼判斷，App 看不到，列在未估算的權益。(2) 國外交易手續費：官方只寫「持卡人並應繳付國外交易手續費，倘有國外交易有退貨之情形，交易手續費將不退還，國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)。」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這個數字是保守假設。(3) 歐盟 27 國與英國實體商店沒有回饋。(4) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。(5) 現金積點不會自動折抵，要自己兌換，24 個月到期。(6) 不需要登錄。 Network Visa (product image 14315-live-plus-visa-card). Annual fee NT$2,000 (fee schedule). Read 2026-12-22 with curl from the official product page, the 現金積點活動辦法 PDF, the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement and the credit-card fee schedule (text extracted locally).",
+      "notes": "【把關重點】(1) App 只估一般消費 0.88% 與自動扣繳加碼 1%（每期上限 200 點）；日本餐廳等加碼（三大通路 3%、精選國家餐飲 1%，最高 5.88%）依商店類別代碼判斷，App 看不到，列在未估算的權益。(2) 國外交易手續費 1.5%：信用卡約定條款寫「國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)」；滙豐金融服務收費標準對 VISA／MasterCard 國際組織寫明「除各信用卡國際組織應收取之費用外，每筆另按消費金額百分之零點五計收，共計為消費金額百分之一點五」，App 以 1.5% 計算。銀行也寫明國際組織費率「可能隨時變更，並詳載於信用卡帳單背面」，國外交易退貨時手續費不退。(3) 歐盟 27 國與英國實體商店沒有回饋。(4) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。(5) 現金積點不會自動折抵，要自己兌換，24 個月到期。(6) 不需要登錄。 Network Visa (product image 14315-live-plus-visa-card). Annual fee NT$2,000 (fee schedule). Read 2026-12-22 with curl from the official product page, the 現金積點活動辦法 PDF, the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement and the credit-card fee schedule (text extracted locally).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -6517,6 +7713,16 @@
           "retrievedAt": "2026-12-22T09:34:21+08:00",
           "title": "滙豐銀行 信用卡收費標準（國外交易手續費、年費）",
           "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/help/tariffs-credit-card.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 金融服務收費標準（說明1 國外交易授權結匯手續費：國際組織費用＋0.5%，共計 1.5%）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/banking-services-tariffs.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 信用卡用卡須知（1-9 國外交易授權結匯：國際組織費率詳載於帳單背面）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/instruction.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -6533,7 +7739,7 @@
           "scope": "always"
         }
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -6889,7 +8095,7 @@
       ],
       "name": "現金回饋御璽卡",
       "network": "Visa",
-      "notes": "【把關重點】(1) 海外 2.22%、國內 1.22%，無上限、不用登錄。(2) 國外交易手續費：官方只寫「持卡人並應繳付國外交易手續費，倘有國外交易有退貨之情形，交易手續費將不退還，國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)。」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這個數字是保守假設。(3) 歐盟 27 國與英國實體商店沒有回饋；飛機上等不收國外交易手續費的海外交易也沒有。(4) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。(5) 現金積點可設定「自動折抵」或「帳戶累積」（持卡期間終身有效），停卡時未兌換的點數失效。 Network Visa (handbook: 「滙豐(台灣)威士現金回饋御璽卡現金積點活動辦法」). Annual fee NT$2,000 (waived with e-statement). Read 2026-12-22 with curl from the official product page (full 現金積點活動辦法), the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule and the benefits handbook (text extracted locally).",
+      "notes": "【把關重點】(1) 海外 2.22%、國內 1.22%，無上限、不用登錄。(2) 國外交易手續費 1.5%：信用卡約定條款寫「國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)」；滙豐金融服務收費標準對 VISA／MasterCard 國際組織寫明「除各信用卡國際組織應收取之費用外，每筆另按消費金額百分之零點五計收，共計為消費金額百分之一點五」，App 以 1.5% 計算。銀行也寫明國際組織費率「可能隨時變更，並詳載於信用卡帳單背面」，國外交易退貨時手續費不退。(3) 歐盟 27 國與英國實體商店沒有回饋；飛機上等不收國外交易手續費的海外交易也沒有。(4) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。(5) 現金積點可設定「自動折抵」或「帳戶累積」（持卡期間終身有效），停卡時未兌換的點數失效。 Network Visa (handbook: 「滙豐(台灣)威士現金回饋御璽卡現金積點活動辦法」). Annual fee NT$2,000 (waived with e-statement). Read 2026-12-22 with curl from the official product page (full 現金積點活動辦法), the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule and the benefits handbook (text extracted locally).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -6931,6 +8137,16 @@
           "retrievedAt": "2026-12-22T09:34:21+08:00",
           "title": "滙豐銀行 信用卡權益手冊（旅遊積分回饋、飛行優惠計劃規定）",
           "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/previleges.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 金融服務收費標準（說明1 國外交易授權結匯手續費：國際組織費用＋0.5%，共計 1.5%）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/banking-services-tariffs.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 信用卡用卡須知（1-9 國外交易授權結匯：國際組織費率詳載於帳單背面）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/instruction.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -6939,7 +8155,7 @@
         "新戶首刷禮（2026/10/1–12/31 線上申辦，核卡後 30 天內新增一般消費滿 5,000 元送 1,000 元刷卡金，需電子／行動帳單並登入 HSBC Card+）、開戶同時辦卡加碼、揪友辦卡",
         "機場接送 675 元起、2,000 萬旅行平安險＋旅遊不便險、飯店美食最優 75 折；使用電子／行動帳單終身免年費"
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -7084,7 +8300,7 @@
       ],
       "name": "滙豐旅人御璽卡",
       "network": "Visa",
-      "notes": "【把關重點】(1) 這是旅遊積分（哩程）卡：App 以銀行公布的刷卡金價值估算（海外 2%、國內 1.66%，一次換 5,000 點才有），轉哩程的價值不估。(2) 國外交易手續費：官方只寫「持卡人並應繳付國外交易手續費，倘有國外交易有退貨之情形，交易手續費將不退還，國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)。」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這個數字是保守假設。(3) 歐盟／英國實體店的排除條款不適用旅人卡。(4) 年費 2,500 元。(5) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。(6) 不需要登錄。 Network Visa (御璽 = Visa Signature; the handbook lists its airport service under the Visa airport site). Read 2026-12-22 with curl from the official product page, the 紅利好點/旅遊積分計劃活動辦法, the 刷卡金 redemption page, the 飛行優惠計劃 page, the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule and the benefits handbook (text extracted locally).",
+      "notes": "【把關重點】(1) 這是旅遊積分（哩程）卡：App 以銀行公布的刷卡金價值估算（海外 2%、國內 1.66%，一次換 5,000 點才有），轉哩程的價值不估。(2) 國外交易手續費 1.5%：信用卡約定條款寫「國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)」；滙豐金融服務收費標準對 VISA／MasterCard 國際組織寫明「除各信用卡國際組織應收取之費用外，每筆另按消費金額百分之零點五計收，共計為消費金額百分之一點五」，App 以 1.5% 計算。銀行也寫明國際組織費率「可能隨時變更，並詳載於信用卡帳單背面」，國外交易退貨時手續費不退。(3) 歐盟／英國實體店的排除條款不適用旅人卡。(4) 年費 2,500 元。(5) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。(6) 不需要登錄。 Network Visa (御璽 = Visa Signature; the handbook lists its airport service under the Visa airport site). Read 2026-12-22 with curl from the official product page, the 紅利好點/旅遊積分計劃活動辦法, the 刷卡金 redemption page, the 飛行優惠計劃 page, the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule and the benefits handbook (text extracted locally).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -7141,6 +8357,16 @@
           "retrievedAt": "2026-12-22T09:34:21+08:00",
           "title": "滙豐銀行 信用卡權益手冊（旅遊積分回饋、飛行優惠計劃規定）",
           "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/previleges.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 金融服務收費標準（說明1 國外交易授權結匯手續費：國際組織費用＋0.5%，共計 1.5%）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/banking-services-tariffs.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 信用卡用卡須知（1-9 國外交易授權結匯：國際組織費率詳載於帳單背面）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/instruction.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -7149,7 +8375,7 @@
         "每年 2 次免費機場接送、2 次機場貴賓室、2,000 萬公共旅遊平安險與旅遊不便險",
         "精選商店旅遊積分折抵（每 1,000 點折 50 元，單筆最低 200 元）、公益捐款兌換"
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -8258,7 +9484,7 @@
       ],
       "name": "鈦金商旅卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 國外 2%、國內 0.4%，無上限、不用登錄，但官網寫「本權益有效期限2026/1/1~2026/12/31止」，2027 年的回饋尚未公告；美英日韓加碼 3%（超過 8,000 元部分、每期上限 1,000 元、需登錄）也只到 2026/12/31。(2) 賞楓踏雪：2026/11/1–2027/2/28 海外實體店（限實體卡、非新臺幣）與指定航空／旅行社當月滿 2 萬加碼 2.5%，每人每月上限 3,000 元，限量 3,500 名登錄。(3) 國外交易手續費：官方只寫「加計應向各該國際組織給付之手續費及以交易金額百分之零點五計算之國外交易服務費」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這是保守假設。(4) 官網沒提 Apple Pay／QUICPay，App 一律不算。 Network Mastercard (product page: 「MasterCard國際組織不定期優惠」). Annual fee: first year free; next year free with NT$60,000 spend or 12 transactions. Cash back is credited to the next statement and only offsets card spending. Rounding not stated by the bank; floor per period assumed (conservative). Read 2026-12-22 with curl (text extracted locally).",
+      "notes": "【把關重點】(1) 國外 2%、國內 0.4%，無上限、不用登錄，但官網寫「本權益有效期限2026/1/1~2026/12/31止」，2027 年的回饋尚未公告；美英日韓加碼 3%（超過 8,000 元部分、每期上限 1,000 元、需登錄）也只到 2026/12/31。(2) 賞楓踏雪：2026/11/1–2027/2/28 海外實體店（限實體卡、非新臺幣）與指定航空／旅行社當月滿 2 萬加碼 2.5%，每人每月上限 3,000 元，限量 3,500 名登錄。(3) 國外交易手續費合計 1.5%：臺灣企銀金融服務費用收取表（115.9）第 79 項寫明「Currently, Visa and MasterCard charge both NT dollar and non-NT dollar transactions a service charge that sums up to 1% of the transaction amount」，再加「交易金額百分之零點五計算之本行手續費」；鈦金商旅卡是 MasterCard，所以合計 1.5%，購貨交易的手續費不因退貨而退還。(4) 官網沒提 Apple Pay／QUICPay，App 一律不算。 Network Mastercard (product page: 「MasterCard國際組織不定期優惠」). Annual fee: first year free; next year free with NT$60,000 spend or 12 transactions. Cash back is credited to the next statement and only offsets card spending. 陷阱：銀行沒有寫明現金回饋的小數進位方式（只寫「現金回饋係以當期入帳之新增消費減去退貨(稅)消費之淨額計算」），App 以對持卡人最保守的每期無條件捨去計算。 Read 2026-12-22 with curl (text extracted locally); fee total from the 金融服務費用收取表 115.9 PDF.",
       "paymentMethods": [
         "physicalCard",
         "online"
@@ -8294,6 +9520,11 @@
           "retrievedAt": "2026-12-22T11:27:52+08:00",
           "title": "臺灣企銀 信用卡約定條款（第十六條 國外交易授權結匯）",
           "url": "https://www.tbb.com.tw/zh-tw/-/media/tbb/files/zh-tw/about/information/download/adhesion-contract/creditcard/credit-card-terms.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T11:55:00+08:00",
+          "title": "臺灣企銀 金融服務費用收取表（115.9，第 79 項 國外交易清算手續費）",
+          "url": "https://www.tbb.com.tw/zh-tw/-/media/tbb/files/zh-tw/about/information/charge/overview/charge-overview.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -8304,7 +9535,7 @@
         "機場貴賓室（當年最多 4 次，需刷機票／團費滿 2 萬或年度一般消費每滿 15 萬）、年度消費 50 萬元起免費機場接送（需登錄）、機場停車、市區停車、旅遊平安險最高 3,000 萬元",
         "新戶首刷禮 500 元刷卡金與加碼禮（2026/1/1–12/31）"
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -9804,7 +11035,7 @@
       ],
       "name": "富邦Costco聯名卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 國外加碼（國外實體店 +4%、精選旅遊通路 +2%）只到 2026/12/31，每月都要登錄、每月限 5 萬名，2027 年條款還沒公布；2027/1/1 起國外只剩原權益 1%（店外 1% 的期間官網寫到 2027/12/31）。(2) 加碼每月每戶上限 600 元。(3) 富邦把 Apple Pay 列為第三方支付，國外加碼用 Apple Pay 保守視為不算；店外 1% 條文也沒寫 Apple Pay，只有台灣 Costco 店內明寫 Apple Pay 有 2%。(4) 一般消費排除「便利商店消費」，保守視為日本超商也沒有回饋；交通卡儲值也不算。(5) 國外交易手續費：官方只寫「加計本行應向各該國際組織給付之手續費，及發卡機構以交易金額百分之 0.5 計算之國外交易服務費後結付 (各國際組織收取費率係依該組織規定，調整亦同)」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這個數字是保守假設。(6) 好多金只能折抵台灣 Costco 會費或店內消費。Network Mastercard (「刷富邦Costco聯名卡mastercard卡」; card levels 世界卡／鈦商卡／鈦金卡). Rounding: base reward per transaction (四捨五入), campaign bonus on the monthly total (四捨五入). Read 2026-12-22 from the official product pages (full HTML text) and the fee schedule PDF.",
+      "notes": "【把關重點】(1) 國外加碼（國外實體店 +4%、精選旅遊通路 +2%）只到 2026/12/31，每月都要登錄、每月限 5 萬名，2027 年條款還沒公布；2027/1/1 起國外只剩原權益 1%（店外 1% 的期間官網寫到 2027/12/31）。(2) 加碼每月每戶上限 600 元。(3) 富邦把 Apple Pay 列為第三方支付，國外加碼用 Apple Pay 保守視為不算；店外 1% 條文也沒寫 Apple Pay，只有台灣 Costco 店內明寫 Apple Pay 有 2%。(4) 一般消費排除「便利商店消費」，保守視為日本超商也沒有回饋；交通卡儲值也不算。(5) 陷阱：銀行沒有寫明國際組織收取的費率與國外交易手續費合計（費用說明 PDF 只寫「加計本行應向各該國際組織給付之手續費，及發卡機構以交易金額百分之 0.5 計算之國外交易服務費後結付 (各國際組織收取費率係依該組織規定，調整亦同)」，信用卡約定條款第十六條與會員權益手冊也沒寫費率），App 以對持卡人最保守的常見較高合計 1.5%（0.5% + 國際組織 1%）計算。(6) 好多金只能折抵台灣 Costco 會費或店內消費。Network Mastercard (「刷富邦Costco聯名卡mastercard卡」; card levels 世界卡／鈦商卡／鈦金卡). Rounding: base reward per transaction (四捨五入), campaign bonus on the monthly total (四捨五入). Read 2026-12-22 from the official product pages (full HTML text) and the fee schedule PDF.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -9836,6 +11067,16 @@
           "retrievedAt": "2026-12-22T11:30:13+08:00",
           "title": "台北富邦銀行 信用卡活動登錄",
           "url": "https://www.fubon.com/banking/event/credit_card/20170718A/index.html"
+        },
+        {
+          "retrievedAt": "2026-12-22T11:55:00+08:00",
+          "title": "台北富邦銀行 信用卡約定條款（第十六條 國外交易授權結匯）",
+          "url": "https://www.fubon.com/banking/document/personal/credit_card/TW/creditcard_provision.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T11:55:00+08:00",
+          "title": "富邦信用卡會員權益手冊（115年7月版，外幣消費之匯率及國外交易服務費如何計算）",
+          "url": "https://www.fubon.com/banking/document/personal/credit_card/TW/card_rights_02.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -9847,7 +11088,7 @@
         "好多金只能折抵台灣 Costco 會費或店內消費（店內折抵每年 1–2 月開放），每年 3/31 歸零前一年 2/1 至當年 1/31 累積未用的好多金。"
       ],
       "userConditions": [],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -10582,7 +11823,8 @@
           "eligibility": {
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores"
               ]
             },
             "paymentMethods": [
@@ -10590,7 +11832,208 @@
               "online"
             ],
             "regions": [
-              "ANY"
+              "TW",
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GL",
+              "GM",
+              "GN",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WS",
+              "XK",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
             ]
           },
           "evidence": [
@@ -10613,12 +12056,120 @@
               "field": "eligibility.merchants",
               "quote": "本行所稱之「一般消費」，係排除透過聯合信用卡處理中心小額支付平台之特約商店之消費(如便利超商、速食店、停車費等)、特約商店分期付款消費、…自動加值金、稅款、基金、境外投資交易平臺(如eToro…等)之交易款項、…",
               "sourceIndex": 4
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 7
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 7
             }
           ],
           "id": "ipass-base-1-2026",
           "kind": "percentage",
           "name": "一般消費 1%",
-          "notes": "陷阱：這個 1% 的活動期間只到 2026/12/31，2027 年的一般消費回饋官網尚未公布；2027/1/1 起 App 對日韓以外（含台灣）的消費一律不算回饋。陷阱：官網沒寫活動期間看消費日還是入帳日，回饋又是算「新增一般消費」，App 保守以入帳日計：12 月底的消費若 2027 年才入帳，可能不算。陷阱：官網沒提 Apple Pay、QUICPay 算不算這 1%，App 只算實體卡與網路刷卡。陷阱：一銀的「一般消費」排除自動加值金，Suica／PASMO／ICOCA 儲值不算。陷阱：回饋是刷卡金，6 個月內沒折抵完會歸零。 The bank's worked example multiplies the whole statement by 1% (「將於次期帳單新增1%刷卡金回饋7,900元（NT$790,000×1%）」) and the amount includes 國外消費, so the layer covers every region. Rounding: 「※ 1%刷卡金回饋計算至新臺幣元為止，小數點第一位將無條件捨去。」",
+          "notes": "陷阱：這個 1% 的活動期間只到 2026/12/31，2027 年的一般消費回饋官網尚未公布；2027/1/1 起 App 對日韓以外（含台灣）的消費一律不算回饋。陷阱：官網沒寫活動期間看消費日還是入帳日，回饋又是算「新增一般消費」，App 保守以入帳日計：12 月底的消費若 2027 年才入帳，可能不算。陷阱：官網沒提 Apple Pay、QUICPay 算不算這 1%，App 只算實體卡與網路刷卡。陷阱：一銀的「一般消費」定義（常見問答，本行最新公告）排除自動加值金、超商消費、部分歐洲國家實體商店等；App 不算 Suica／PASMO／ICOCA 儲值、日本便利商店，歐洲這些國家只算網購。陷阱：回饋是刷卡金，6 個月內沒折抵完會歸零。 The bank's worked example multiplies the whole statement by 1% (「將於次期帳單新增1%刷卡金回饋7,900元（NT$790,000×1%）」) and the amount includes 國外消費, so the layer covers every region. Rounding: 「※ 1%刷卡金回饋計算至新臺幣元為止，小數點第一位將無條件捨去。」",
+          "paymentHint": "實體卡最保險",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2026-12-31",
+            "start": "2026-01-01"
+          }
+        },
+        {
+          "eligibility": {
+            "channels": [
+              "online"
+            ],
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "online"
+            ],
+            "regions": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "IS",
+              "LI",
+              "NO",
+              "GB"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "活動期間以「一卡通聯名卡」刷卡新增一般消費均享1%刷卡金回饋，刷越多回饋越多，回饋無上限！",
+              "sourceIndex": 2
+            },
+            {
+              "field": "window.start",
+              "quote": "一卡通聯名卡1%回饋無上限 活動期間 2026.1.1~2026.12.31",
+              "sourceIndex": 2
+            },
+            {
+              "field": "window.end",
+              "quote": "一卡通聯名卡1%回饋無上限 活動期間 2026.1.1~2026.12.31",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行所稱之「一般消費」，係排除透過聯合信用卡處理中心小額支付平台之特約商店之消費(如便利超商、速食店、停車費等)、特約商店分期付款消費、…自動加值金、稅款、基金、境外投資交易平臺(如eToro…等)之交易款項、…",
+              "sourceIndex": 4
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 7
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 7
+            }
+          ],
+          "id": "ipass-base-1-2026-europe-online",
+          "kind": "percentage",
+          "name": "一般消費 1%（歐洲網購）",
+          "notes": "歐洲部分國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）只有網購算一般消費，實體商店不算。 Online-only twin of ipass-base-1-2026 for the countries whose in-store spending First Bank excludes.",
           "paymentHint": "實體卡最保險",
           "period": {
             "dateBasis": "postingDate",
@@ -10708,7 +12259,7 @@
       ],
       "name": "一卡通聯名卡",
       "network": "Visa",
-      "notes": "【把關重點】(1) 日韓實體店用日圓／韓元刷 3.5%（含原 1%、無上限）官網只公布 2027/1/1–6/30，要第一銀行帳戶自動扣繳＋只收電子帳單；Apple Pay 可以，QUICPay、網購、儲值、條碼支付不算；次月 15 日前要請款入帳。(2) 2026/12/22–12/31 的日韓 3.5% 條款官網已換掉，App 這段只算 1%。(3) 一般消費 1% 只到 2026/12/31，2027 年條款未公布，2027 起日韓以外的消費 App 不算回饋。(4) 陷阱：國外交易手續費官網只寫「發卡機構以交易金額百分之零點五計算之國外交易服務費」加國際組織手續費，沒寫總額，App 以常見總額 1.5%（Visa 1% + 一銀 0.5%）估算。(5) 回饋是刷卡金，6 個月沒折抵歸零。 Network: the card page lists the 璀璨版 under 御璽卡 (Visa Signature tier): 「御璽卡優惠內容及使用條件詳見」 and the fee table 「年費說明 御璽卡」. Foreign fee assumed: 「加計發卡機構應向各該國際組織給付之手續費及發卡機構以交易金額百分之零點五計算之國外交易服務費後結付」 (network share not stated; 1% assumed). Rounding: floor per statement, from the bank's worked example.",
+      "notes": "【把關重點】(1) 日韓實體店用日圓／韓元刷 3.5%（含原 1%、無上限）官網只公布 2027/1/1–6/30，要第一銀行帳戶自動扣繳＋只收電子帳單；Apple Pay 可以，QUICPay、網購、儲值、條碼支付不算；次月 15 日前要請款入帳。(2) 2026/12/22–12/31 的日韓 3.5% 條款官網已換掉，App 這段只算 1%。(3) 一般消費 1% 只到 2026/12/31，2027 年條款未公布，2027 起日韓以外的消費 App 不算回饋。(4) 陷阱：銀行沒有寫明國際組織手續費的費率和國外交易手續費總額（信用卡約定條款第十六條與「利率及各項費用說明」只寫「加計發卡機構應向各該國際組織給付之手續費及發卡機構以交易金額百分之零點五計算之國外交易服務費後結付」，常見問答、卡片使用須知與簽帳金融卡約定事項也沒寫國際組織費率），App 以對持卡人最保守的常見總額 1.5%（國際組織 1% + 一銀 0.5%）計算。(5) 回饋是刷卡金，6 個月沒折抵歸零。(6) 陷阱：一銀最新公告的「一般消費」定義排除部分歐洲國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）的實體商店消費，這張卡不在例外卡別內，App 在這些國家只算網購。陷阱：同一定義把「超商消費」列為排除，銀行沒有寫明是否只限國內，App 以對持卡人最保守的算法不算日本便利商店（7-Eleven、全家、LAWSON）。陷阱：定義只寫排除「自動加值金」，銀行沒有寫明 Suica／PASMO／ICOCA 等日本交通卡儲值算不算一般消費，App 以對持卡人最保守的算法不算。日韓 3.5% 活動有自己的消費定義，不受這三項影響。 Network: the card page lists the 璀璨版 under 御璽卡 (Visa Signature tier): 「御璽卡優惠內容及使用條件詳見」 and the fee table 「年費說明 御璽卡」. Foreign fee: First Bank states only the formula (organisation fee + 0.5%); 1.5% total is the conservative final value. Rounding: floor per statement, from the bank's worked example.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -10755,6 +12306,16 @@
           "retrievedAt": "2026-12-22T11:30:03+08:00",
           "title": "【2026年7-12月首刷禮最高500元】 - 信用卡 | 第一銀行",
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565711836823"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "常見問答 | 第一銀行（一般消費定義：本行最新公告）",
+          "url": "https://card.firstbank.com.tw/sites/card/CardFaq"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "第一銀行 信用卡約定條款（202406，第十六條 國外交易授權結匯）",
+          "url": "https://card.firstbank.com.tw/sites/card/files/1565691134462"
         }
       ],
       "unmodelledBenefits": [
@@ -10769,7 +12330,7 @@
           "scope": "always"
         }
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -10785,7 +12346,8 @@
           "eligibility": {
             "merchants": {
               "exclude": [
-                "transit-topup"
+                "transit-topup",
+                "jp-convenience-stores"
               ]
             },
             "paymentMethods": [
@@ -10793,7 +12355,208 @@
               "online"
             ],
             "regions": [
-              "ANY"
+              "TW",
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GL",
+              "GM",
+              "GN",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WS",
+              "XK",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
             ]
           },
           "evidence": [
@@ -10811,12 +12574,110 @@
               "field": "eligibility.merchants",
               "quote": "本行所稱之「一般消費」，係排除透過聯合信用卡處理中心小額支付平台之特約商店之消費(如便利超商、速食店、停車費等)、特約商店分期付款消費、…自動加值金、稅款、基金、境外投資交易平臺(如eToro…等)之交易款項、…",
               "sourceIndex": 4
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 9
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 9
             }
           ],
           "id": "icash-points-15-1",
           "kind": "percentage",
           "name": "紅利點數 每 15 元 1 點（約 0.33%）",
-          "notes": "陷阱：回饋是紅利點數不是現金；App 用一銀「紅利自動折抵特定用途刷卡金」的 100 點折 5 元估值（每點 0.05 元，15 元 1 點≈0.33%，無條件捨去到 0.33%）。這種折抵只能折 icash／悠遊卡／一卡通自動加值金或基金手續費，每次要有 2,000 點以上；換商品或到特約商店折抵的價值不同（官網寫特店最高 50 點折 3 元）；「折抵特定用途刷卡金」頁面寫的期間是「即日起-2026/12/31」，2027 年起銀行可能改折抵項目。陷阱：在國外只有這 0.33%，扣掉約 1.5% 國外交易手續費後是負的。陷阱：官網沒提 Apple Pay（日本會走 QUICPay）算不算，App 只算實體卡與網路刷卡。陷阱：一銀的「一般消費」排除自動加值金，Suica／PASMO／ICOCA 儲值不算。 Points accrual has no stated end date; value per point from the PDF (dated 2024-06-04 in its file name). The 特定用途 page also lists 「icash自動加值金」 as an offset item.",
+          "notes": "陷阱：回饋是紅利點數不是現金；App 用一銀「紅利自動折抵特定用途刷卡金」的 100 點折 5 元估值（每點 0.05 元，15 元 1 點≈0.33%，無條件捨去到 0.33%）。這種折抵只能折 icash／悠遊卡／一卡通自動加值金或基金手續費，每次要有 2,000 點以上；換商品或到特約商店折抵的價值不同（官網寫特店最高 50 點折 3 元）；「折抵特定用途刷卡金」頁面寫的期間是「即日起-2026/12/31」，2027 年起銀行可能改折抵項目。陷阱：在國外只有這 0.33%，扣掉約 1.5% 國外交易手續費後是負的。陷阱：官網沒提 Apple Pay（日本會走 QUICPay）算不算，App 只算實體卡與網路刷卡。陷阱：一銀的「一般消費」定義（常見問答，本行最新公告）排除自動加值金、超商消費、部分歐洲國家實體商店等；App 不算 Suica／PASMO／ICOCA 儲值、日本便利商店，歐洲這些國家只算網購。 Points accrual has no stated end date; value per point from the PDF (dated 2024-06-04 in its file name). The 特定用途 page also lists 「icash自動加值金」 as an offset item.",
+          "paymentHint": "實體卡最保險",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.0033,
+          "verification": "verified"
+        },
+        {
+          "eligibility": {
+            "channels": [
+              "online"
+            ],
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "online"
+            ],
+            "regions": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "IS",
+              "LI",
+              "NO",
+              "GB"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "刷icash聯名卡一般消費(請點選)每15元即可累積紅利點數1點，讓您更快速累積，兌換超值好禮(正附卡合併計算，採小數點後無條件捨去)。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "rate",
+              "quote": "二、每次折抵 (轉換) 時紅利點數須達2,000點以上始可進行折抵 (轉換) ，以100點為計算單位，每100點折抵 (轉換) 消費款項5元，最多可折抵 (轉換) 至10,000點。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行所稱之「一般消費」，係排除透過聯合信用卡處理中心小額支付平台之特約商店之消費(如便利超商、速食店、停車費等)、特約商店分期付款消費、…自動加值金、稅款、基金、境外投資交易平臺(如eToro…等)之交易款項、…",
+              "sourceIndex": 4
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "部分歐洲地區國家實體商店消費(註)，但持Glory+世界卡、義享世界卡、個人鈦金商旅卡、雙幣鈦金商旅卡、個人御璽商旅卡、桃園市市民卡聯名卡、桃園市認同卡之消費則不在此限。",
+              "sourceIndex": 9
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "超商消費、生活繳費、全盈支付(全盈+PAY)之超商消費、icash Pay之超商消費。",
+              "sourceIndex": 9
+            }
+          ],
+          "id": "icash-points-15-1-europe-online",
+          "kind": "percentage",
+          "name": "紅利點數 每 15 元 1 點（歐洲網購）",
+          "notes": "歐洲部分國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）只有網購算一般消費，實體商店不算。 Online-only twin of icash-points-15-1 for the countries whose in-store spending First Bank excludes.",
           "paymentHint": "實體卡最保險",
           "period": {
             "dateBasis": "postingDate",
@@ -10828,7 +12689,7 @@
       ],
       "name": "icash聯名卡",
       "network": "JCB",
-      "notes": "【把關重點】(1) 這張卡日本消費只有紅利點數（15 元 1 點），App 以每點 0.05 元估約 0.33%，扣掉國外交易手續費是負的，日本消費不建議用。(2) 日韓 5% 只給 2026 下半年的新卡友（核卡 60 天內、要登錄、每戶上限 500 元），2027 年沒有公布日本回饋活動。(3) 陷阱：國外交易手續費官網只寫「發卡機構以交易金額百分之零點五計算之國外交易服務費」加國際組織手續費，沒寫總額，App 以 1.5%（JCB 1% + 一銀 0.5%）估算。(4) 官網沒提 Apple Pay／QUICPay，App 只算實體卡。 Network: card page 「JCB晶緻卡獨享禮遇」 and fee table 「年費說明 晶緻卡」. Foreign fee assumed: 「加計發卡機構應向各該國際組織給付之手續費及發卡機構以交易金額百分之零點五計算之國外交易服務費後結付」 (network share not stated; 1% assumed).",
+      "notes": "【把關重點】(1) 這張卡日本消費只有紅利點數（15 元 1 點），App 以每點 0.05 元估約 0.33%，扣掉國外交易手續費是負的，日本消費不建議用。(2) 日韓 5% 只給 2026 下半年的新卡友（核卡 60 天內、要登錄、每戶上限 500 元），2027 年沒有公布日本回饋活動。(3) 陷阱：銀行沒有寫明國際組織手續費的費率和國外交易手續費總額（信用卡約定條款第十六條與「利率及各項費用說明」只寫「加計發卡機構應向各該國際組織給付之手續費及發卡機構以交易金額百分之零點五計算之國外交易服務費後結付」，常見問答、卡片使用須知與簽帳金融卡約定事項也沒寫國際組織費率），App 以對持卡人最保守的常見總額 1.5%（國際組織 1% + 一銀 0.5%）計算。(4) 官網沒提 Apple Pay／QUICPay，App 只算實體卡。(5) 陷阱：一銀最新公告的「一般消費」定義排除部分歐洲國家（歐盟 27 國、冰島、列支敦斯登、挪威、英國）的實體商店消費，這張卡不在例外卡別內，App 在這些國家只算網購。陷阱：同一定義把「超商消費」列為排除，銀行沒有寫明是否只限國內，App 以對持卡人最保守的算法不算日本便利商店（7-Eleven、全家、LAWSON）。陷阱：定義只寫排除「自動加值金」，銀行沒有寫明 Suica／PASMO／ICOCA 等日本交通卡儲值算不算一般消費，App 以對持卡人最保守的算法不算。 Network: card page 「JCB晶緻卡獨享禮遇」 and fee table 「年費說明 晶緻卡」. Foreign fee: First Bank states only the formula (organisation fee + 0.5%); 1.5% total is the conservative final value.",
       "paymentMethods": [
         "physicalCard",
         "online"
@@ -10884,6 +12745,16 @@
           "retrievedAt": "2026-12-22T11:30:03+08:00",
           "title": "JCB晶緻卡獨享禮遇 - 信用卡 | 第一銀行",
           "url": "https://card.firstbank.com.tw/sites/card/zh_TW/1565710103101"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "常見問答 | 第一銀行（一般消費定義：本行最新公告）",
+          "url": "https://card.firstbank.com.tw/sites/card/CardFaq"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "第一銀行 信用卡約定條款（202406，第十六條 國外交易授權結匯）",
+          "url": "https://card.firstbank.com.tw/sites/card/files/1565691134462"
         }
       ],
       "unmodelledBenefits": [
@@ -10891,7 +12762,7 @@
         "JCB 晶緻卡專屬禮遇（2027/1/1–12/31，由 JCB 舉辦）：日本／韓國旅宿、機場接送、行李配送、Klook、KKday、日系餐廳等折扣，條件依 JCB 網站，App 不估。",
         "國內：7-ELEVEN 門市 10% OPENPOINT、指定通路 10% OPENPOINT、icashPay／全支付等便利支付 3%（每月上限 300 元）、icash 自動加值 2%（每月上限 50 元）、美食外送、藥妝滿額贈、指定餐廳現折：只限國內或需登錄，App 不估。"
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [
@@ -11315,12 +13186,27 @@
               "field": "registration",
               "quote": "活動期間僅需登錄1次即可參加每月刷卡活動，自登錄當月始計算當月國內一般消費累積金額，不溯及既往。例如：2026/9/15登錄，則可參加2026/9/1~2027/2/28每月刷卡活動。",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "每月國內外一般消費累積滿10,000~29,999元",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "國內外一般消費累積活動",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "國外一般消費加碼門檻",
+              "sourceIndex": 1
             }
           ],
           "id": "pi-bonus-0_8",
           "kind": "percentage",
           "name": "每月一般消費滿 1 萬 加碼 0.8% P幣（需登錄）",
-          "notes": "陷阱：官網沒寫加碼是整個月的消費都給，還是只給超過門檻的部分；App 只算超過 1 萬元的部分（保守），實際可能較多。陷阱：加碼要登錄，從登錄當月才開始算，不溯及既往。陷阱：表格寫「國內外一般消費」，但登錄說明寫「當月國內一般消費累積金額」，活動頁的欄位又寫「國外一般消費加碼門檻」；App 依表格把國內外消費都算進門檻與加碼，若銀行只算國內，日本消費就沒有加碼。陷阱：門檻以日曆月、授權時間計，正附卡合併；App 只看到你記在這張卡的消費，沒記的國內消費不會算進門檻（只會少估）。陷阱：加碼每月每歸戶上限 3,000 P幣（與 2% 那一級合計）。陷阱：回饋是 Pi 拍錢包的 P 幣（1 P幣＝1元），只能在台灣的 Pi 拍錢包合作通路折抵，匯入後 180 天到期，不是現金；App 以 1 P幣＝NT$1 估算。陷阱：要先註冊 Pi 拍錢包 App、把這張卡綁進去，而且要申辦帳單 e 化，才有 P 幣。陷阱：便利商店（銀行公告寫四大超商，Pi 拍錢包說明寫便利商店）、Suica／PASMO／ICOCA 等儲值不給回饋；App 連日本的 7-Eleven、全家、LAWSON 與交通卡儲值都不算（保守）。陷阱：Pi 拍錢包說明另寫「連鎖速食店」的刷卡不給 P 幣；App 無法分辨速食店，在日本的麥當勞等速食連鎖刷卡可能被高估。陷阱：歐盟國家與英國的實體商店消費不算一般消費。陷阱：回饋條文沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。 Assumed value: threshold mode. The bank states the tiers (10,000~29,999 → +0.8%, 30,000+ → +2%, 「採擇優回饋」) but not whether the rate applies to the whole month or only the part above the threshold; per the skill rule the part above is modelled (fromThresholdOn). Tiers are stacked as +0.8% above 10,000 and a further +1.2% above 30,000 (= 2% above 30,000). The 3,000 P cap is printed in the 30,000 row; it is applied to both tiers together (conservative). Window by transaction date: 「以授權時間為準」.",
+          "notes": "陷阱：銀行沒有寫明加碼是整個月的一般消費都給，還是只給超過門檻的部分，App 以對持卡人最保守的「只算超過門檻的部分」計算：1 萬～3 萬元的部分加碼 0.8%，3 萬元以上的部分加碼 2%；若銀行是整月全額給，實際會比 App 多。陷阱：加碼要登錄，從登錄當月才開始算，不溯及既往。國外消費也算：加碼條件寫「每月國內外一般消費累積滿…」（產品頁與活動頁表格），活動頁欄名也是「國外一般消費加碼門檻」，App 把日本消費算進門檻與加碼；登錄說明裡「自登錄當月始計算當月國內一般消費累積金額」那句講的是從登錄當月開始累積、不溯及既往。陷阱：門檻以日曆月、授權時間計，正附卡合併；App 只看到你記在這張卡的消費，沒記的國內消費不會算進門檻（只會少估）。陷阱：加碼每月每歸戶上限 3,000 P幣（與 2% 那一級合計）。陷阱：回饋是 Pi 拍錢包的 P 幣（1 P幣＝1元），只能在台灣的 Pi 拍錢包合作通路折抵，匯入後 180 天到期，不是現金；App 以 1 P幣＝NT$1 估算。陷阱：要先註冊 Pi 拍錢包 App、把這張卡綁進去，而且要申辦帳單 e 化，才有 P 幣。陷阱：便利商店（銀行公告寫四大超商，Pi 拍錢包說明寫便利商店）、Suica／PASMO／ICOCA 等儲值不給回饋；App 連日本的 7-Eleven、全家、LAWSON 與交通卡儲值都不算（保守）。陷阱：Pi 拍錢包說明另寫「連鎖速食店」的刷卡不給 P 幣；App 無法分辨速食店，在日本的麥當勞等速食連鎖刷卡可能被高估。陷阱：歐盟國家與英國的實體商店消費不算一般消費。陷阱：回饋條文沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。 Final conservative value: threshold mode. The bank states the tiers (10,000~29,999 → +0.8%, 30,000+ → +2%, 「採擇優回饋」) but not whether the rate applies to the whole month or only the part above the threshold; per the skill rule the part above is modelled (fromThresholdOn). Tiers are stacked as +0.8% above 10,000 and a further +1.2% above 30,000 (= 2% above 30,000). The 3,000 P cap is printed in the 30,000 row; it is applied to both tiers together (conservative). Window by transaction date: 「以授權時間為準」.",
           "paymentHint": "實體卡最保險；先到 esun.co/jbnTO 登錄加碼（活動期間登錄 1 次）",
           "period": {
             "dateBasis": "transactionDate",
@@ -11337,7 +13223,7 @@
             "minimum": 10000,
             "mode": "fromThresholdOn"
           },
-          "verification": "pendingConfirmation",
+          "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2027-02-28",
@@ -11403,12 +13289,27 @@
               "field": "registration",
               "quote": "※ 加碼回饋需登錄，採擇優回饋，每月限領1次，2026/2/28~2026/8/31已登錄者，無須再次登錄。",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "每月國內外一般消費累積滿30,000元(含)以上",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "國內外一般消費累積活動",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "國外一般消費加碼門檻",
+              "sourceIndex": 1
             }
           ],
           "id": "pi-bonus-1_2",
           "kind": "percentage",
           "name": "每月一般消費滿 3 萬 再加碼 1.2% P幣（共加碼 2%，需登錄）",
-          "notes": "陷阱：官網沒寫加碼是整個月的消費都給，還是只給超過門檻的部分；App 只算超過 3 萬元的部分再加 1.2%（與 0.8% 那層合計為 2%，保守），實際可能較多。陷阱：表格寫「國內外一般消費」，但登錄說明寫「國內一般消費累積金額」；若銀行只算國內，日本消費就沒有加碼。陷阱：加碼每月每歸戶上限 3,000 P幣（與 0.8% 那一級合計）。陷阱：回饋是 Pi 拍錢包的 P 幣（1 P幣＝1元），只能在台灣的 Pi 拍錢包合作通路折抵，匯入後 180 天到期，不是現金；App 以 1 P幣＝NT$1 估算。陷阱：要先註冊 Pi 拍錢包 App、把這張卡綁進去，而且要申辦帳單 e 化，才有 P 幣。陷阱：便利商店（銀行公告寫四大超商，Pi 拍錢包說明寫便利商店）、Suica／PASMO／ICOCA 等儲值不給回饋；App 連日本的 7-Eleven、全家、LAWSON 與交通卡儲值都不算（保守）。陷阱：Pi 拍錢包說明另寫「連鎖速食店」的刷卡不給 P 幣；App 無法分辨速食店，在日本的麥當勞等速食連鎖刷卡可能被高估。陷阱：歐盟國家與英國的實體商店消費不算一般消費。陷阱：回饋條文沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。 The rate 0.012 is the increment 2% − 0.8% (「加碼2%P幣，最高3% P幣」 for 30,000+), so above 30,000 the two bonus layers add up to the stated 2%. Assumed value: threshold mode (part above the threshold), see pi-bonus-0_8.",
+          "notes": "陷阱：銀行沒有寫明加碼是整個月的一般消費都給，還是只給超過門檻的部分，App 以對持卡人最保守的「只算超過門檻的部分」計算：超過 3 萬元的部分再加 1.2%（與 0.8% 那層合計為 2%）；若銀行是整月全額給，實際會比 App 多。國外消費也算：加碼條件寫「每月國內外一般消費累積滿…」（產品頁與活動頁表格），活動頁欄名也是「國外一般消費加碼門檻」，App 把日本消費算進門檻與加碼；登錄說明裡「自登錄當月始計算當月國內一般消費累積金額」那句講的是從登錄當月開始累積、不溯及既往。陷阱：加碼每月每歸戶上限 3,000 P幣（與 0.8% 那一級合計）。陷阱：回饋是 Pi 拍錢包的 P 幣（1 P幣＝1元），只能在台灣的 Pi 拍錢包合作通路折抵，匯入後 180 天到期，不是現金；App 以 1 P幣＝NT$1 估算。陷阱：要先註冊 Pi 拍錢包 App、把這張卡綁進去，而且要申辦帳單 e 化，才有 P 幣。陷阱：便利商店（銀行公告寫四大超商，Pi 拍錢包說明寫便利商店）、Suica／PASMO／ICOCA 等儲值不給回饋；App 連日本的 7-Eleven、全家、LAWSON 與交通卡儲值都不算（保守）。陷阱：Pi 拍錢包說明另寫「連鎖速食店」的刷卡不給 P 幣；App 無法分辨速食店，在日本的麥當勞等速食連鎖刷卡可能被高估。陷阱：歐盟國家與英國的實體商店消費不算一般消費。陷阱：回饋條文沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。 The rate 0.012 is the increment 2% − 0.8% (「加碼2%P幣，最高3% P幣」 for 30,000+), so above 30,000 the two bonus layers add up to the stated 2%. Final conservative value: threshold mode (part above the threshold), see pi-bonus-0_8.",
           "paymentHint": "實體卡最保險；先到 esun.co/jbnTO 登錄加碼（活動期間登錄 1 次）",
           "period": {
             "dateBasis": "transactionDate",
@@ -11425,7 +13326,7 @@
             "minimum": 30000,
             "mode": "fromThresholdOn"
           },
-          "verification": "pendingConfirmation",
+          "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2027-02-28",
@@ -11435,7 +13336,7 @@
       ],
       "name": "玉山 Pi 拍錢包信用卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 回饋是 Pi 拍錢包 P 幣（1 P幣＝1元，只能在台灣 Pi 拍錢包合作通路折抵，180 天到期），要先註冊 Pi 拍錢包 App 綁卡並申辦帳單 e 化。(2) 日本消費：基本 1% 無上限；每月一般消費滿 1 萬／3 萬且已登錄（esun.co/jbnTO）再加碼 0.8%／2%，每月上限 3,000 P幣；官網沒寫加碼是整月金額還是超過門檻的部分，App 只算超過門檻的部分（保守）。(3) 國外交易服務費 1.5%（Mastercard），DCC 以新臺幣結帳也收 1.5%；扣掉手續費後日本消費實際淨回饋偏低。(4) 活動到 2027/2/28，之後條款還沒公布。(5) 便利商店、交通卡儲值、歐盟實體消費不算；Pi 拍錢包說明另排除連鎖速食店。(6) 回饋條文沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。(7) 冬日旅行季（全玉山卡合併累積）不在 Pi 卡重複估。 Foreign fee from the E.SUN fee page: table 「MasterCard | 1.5% | 1.5%」 (國外以新臺幣交易 / 外幣交易) and 「若商店使用刷卡當下匯率轉換為新臺幣結帳 「DCC (動態貨幣轉換) 機制」，您仍須加付1.5%之國外交易服務費。」. Rounding: 「2025/3/1起每筆消費採無條件捨去法計算P幣回饋」 (per transaction; the engine floors the sum of a transaction's layers, which can overstate by under NT$1 per purchase). Apple Pay / Google Pay are not named on the Pi pages; card-level paymentMethods list only physical card and online. The base and bonus both sit under 「活動期間：2026/9/1～2027/2/28」; no 2027-03 onward terms are published. Read 2026-12-22 with curl from the official pages (full text): Pi product page, Pi event page, E.SUN fee page, E.SUN exclusion notice (dated 2026-12-01), 冬日旅行季 page, and the Pi wallet FAQ that the product page links for P-coin exclusions (used only for exclusions, no numbers).",
+      "notes": "【把關重點】(1) 回饋是 Pi 拍錢包 P 幣（1 P幣＝1元，只能在台灣 Pi 拍錢包合作通路折抵，180 天到期），要先註冊 Pi 拍錢包 App 綁卡並申辦帳單 e 化。(2) 日本消費：基本 1% 無上限；每月一般消費滿 1 萬／3 萬且已登錄（esun.co/jbnTO）再加碼 0.8%／2%，每月上限 3,000 P幣；陷阱：銀行沒有寫明加碼是整月金額還是超過門檻的部分，App 以對持卡人最保守的「只算超過門檻的部分」計算。國外消費算進門檻與加碼（表格寫「國內外一般消費」）。(3) 國外交易服務費 1.5%（Mastercard），DCC 以新臺幣結帳也收 1.5%；扣掉手續費後日本消費實際淨回饋偏低。(4) 活動到 2027/2/28，之後條款還沒公布。(5) 便利商店、交通卡儲值、歐盟實體消費不算；Pi 拍錢包說明另排除連鎖速食店。(6) 回饋條文沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。(7) 冬日旅行季（全玉山卡合併累積）不在 Pi 卡重複估。 Foreign fee from the E.SUN fee page: table 「MasterCard | 1.5% | 1.5%」 (國外以新臺幣交易 / 外幣交易) and 「若商店使用刷卡當下匯率轉換為新臺幣結帳 「DCC (動態貨幣轉換) 機制」，您仍須加付1.5%之國外交易服務費。」. Rounding: 「2025/3/1起每筆消費採無條件捨去法計算P幣回饋」 (per transaction; the engine floors the sum of a transaction's layers, which can overstate by under NT$1 per purchase). Apple Pay / Google Pay are not named on the Pi pages; card-level paymentMethods list only physical card and online. The base and bonus both sit under 「活動期間：2026/9/1～2027/2/28」; no 2027-03 onward terms are published. Read 2026-12-22 with curl from the official pages (full text): Pi product page, Pi event page, E.SUN fee page, E.SUN exclusion notice (dated 2026-12-01), 冬日旅行季 page, and the Pi wallet FAQ that the product page links for P-coin exclusions (used only for exclusions, no numbers).",
       "paymentMethods": [
         "physicalCard",
         "online"
@@ -11498,7 +13399,7 @@
           "scope": "always"
         }
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -12367,7 +14268,7 @@
       ],
       "name": "滙豐匯鑽卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 一般消費 1%（國內外相同、無上限）；指定通路 3%＝基本 1%＋加碼 2%，加碼 2% 每期帳單上限 1,333 點（3% 合計約 2,000 元），超過只剩 1%；不需要登錄。(2) 日本實體店只有 1%，扣掉約 1.5% 國外交易手續費是負的；對日本旅遊有用的是在 Agoda／Booking.com 網站上付款的訂房、PayPal、DOKODEMO 等指定通路（3%）。(3) 國外交易手續費：官方只寫「持卡人並應繳付國外交易手續費，倘有國外交易有退貨之情形，交易手續費將不退還，國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)。」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這個數字是保守假設。(4) 現行現金積點活動辦法 2026/7/1–2027/6/30（2026/4/30 公告），2027/7/1 以後尚未公告。(5) 本卡辦法沒有歐盟／英國實體店排除條款（現金回饋御璽卡、Live+ 才有）。(6) 現金積點 24 個月到期；停卡、未繳最低應繳時可能被取消歸零。 Network Mastercard (tips page: 「匯鑽卡友請參考網頁Mastercard卡友適用優惠」; handbook: 「匯鑽卡機場接送享優惠價NT$668(由Mastercard 提供)」). Annual fee NT$2,000 (first year free; waived for life with e-statement/mobile statement, or NT$80,000 / 12 purchases in the previous year). Read 2026-12-22 with curl from the official product page (full 現金積點活動辦法), the 2026/4/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule, the benefits handbook and the tips page (text extracted locally).",
+      "notes": "【把關重點】(1) 一般消費 1%（國內外相同、無上限）；指定通路 3%＝基本 1%＋加碼 2%，加碼 2% 每期帳單上限 1,333 點（3% 合計約 2,000 元），超過只剩 1%；不需要登錄。(2) 日本實體店只有 1%，扣掉約 1.5% 國外交易手續費是負的；對日本旅遊有用的是在 Agoda／Booking.com 網站上付款的訂房、PayPal、DOKODEMO 等指定通路（3%）。(3) 國外交易手續費 1.5%：信用卡約定條款寫「國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)」；滙豐金融服務收費標準對 VISA／MasterCard 國際組織寫明「除各信用卡國際組織應收取之費用外，每筆另按消費金額百分之零點五計收，共計為消費金額百分之一點五」，App 以 1.5% 計算。銀行也寫明國際組織費率「可能隨時變更，並詳載於信用卡帳單背面」，國外交易退貨時手續費不退。(4) 現行現金積點活動辦法 2026/7/1–2027/6/30（2026/4/30 公告），2027/7/1 以後尚未公告。(5) 本卡辦法沒有歐盟／英國實體店排除條款（現金回饋御璽卡、Live+ 才有）。(6) 現金積點 24 個月到期；停卡、未繳最低應繳時可能被取消歸零。 Network Mastercard (tips page: 「匯鑽卡友請參考網頁Mastercard卡友適用優惠」; handbook: 「匯鑽卡機場接送享優惠價NT$668(由Mastercard 提供)」). Annual fee NT$2,000 (first year free; waived for life with e-statement/mobile statement, or NT$80,000 / 12 purchases in the previous year). Read 2026-12-22 with curl from the official product page (full 現金積點活動辦法), the 2026/4/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule, the benefits handbook and the tips page (text extracted locally).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -12414,6 +14315,16 @@
           "retrievedAt": "2026-12-22T11:21:00+08:00",
           "title": "滙豐銀行 匯鑽卡 賺回饋密技（Agoda／Booking.com 付款步驟、3% 指定通路）",
           "url": "https://www.hsbc.com.tw/credit-cards/products/cashback-titanium/tips-for-rebate/"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 金融服務收費標準（說明1 國外交易授權結匯手續費：國際組織費用＋0.5%，共計 1.5%）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/banking-services-tariffs.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 信用卡用卡須知（1-9 國外交易授權結匯：國際組織費率詳載於帳單背面）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/instruction.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -12423,7 +14334,7 @@
         "刷保費享不限金額 1% 回饋、保費分期 3.88% 起；愛家園消費分期 0 利率（2026/1/1–12/31）",
         "機場接送優惠價 NT$668 起（由 Mastercard 提供）"
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -12593,7 +14504,7 @@
       ],
       "name": "滙豐旅人無限卡",
       "network": "Visa",
-      "notes": "【把關重點】(1) 這是旅遊積分（哩程）卡：App 以銀行公布的刷卡金價值估算（海外 3%、國內 1.66%，一次換 5,000 點＝1,500 元才有這個價值），轉哩程的價值不估。(2) 海外（含網路交易）NT$10＝1 點、國內 NT$18＝1 點，回饋無上限、不需要登錄；歐盟／英國實體店的排除條款不適用旅人卡。(3) 國外交易手續費：官方只寫「持卡人並應繳付國外交易手續費，倘有國外交易有退貨之情形，交易手續費將不退還，國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)。」，沒寫國際組織費率與合計；以常見的較高合計 1.5%（0.5% + 國際組織 1%）估算，這個數字是保守假設；扣掉後日本消費淨值約 1.5%。(4) 年費 8,000 元，官網與收費標準沒有寫免年費條件。(5) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。 Network Visa (product URL /travel/visa-infinite/; handbook airport service under the Visa airport site for 商務無限卡(旅人無限卡)). Read 2026-12-22 with curl from the official product page, the 紅利好點/旅遊積分計劃活動辦法, the 刷卡金 redemption page, the 飛行優惠計劃 page, the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule and the benefits handbook (text extracted locally).",
+      "notes": "【把關重點】(1) 這是旅遊積分（哩程）卡：App 以銀行公布的刷卡金價值估算（海外 3%、國內 1.66%，一次換 5,000 點＝1,500 元才有這個價值），轉哩程的價值不估。(2) 海外（含網路交易）NT$10＝1 點、國內 NT$18＝1 點，回饋無上限、不需要登錄；歐盟／英國實體店的排除條款不適用旅人卡。(3) 國外交易手續費 1.5%：信用卡約定條款寫「國外交易手續費之計算為本行應向各信用卡國際組織給付之手續費，及本行以交易金額百分之零點五計算之國外交易服務費(元以下四捨五入)」；滙豐金融服務收費標準對 VISA／MasterCard 國際組織寫明「除各信用卡國際組織應收取之費用外，每筆另按消費金額百分之零點五計收，共計為消費金額百分之一點五」，App 以 1.5% 計算。銀行也寫明國際組織費率「可能隨時變更，並詳載於信用卡帳單背面」，國外交易退貨時手續費不退；扣掉後日本消費淨值約 1.5%。(4) 年費 8,000 元，官網與收費標準沒有寫免年費條件。(5) 現行辦法 2026/10/1–12/31，官網公告 2027/1/1–3/31「新活動辦法維持不變」，之後尚未公告。 Network Visa (product URL /travel/visa-infinite/; handbook airport service under the Visa airport site for 商務無限卡(旅人無限卡)). Read 2026-12-22 with curl from the official product page, the 紅利好點/旅遊積分計劃活動辦法, the 刷卡金 redemption page, the 飛行優惠計劃 page, the 2026/10/30 notice, the Apple Pay FAQ PDF, the card agreement, the fee schedule and the benefits handbook (text extracted locally).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -12650,6 +14561,16 @@
           "retrievedAt": "2026-12-22T11:21:00+08:00",
           "title": "滙豐銀行 信用卡權益手冊（旅遊積分計劃、機場接送）",
           "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/previleges.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 金融服務收費標準（說明1 國外交易授權結匯手續費：國際組織費用＋0.5%，共計 1.5%）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/banking-services-tariffs.pdf"
+        },
+        {
+          "retrievedAt": "2026-12-22T12:10:00+08:00",
+          "title": "滙豐銀行 信用卡用卡須知（1-9 國外交易授權結匯：國際組織費率詳載於帳單背面）",
+          "url": "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/instruction.pdf"
         }
       ],
       "unmodelledBenefits": [
@@ -12658,7 +14579,7 @@
         "每年 4 次免費機場接送（需支付當次出國 80% 以上團費或全額機票等條件，詳權益手冊）、機場貴賓室每年 8 次、公共旅遊平安險 2,000 萬、旅遊不便險最高 6 萬",
         "精選商店旅遊積分折抵（每 1,000 點折 50 元，單筆最低 200 元）、公益捐款兌換"
       ],
-      "verification": "pendingConfirmation"
+      "verification": "verified"
     },
     {
       "capGroups": [],
@@ -15198,13 +17119,18 @@
               "field": "eligibility.regions",
               "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
               "sourceIndex": 1
+            },
+            {
+              "field": "registration.scope",
+              "quote": "單月累積滿額活動每月每戶限回饋一次，指定地區加碼回饋限商店登記之國別碼為日本、韓國、新加坡、泰國、美國為準，相關交易判斷最終以遠東商銀及國際組織的系統資料為準。",
+              "sourceIndex": 1
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-30k-2026h2",
           "kind": "milestone",
           "name": "外幣消費單月滿 3 萬送 600（2026 下半年）",
-          "notes": "陷阱：(1) 每個月都要在消費當月登錄（12 月的消費要在 2026/12/31 前登錄），沒登錄就沒有。(2) 同一個月的外幣消費（正附卡合併、以帳單新臺幣金額、依消費日）每滿 30,000 元才送 600 元，差 1 元就是 0，零頭不累積到下個月。(3) 刷卡金在符合資格後「次次月底」才回饋。(4) 歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威等，依活動頁列舉）的實體商店消費不算外幣消費，App 無法排除歐洲，在歐洲刷請勿採用；歐洲網站消費照算。(5) 外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站；在國外選新臺幣結帳（DCC）也算，但匯率較差。(6) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(7) 同一個「單月累積滿額」登錄活動，App 拆成「滿 3 萬送 600」和「6 萬以上部分 2%」兩層計算，兩層都請標記已登錄。(8) 遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動（活動頁注意事項），這裡只適用一般遠東快樂信用卡。 Numbers transcribed from the campaign page image img/content_B1.png (source 2). First step of 「每滿NT$30,000，回饋NT$600」.",
+          "notes": "陷阱：(1) 每個月都要在消費當月登錄（12 月的消費要在 2026/12/31 前登錄），沒登錄就沒有。(2) 同一個月的外幣消費（正附卡合併、以帳單新臺幣金額、依消費日）每滿 30,000 元才送 600 元，差 1 元就是 0，零頭不累積到下個月。(3) 刷卡金在符合資格後「次次月底」才回饋。(4) 歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威等，依活動頁列舉）的實體商店消費不算外幣消費，App 無法排除歐洲，在歐洲刷請勿採用；歐洲網站消費照算。(5) 外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站；在國外選新臺幣結帳（DCC）也算，但匯率較差。(6) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(7) 陷阱：銀行沒有寫明「回饋上限NT$9,000」是每月還是整個活動，App 以對持卡人最保守的「整個活動合計 9,000 元」看待；App 只估每月第一級 600 元（6 個月最多 3,600 元），6 萬以上每滿 3 萬再送的 600 元不估。(8) 遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動（活動頁注意事項），這裡只適用一般遠東快樂信用卡。 Numbers transcribed from the campaign page image img/content_B1.png (source 2). First step of 「每滿NT$30,000，回饋NT$600」.",
           "paymentHint": "實體卡最保險（官網沒寫 Apple Pay）；記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -15221,89 +17147,6 @@
             "mode": "retroactive"
           },
           "verification": "verified",
-          "window": {
-            "dateBasis": "transactionDate",
-            "end": "2026-12-31",
-            "start": "2026-07-01"
-          }
-        },
-        {
-          "cap": {
-            "limit": 8400,
-            "unit": "reward"
-          },
-          "eligibility": {
-            "paymentMethods": [
-              "physicalCard",
-              "online"
-            ],
-            "regions": [
-              "FOREIGN"
-            ]
-          },
-          "evidence": [
-            {
-              "field": "rate",
-              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$9,000)",
-              "sourceIndex": 2
-            },
-            {
-              "field": "threshold.minimum",
-              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$9,000)",
-              "sourceIndex": 2
-            },
-            {
-              "field": "cap.limit",
-              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$9,000)",
-              "sourceIndex": 2
-            },
-            {
-              "field": "window.start",
-              "quote": "活動期間：2026/7/1~2026/12/31",
-              "sourceIndex": 2
-            },
-            {
-              "field": "window.end",
-              "quote": "活動期間：2026/7/1~2026/12/31",
-              "sourceIndex": 2
-            },
-            {
-              "field": "period.dateBasis",
-              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
-              "sourceIndex": 1
-            },
-            {
-              "field": "registration.required",
-              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
-              "sourceIndex": 1
-            },
-            {
-              "field": "eligibility.regions",
-              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
-              "sourceIndex": 1
-            }
-          ],
-          "id": "happy-fx-60k-plus-2026h2",
-          "kind": "percentage",
-          "name": "外幣消費 6 萬以上部分約 2%（2026 下半年，保守估）",
-          "notes": "陷阱：(1) 官網是「每滿 NT$30,000 回饋 NT$600」逐級送；App 為了不高估，第一個 3 萬由「滿 3 萬送 600」那層算，6 萬以上的部分用 2%（600÷30,000）估，會比實際少估最多 600 元。(2) 上限 NT$9,000 沒寫是每月還是整個活動，依保守讀法可能是 2026/7–12 月合計；App 只知道你記錄的消費，以每月 8,400 元（9,000 扣掉第一級 600）估，這個上限是假設（待確認）。(3) 每個月都要在消費當月登錄（12 月的消費要在 2026/12/31 前登錄），沒登錄就沒有。(4) 歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威等，依活動頁列舉）的實體商店消費不算外幣消費，App 無法排除歐洲，在歐洲刷請勿採用；歐洲網站消費照算。(5) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(6) 同一個「單月累積滿額」登錄活動，App 拆成「滿 3 萬送 600」和「6 萬以上部分 2%」兩層計算，兩層都請標記已登錄。 Rate, threshold and cap are derived from 「每滿NT$30,000，回饋NT$600(回饋上限NT$9,000)」 (image, source 2): 600/30,000 = 2%, second step at 60,000, 9,000 − 600 = 8,400; never more than the stepped reward.",
-          "paymentHint": "實體卡最保險（官網沒寫 Apple Pay）；記得當月登錄",
-          "period": {
-            "dateBasis": "transactionDate",
-            "type": "calendarMonth"
-          },
-          "rate": 0.02,
-          "registration": {
-            "note": "正卡持卡人須在刷卡消費當月到「信用卡活動登錄專區」登錄，未在當月登錄視同放棄（12 月的消費要在 2026/12/31 前登錄）。",
-            "required": true,
-            "scope": "perMonth",
-            "url": "https://ecard.feib.com.tw/ActivityPromotion/index.do"
-          },
-          "threshold": {
-            "minimum": 60000,
-            "mode": "fromThresholdOn"
-          },
-          "verification": "pendingConfirmation",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2026-12-31",
@@ -15434,7 +17277,7 @@
           "id": "happy-fx-30k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 3 萬送 600（2027 上半年）",
-          "notes": "陷阱：(1) 每個月都要在消費當月登錄，沒登錄就沒有。(2) 同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元才送 600 元，差 1 元就是 0，零頭不累積。(3) 2027 上半年的完整活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/22 讀取時是 404，只有卡片官網摘要；「外幣消費＝消費地非台灣且收國外交易清算手續費（含國外網站）」「以消費日統計」「以商店登記國別判定」沿用 2026 下半年活動頁的規定估算，活動頁上線後請再確認。(4) 歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威等，依活動頁列舉）的實體商店消費不算外幣消費，App 無法排除歐洲，在歐洲刷請勿採用；歐洲網站消費照算。(5) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(6) 同一個「單月累積滿額」登錄活動，App 拆成「滿 3 萬送 600」和「6 萬以上部分 2%」兩層計算，兩層都請標記已登錄。(7) 2027/7/1 起尚未公告。 First step of 「每滿30,000元，回饋600元」 (card page, 外幣消費 tab).",
+          "notes": "陷阱：(1) 每個月都要在消費當月登錄，沒登錄就沒有。(2) 同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元才送 600 元，差 1 元就是 0，零頭不累積。(3) 2027 上半年的完整活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/22 讀取時是 404，只有卡片官網摘要；「外幣消費＝消費地非台灣且收國外交易清算手續費（含國外網站）」「以消費日統計」「以商店登記國別判定」銀行在 2027 上半年沒有另外寫明，App 沿用 2026 下半年活動頁的規定計算（含歐洲實體商店不算的排除）。(4) 歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威等，依活動頁列舉）的實體商店消費不算外幣消費，App 無法排除歐洲，在歐洲刷請勿採用；歐洲網站消費照算。(5) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(6) 同一個「單月累積滿額」登錄活動，App 拆成「滿 3 萬送 600」和「6 萬以上部分 2%」兩層計算，兩層都請標記已登錄。(7) 2027/7/1 起尚未公告。 First step of 「每滿30,000元，回饋600元」 (card page, 外幣消費 tab).",
           "paymentHint": "實體卡最保險（官網沒寫 Apple Pay）；記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -15511,7 +17354,7 @@
           "id": "happy-fx-60k-plus-2027h1",
           "kind": "percentage",
           "name": "外幣消費 6 萬以上部分約 2%（2027 上半年，保守估）",
-          "notes": "陷阱：(1) 官網是「每滿 30,000 元回饋 600 元」逐級送，每月每戶上限 6,000 元；App 為了不高估，第一個 3 萬由「滿 3 萬送 600」那層算，6 萬以上的部分用 2%（600÷30,000）估，上限 5,400 元（6,000 扣掉第一級 600），會比實際少估最多 600 元。(2) 每個月都要在消費當月登錄，沒登錄就沒有。(3) 2027 上半年的完整活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/22 讀取時是 404，只有卡片官網摘要；「外幣消費＝消費地非台灣且收國外交易清算手續費（含國外網站）」「以消費日統計」「以商店登記國別判定」沿用 2026 下半年活動頁的規定估算，活動頁上線後請再確認。(4) 歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威等，依活動頁列舉）的實體商店消費不算外幣消費，App 無法排除歐洲，在歐洲刷請勿採用；歐洲網站消費照算。(5) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(6) 同一個「單月累積滿額」登錄活動，App 拆成「滿 3 萬送 600」和「6 萬以上部分 2%」兩層計算，兩層都請標記已登錄。 Rate, threshold and cap derived from 「每滿30,000元，回饋600元 每月每戶回饋上限6,000元」: 600/30,000 = 2%, second step at 60,000, 6,000 − 600 = 5,400; never more than the stepped reward.",
+          "notes": "陷阱：(1) 官網是「每滿 30,000 元回饋 600 元」逐級送，每月每戶上限 6,000 元；App 為了不高估，第一個 3 萬由「滿 3 萬送 600」那層算，6 萬以上的部分用 2%（600÷30,000）估，上限 5,400 元（6,000 扣掉第一級 600），會比實際少估最多 600 元。(2) 每個月都要在消費當月登錄，沒登錄就沒有。(3) 2027 上半年的完整活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/22 讀取時是 404，只有卡片官網摘要；「外幣消費＝消費地非台灣且收國外交易清算手續費（含國外網站）」「以消費日統計」「以商店登記國別判定」銀行在 2027 上半年沒有另外寫明，App 沿用 2026 下半年活動頁的規定計算（含歐洲實體商店不算的排除）。(4) 歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威等，依活動頁列舉）的實體商店消費不算外幣消費，App 無法排除歐洲，在歐洲刷請勿採用；歐洲網站消費照算。(5) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(6) 同一個「單月累積滿額」登錄活動，App 拆成「滿 3 萬送 600」和「6 萬以上部分 2%」兩層計算，兩層都請標記已登錄。 Rate, threshold and cap derived from 「每滿30,000元，回饋600元 每月每戶回饋上限6,000元」: 600/30,000 = 2%, second step at 60,000, 6,000 − 600 = 5,400; never more than the stepped reward.",
           "paymentHint": "實體卡最保險（官網沒寫 Apple Pay）；記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -15585,7 +17428,7 @@
           "id": "happy-region-bonus-2027h1",
           "kind": "milestone",
           "name": "日韓新泰美單月滿 6 萬加贈 600（2027 上半年）",
-          "notes": "陷阱：(1) 每個月都要在消費當月登錄，沒登錄就沒有。(2) 日本、韓國、新加坡、泰國、美國合計同一個月滿 60,000 元才加贈 600 元，差 1 元就是 0，不累贈、每月每戶限一次。(3) 2027 上半年的完整活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/22 讀取時是 404，只有卡片官網摘要；「外幣消費＝消費地非台灣且收國外交易清算手續費（含國外網站）」「以消費日統計」「以商店登記國別判定」沿用 2026 下半年活動頁的規定估算，活動頁上線後請再確認。(4) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(5) 2027/7/1 起尚未公告。 Stacks on the single-month steps.",
+          "notes": "陷阱：(1) 每個月都要在消費當月登錄，沒登錄就沒有。(2) 日本、韓國、新加坡、泰國、美國合計同一個月滿 60,000 元才加贈 600 元，差 1 元就是 0，不累贈、每月每戶限一次。(3) 2027 上半年的完整活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/22 讀取時是 404，只有卡片官網摘要；「外幣消費＝消費地非台灣且收國外交易清算手續費（含國外網站）」「以消費日統計」「以商店登記國別判定」銀行在 2027 上半年沒有另外寫明，App 沿用 2026 下半年活動頁的規定計算（含歐洲實體商店不算的排除）。(4) 官網沒寫 Apple Pay／QUICPay 算不算，App 只算實體卡與網路刷卡。(5) 2027/7/1 起尚未公告。 Stacks on the single-month steps.",
           "paymentHint": "實體卡最保險（官網沒寫 Apple Pay）；記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -15747,7 +17590,7 @@
           "id": "happy-rail-3-2027h1",
           "kind": "percentage",
           "name": "高鐵／台鐵當月滿 3,000 享 3%（2027 上半年）",
-          "notes": "陷阱：(1) 每月要在消費當月登錄。(2) 官網沒寫 3% 是整月全額還是超過 3,000 元的部分，App 依保守讀法只算超過 3,000 元的部分（待確認）。(3) 每月每戶上限 200 元。(4) 官網沒寫 Apple Pay，只算實體卡與網路刷卡；2026 下半年同類活動頁寫明限官網／官方 APP／臨櫃購票，不含悠遊卡等電子票證直接進站，行動支付不適用。(5) 2027/7/1 起未公告。",
+          "notes": "陷阱：(1) 每月要在消費當月登錄。(2) 陷阱：銀行沒有寫明 3% 是當月高鐵／台鐵全部金額還是超過 3,000 元的部分，App 以對持卡人最保守的「只算超過 3,000 元的部分」計算。(3) 每月每戶上限 200 元。(4) 官網沒寫 Apple Pay，只算實體卡與網路刷卡；2026 下半年同類活動頁寫明限官網／官方 APP／臨櫃購票，不含悠遊卡等電子票證直接進站，行動支付不適用。(5) 2027/7/1 起未公告。",
           "paymentHint": "實體卡最保險（官網沒寫 Apple Pay）；記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -15764,7 +17607,7 @@
             "minimum": 3000,
             "mode": "fromThresholdOn"
           },
-          "verification": "pendingConfirmation",
+          "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
             "end": "2027-06-30",
@@ -15774,7 +17617,7 @@
       ],
       "name": "遠東快樂信用卡",
       "network": "Mastercard/JCB",
-      "notes": "陷阱總覽：(1) 快樂卡平常的回饋是 HAPPY GO 點數（每滿 100 元 1 點），不是現金，銀行沒寫點數價值，App 不估。(2) 海外的現金回饋全靠「外幣消費」登錄活動：每個月都要在消費當月到「信用卡活動登錄專區」登錄，沒登錄就是 0。2026 下半年：單月每滿 3 萬送 600（上限 9,000）＋日韓新泰美單月滿 6 萬再送 600；2027/1/1–6/30：每滿 3 萬送 600（每月上限 6,000）＋日韓新泰美單月滿 6 萬再送 600。不是按比例，差 1 元就沒有。(3) App 把「每滿 3 萬送 600」拆成「滿 3 萬送 600」＋「6 萬以上部分 2%」兩層估算，6 萬以上會比實際少估最多 600 元。(4) 歐洲地區國家實體商店不算外幣消費。(5) 2027 上半年完整活動辦法頁目前 404，只有卡片官網摘要；2027/7/1 起未公告。(6) 官網沒寫 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。(7) 國外交易清算手續費 1.5%（國際組織 1%＋本行 0.5%）。(8) 遠東快樂無限卡、快樂世界商務卡等不適用單月累積滿額活動。 Foreign fee: 「國外交易清算手續費 國際組織收費：交易金額之1% 本行手續費：交易金額之0.5%」 (信用卡重要資訊, source 3). Rounding is not stated for these fixed-amount rewards; floor per period is used (conservative). Network: the card face on the bank's card page shows the Mastercard logo and 'titanium' (source 6), and the page names 「遠東快樂信用卡JCB卡別」, so Mastercard/JCB; a Visa version is not confirmed. 2026 H2 overseas numbers are transcribed from the campaign page image img/content_B1.png (source 2); the campaign excludes 法人商務卡、工會卡 etc. and gives only the region bonus to 遠東快樂世界商務卡、遠東快樂無限卡 and other premium cards, not to this card. Read 2026-12-22 with curl from feib.com.tw and ecard.feib.com.tw, extracted locally; https://ecard.feib.com.tw/Activity/2027H1OverSea/ returned 404.",
+      "notes": "陷阱總覽：(1) 快樂卡平常的回饋是 HAPPY GO 點數（每滿 100 元 1 點），不是現金，銀行沒寫點數價值，App 不估。(2) 海外的現金回饋全靠「外幣消費」登錄活動：每個月都要在消費當月到「信用卡活動登錄專區」登錄，沒登錄就是 0。2026 下半年：單月每滿 3 萬送 600（上限 9,000，App 只估每月第一級 600）＋日韓新泰美單月滿 6 萬再送 600；2027/1/1–6/30：每滿 3 萬送 600（每月上限 6,000）＋日韓新泰美單月滿 6 萬再送 600。不是按比例，差 1 元就沒有。(3) 2027 上半年 App 把「每滿 3 萬送 600」拆成「滿 3 萬送 600」＋「6 萬以上部分 2%」兩層估算，6 萬以上會比實際少估最多 600 元。陷阱：銀行沒有寫明 2026 下半年「回饋上限NT$9,000」是每月還是整個活動，App 以對持卡人最保守的「整個活動合計 9,000 元」看待；App 無法同時按月算門檻又按整個活動算上限，所以 2026 下半年只估每月第一級 600 元（6 個月最多 3,600 元），6 萬以上每滿 3 萬再送的 600 元不估。(4) 歐洲地區國家實體商店不算外幣消費。(5) 2027 上半年完整活動辦法頁目前 404，只有卡片官網摘要；2027/7/1 起未公告。(6) 官網沒寫 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。(7) 國外交易清算手續費 1.5%（國際組織 1%＋本行 0.5%）。(8) 遠東快樂無限卡、快樂世界商務卡等不適用單月累積滿額活動。 Foreign fee: 「國外交易清算手續費 國際組織收費：交易金額之1% 本行手續費：交易金額之0.5%」 (信用卡重要資訊, source 3). Rounding is not stated for these fixed-amount rewards; floor per period is used (conservative). Network: the card face on the bank's card page shows the Mastercard logo and 'titanium' (source 6), and the page names 「遠東快樂信用卡JCB卡別」, so Mastercard/JCB. No Visa version: the card page and the bank's card overview (source 9, card image 013MS) show only the Mastercard card face and the JCB 卡別 (checked 2026-12-22). 2026 H2 overseas numbers are transcribed from the campaign page image img/content_B1.png (source 2); the campaign excludes 法人商務卡、工會卡 etc. and gives only the region bonus to 遠東快樂世界商務卡、遠東快樂無限卡 and other premium cards, not to this card. Read 2026-12-22 with curl from feib.com.tw and ecard.feib.com.tw, extracted locally; https://ecard.feib.com.tw/Activity/2027H1OverSea/ returned 404.",
       "paymentMethods": [
         "physicalCard",
         "online"
@@ -15830,9 +17673,15 @@
           "retrievedAt": "2026-12-22T11:30:00+08:00",
           "title": "遠東商銀 高鐵/台鐵刷遠銀卡每月累積滿額最高享3%刷卡金（2026/7/1～12/31）",
           "url": "https://www.feib.com.tw/activity?id=1727"
+        },
+        {
+          "retrievedAt": "2026-12-22T11:57:05+08:00",
+          "title": "遠東商銀 信用卡卡片總覽（遠東快樂信用卡卡面）",
+          "url": "https://www.feib.com.tw/introduce/cardInfo?type=1"
         }
       ],
       "unmodelledBenefits": [
+        "2026/7/1–12/31 外幣消費「每滿 NT$30,000 回饋 NT$600（回饋上限 NT$9,000）」的第 2 級起（單月滿 6 萬起每滿 3 萬再送 600）：銀行沒寫 9,000 元是每月還是整個活動，App 以整個活動合計看待，無法同時按月算門檻又按整個活動算上限，只估每月第一級 600 元（當月登錄）",
         "HAPPY GO 點數（2027/1/1–6/30，依帳單結帳日）：一般刷卡每滿 NT$100 累積 1 點，快樂購特約商店最高 2 點（特店 1 點＋遠銀 1 點），歐洲地區實體商店不給；點數不是現金，銀行沒寫點數價值，App 不估",
         "帳單滿額最高 500 元（2026/1/1–12/31 與 2027/1/1–12/31）：當期帳單一般消費滿 1.5 萬／3 萬元，一般戶回饋 100／400 元、遠銀帳戶自動扣繳戶 150／500 元（2026 年活動頁表格；2027 年官網只寫「滿額最高回饋刷卡金 500 元」），當期帳單須在次期結帳日 21:00 前登錄，全體每月限量回饋 3,000 份、先到先得，App 不估",
         "悠遊卡自動加值最高 5%（2027/1/1–6/30，當月登錄，每戶每月上限 50 元）；JCB 卡別自動加值最高 10%（JCB 活動網頁登錄、每卡每月上限 50 元、全台限量），App 不估",
@@ -18900,9 +20749,12 @@
       "merchantKeys": [
         "matsuya",
         "sukiya",
-        "shake-shack"
+        "shake-shack",
+        "mcdonalds",
+        "kfc",
+        "mos-burger"
       ],
-      "name": "聯邦一般消費排除：速食店（保守列入日本連鎖速食／牛丼店）",
+      "name": "聯邦一般消費排除：速食店（保守列入連鎖速食、漢堡、牛丼店）",
       "tags": []
     },
     {
@@ -19104,8 +20956,8 @@
       "tags": []
     }
   ],
-  "note": "approved 2026-12-22T11:34:37+08:00 by mac",
-  "ruleSetVersion": "2026-12-22T11:34:37+08:00",
+  "note": "approved 2026-12-22T11:59:11+08:00 by mac",
+  "ruleSetVersion": "2026-12-22T11:59:11+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

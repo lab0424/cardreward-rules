@@ -1,0 +1,1140 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-13T16:00:00+08:00",
+  "note": "Card NAMES only (no reward rules). v1 = popular Taiwanese cards, Japan-travel recommendations first, researched 2026-12-13 from 13 Japan-card articles and 3 general articles. Refresh with the skill command 「更新熱門卡清單」.",
+  "sources": {
+    "M": {
+      "url": "https://www.money101.com.tw/blog/日本旅遊信用卡推薦-pod",
+      "title": "Money101 2026 日本旅遊信用卡推薦",
+      "date": "2026-12-08"
+    },
+    "T": {
+      "url": "https://supertaste.tvbs.com.tw/hot/359123",
+      "title": "TVBS 食尚玩家 2026日韓旅遊信用卡推薦Top10",
+      "date": "2026 (date not shown)"
+    },
+    "F": {
+      "url": "https://www.funliday.com/posts/japan_credit_cards/",
+      "title": "Funliday 2026日本旅遊信用卡10大神卡",
+      "date": "2026-12-03"
+    },
+    "C": {
+      "url": "https://n.yam.com/Article/20260703976502",
+      "title": "卡優新聞網 日本旅遊刷卡整理 2026 必帶信用卡 17 張 (蕃新聞轉載)",
+      "date": "2026-11-05"
+    },
+    "G": {
+      "url": "https://grenade.tw/blog/japan-credit-card-recommendation/",
+      "title": "grenade.tw 日本刷卡推薦 2026",
+      "date": "2026-11-24"
+    },
+    "N": {
+      "url": "https://news.tvbs.com.tw/life/3129101",
+      "title": "中央社 2026赴日旅遊怎刷最划算 (TVBS 新聞轉載)",
+      "date": "2026-02-15"
+    },
+    "CF": {
+      "url": "https://www.cashfeel.com.tw/article/日本-信用卡-推薦",
+      "title": "CashFeel 2026 Q4 日本信用卡推薦",
+      "date": "2026-11-02"
+    },
+    "MM": {
+      "url": "https://moneymate.space/japan-travel-card/",
+      "title": "理財學伴 2026 日本旅遊信用卡推薦比較",
+      "date": "2026-11-16"
+    },
+    "TR": {
+      "url": "https://tw.trip.com/guide/info/日本信用卡.html",
+      "title": "Trip.com 2026 日本旅遊信用卡介紹",
+      "date": "2026-04-30"
+    },
+    "SH": {
+      "url": "https://stevenhongisme.com/credit-card/best-taiwan-credit-cards-japan-trip/",
+      "title": "stevenhongisme 日本旅遊信用卡",
+      "date": "2026-10/11 update"
+    },
+    "HH": {
+      "url": "https://heidihihi.com/travel-japan-creditcard/",
+      "title": "heidihihi 日本旅遊信用卡",
+      "date": "2026-10-06 update"
+    },
+    "L": {
+      "url": "https://99loan.tw/japan-credit-cards",
+      "title": "99loan 日本信用卡",
+      "date": "2026-06-21 update"
+    },
+    "R": {
+      "url": "https://roo.cash/blog/travel-japan-creditcard/",
+      "title": "袋鼠金融 日本旅遊信用卡 (page returned 403; from search summary)",
+      "date": "unknown"
+    },
+    "G1": {
+      "url": "https://www.money101.com.tw/blog/女性專屬六大信用卡比較",
+      "title": "Money101 2026 信用卡推薦懶人包",
+      "date": "2026-12-07"
+    },
+    "G2": {
+      "url": "https://www.money101.com.tw/blog/元大鑽金卡-現金回饋-指定國家-挪威-瑞典-芬蘭",
+      "title": "Money101 2026 現金回饋信用卡推薦",
+      "date": "2026-11-09"
+    },
+    "B": {
+      "url": "https://www.bnext.com.tw/article/89718/2026-recommended-credit-card",
+      "title": "數位時代 2026年哪張信用卡最好用",
+      "date": "2026-01-08"
+    }
+  },
+  "cards": [
+    {
+      "id": "taishin-richart",
+      "issuer": "台新銀行",
+      "name": "台新Richart卡",
+      "networks": [
+        "Visa",
+        "Mastercard",
+        "JCB"
+      ],
+      "aliases": [
+        "Richart卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/",
+      "popularityRank": 1,
+      "japanSourceCount": 13,
+      "recommendedBy": [
+        "M",
+        "T",
+        "F",
+        "C",
+        "G",
+        "N",
+        "CF",
+        "MM",
+        "TR",
+        "SH",
+        "HH",
+        "L",
+        "R",
+        "G1",
+        "G2",
+        "B"
+      ]
+    },
+    {
+      "id": "cathay-cube",
+      "issuer": "國泰世華銀行",
+      "name": "CUBE信用卡",
+      "networks": [
+        "Visa",
+        "Mastercard",
+        "JCB"
+      ],
+      "aliases": [
+        "CUBE卡",
+        "國泰CUBE"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "points",
+        "everyday"
+      ],
+      "officialUrl": "https://www.cathaybk.com.tw/cathaybk/personal/product/credit-card/cards/cube",
+      "popularityRank": 2,
+      "japanSourceCount": 13,
+      "recommendedBy": [
+        "M",
+        "T",
+        "F",
+        "C",
+        "G",
+        "N",
+        "CF",
+        "MM",
+        "TR",
+        "SH",
+        "HH",
+        "L",
+        "R",
+        "G2",
+        "B"
+      ],
+      "note": "Official URL redirects (301) to cathay-cube.com.tw."
+    },
+    {
+      "id": "esun-kumamon",
+      "issuer": "玉山銀行",
+      "name": "玉山熊本熊卡",
+      "networks": [
+        "JCB"
+      ],
+      "aliases": [
+        "熊本熊卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card",
+      "popularityRank": 3,
+      "japanSourceCount": 12,
+      "recommendedBy": [
+        "M",
+        "T",
+        "F",
+        "C",
+        "G",
+        "N",
+        "CF",
+        "MM",
+        "SH",
+        "HH",
+        "L",
+        "R",
+        "G1",
+        "G2"
+      ],
+      "note": "Owner holds this card."
+    },
+    {
+      "id": "fubon-j",
+      "issuer": "台北富邦銀行",
+      "name": "富邦J卡",
+      "networks": [
+        "JCB"
+      ],
+      "aliases": [
+        "J卡",
+        "富邦J"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm",
+      "popularityRank": 4,
+      "japanSourceCount": 11,
+      "recommendedBy": [
+        "M",
+        "T",
+        "F",
+        "C",
+        "G",
+        "N",
+        "CF",
+        "TR",
+        "SH",
+        "HH",
+        "L",
+        "G1",
+        "G2",
+        "B"
+      ],
+      "note": "Owner holds this card."
+    },
+    {
+      "id": "sinopac-duobei",
+      "issuer": "永豐銀行",
+      "name": "永豐幣倍卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "幣倍卡",
+        "雙幣卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html",
+      "popularityRank": 5,
+      "japanSourceCount": 10,
+      "recommendedBy": [
+        "M",
+        "F",
+        "C",
+        "G",
+        "CF",
+        "MM",
+        "TR",
+        "SH",
+        "HH",
+        "L",
+        "G1",
+        "G2"
+      ],
+      "note": "Owner holds this card. Network from a third-party site."
+    },
+    {
+      "id": "dbs-eco",
+      "issuer": "星展銀行",
+      "name": "星展eco永續卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "eco永續卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
+      "popularityRank": 6,
+      "japanSourceCount": 9,
+      "recommendedBy": [
+        "M",
+        "T",
+        "F",
+        "C",
+        "N",
+        "MM",
+        "TR",
+        "HH",
+        "R",
+        "G1",
+        "G2",
+        "B"
+      ]
+    },
+    {
+      "id": "ubot-jihe",
+      "issuer": "聯邦銀行",
+      "name": "聯邦吉鶴卡",
+      "networks": [
+        "JCB"
+      ],
+      "aliases": [
+        "吉鶴卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://activity.ubot.com.tw/2026JiHoCard/index.htm",
+      "popularityRank": 7,
+      "japanSourceCount": 9,
+      "recommendedBy": [
+        "M",
+        "T",
+        "F",
+        "C",
+        "G",
+        "CF",
+        "TR",
+        "HH",
+        "L",
+        "B"
+      ],
+      "note": "Owner holds this card. Official activity site (the main card site needs JavaScript)."
+    },
+    {
+      "id": "ctbc-linepay",
+      "issuer": "中國信託",
+      "name": "中國信託LINE Pay卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "LINE Pay卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "points",
+        "co-brand",
+        "everyday"
+      ],
+      "officialUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/index.html",
+      "popularityRank": 8,
+      "japanSourceCount": 9,
+      "recommendedBy": [
+        "M",
+        "T",
+        "C",
+        "G",
+        "N",
+        "CF",
+        "TR",
+        "HH",
+        "L",
+        "G1",
+        "B"
+      ]
+    },
+    {
+      "id": "esun-unicard",
+      "issuer": "玉山銀行",
+      "name": "玉山Unicard",
+      "networks": [
+        "Visa",
+        "Mastercard",
+        "JCB"
+      ],
+      "aliases": [
+        "Unicard"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "points",
+        "everyday"
+      ],
+      "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
+      "popularityRank": 9,
+      "japanSourceCount": 9,
+      "recommendedBy": [
+        "M",
+        "T",
+        "F",
+        "C",
+        "CF",
+        "MM",
+        "TR",
+        "SH",
+        "HH",
+        "G1",
+        "G2",
+        "B"
+      ],
+      "note": "Owner holds this card."
+    },
+    {
+      "id": "ctbc-uniopen",
+      "issuer": "中國信託",
+      "name": "uniopen聯名卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "中國信託uniopen聯名卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "points",
+        "co-brand",
+        "everyday"
+      ],
+      "officialUrl": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html",
+      "popularityRank": 10,
+      "japanSourceCount": 7,
+      "recommendedBy": [
+        "T",
+        "F",
+        "C",
+        "CF",
+        "HH",
+        "L",
+        "R",
+        "B"
+      ]
+    },
+    {
+      "id": "hsbc-liveplus",
+      "issuer": "滙豐銀行",
+      "name": "滙豐Live+現金回饋卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "Live+卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/liveplus/",
+      "popularityRank": 11,
+      "japanSourceCount": 6,
+      "recommendedBy": [
+        "M",
+        "T",
+        "MM",
+        "TR",
+        "HH",
+        "L",
+        "G1",
+        "G2"
+      ],
+      "note": "Network inferred from card tier."
+    },
+    {
+      "id": "firstbank-ileo",
+      "issuer": "第一銀行",
+      "name": "iLEO信用卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "一銀iLEO"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685937",
+      "popularityRank": 12,
+      "japanSourceCount": 5,
+      "recommendedBy": [
+        "M",
+        "F",
+        "TR",
+        "HH",
+        "R",
+        "G1",
+        "G2"
+      ],
+      "note": "Network from a third-party site."
+    },
+    {
+      "id": "sinopac-cashback-jcb",
+      "issuer": "永豐銀行",
+      "name": "永豐現金回饋JCB卡",
+      "networks": [
+        "JCB"
+      ],
+      "aliases": [
+        "現金回饋JCB卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html",
+      "popularityRank": 13,
+      "japanSourceCount": 5,
+      "recommendedBy": [
+        "M",
+        "C",
+        "MM",
+        "TR",
+        "HH"
+      ],
+      "note": "Owner holds this card."
+    },
+    {
+      "id": "rakuten-panda-j",
+      "issuer": "台灣樂天信用卡",
+      "name": "樂天Panda J卡",
+      "networks": [
+        "JCB"
+      ],
+      "aliases": [
+        "樂天卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://www.card.rakuten.com.tw/corp/ads/04.xhtml",
+      "popularityRank": 14,
+      "japanSourceCount": 5,
+      "recommendedBy": [
+        "C",
+        "CF",
+        "TR",
+        "HH",
+        "L"
+      ],
+      "note": "Network from a third-party site."
+    },
+    {
+      "id": "feib-lejia-plus",
+      "issuer": "遠東商銀",
+      "name": "遠東樂家+卡",
+      "networks": [],
+      "aliases": [
+        "樂家+卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://www.feib.com.tw/upload/creditcard/YACard/index.html",
+      "popularityRank": 15,
+      "japanSourceCount": 3,
+      "recommendedBy": [
+        "M",
+        "C",
+        "TR",
+        "G1",
+        "G2"
+      ],
+      "note": "Network not found."
+    },
+    {
+      "id": "hsbc-cashback-signature",
+      "issuer": "滙豐銀行",
+      "name": "現金回饋御璽卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "滙豐現金回饋御璽卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/cashback-signature/",
+      "popularityRank": 16,
+      "japanSourceCount": 2,
+      "recommendedBy": [
+        "M",
+        "HH",
+        "G1",
+        "G2",
+        "B"
+      ],
+      "note": "Network inferred from card tier."
+    },
+    {
+      "id": "hsbc-travelone-signature",
+      "issuer": "滙豐銀行",
+      "name": "滙豐旅人御璽卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "旅人御璽卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "miles"
+      ],
+      "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/travelone-signature/",
+      "popularityRank": 17,
+      "japanSourceCount": 2,
+      "recommendedBy": [
+        "M",
+        "TR"
+      ],
+      "note": "Network inferred from card tier."
+    },
+    {
+      "id": "tbb-titanium-business",
+      "issuer": "臺灣企銀",
+      "name": "鈦金商旅卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "臺企銀鈦金商旅卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/titanium-creditcard",
+      "popularityRank": 18,
+      "japanSourceCount": 2,
+      "recommendedBy": [
+        "C",
+        "L"
+      ],
+      "note": "Network inferred from card tier."
+    },
+    {
+      "id": "megabank-lido-signature",
+      "issuer": "兆豐銀行",
+      "name": "利多御璽卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "兆豐利多卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "cashback"
+      ],
+      "officialUrl": "https://www.megabank.com.tw/personal/credit-card/card/overview/cash-rebate-biz",
+      "popularityRank": 19,
+      "japanSourceCount": 2,
+      "recommendedBy": [
+        "TR",
+        "L"
+      ],
+      "note": "Network inferred from card tier."
+    },
+    {
+      "id": "amex-gold",
+      "issuer": "台灣美國運通",
+      "name": "美國運通耀金卡",
+      "networks": [
+        "AMEX"
+      ],
+      "aliases": [
+        "AMEX耀金卡"
+      ],
+      "tags": [
+        "japan-travel",
+        "overseas",
+        "points"
+      ],
+      "officialUrl": "https://www.americanexpress.com/zh-tw/charge-cards/gold/",
+      "popularityRank": 20,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "M"
+      ],
+      "note": "Charge card (簽帳卡), not a revolving credit card."
+    },
+    {
+      "id": "fubon-costco",
+      "issuer": "台北富邦銀行",
+      "name": "富邦Costco聯名卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "Costco卡"
+      ],
+      "tags": [
+        "co-brand",
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://www.fubon.com/banking/personal/credit_card/all_card/costco/costco.htm",
+      "popularityRank": 21,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "HH"
+      ]
+    },
+    {
+      "id": "ubot-laidian",
+      "issuer": "聯邦銀行",
+      "name": "聯邦賴點卡",
+      "networks": [],
+      "aliases": [
+        "賴點卡"
+      ],
+      "tags": [
+        "points",
+        "overseas",
+        "everyday"
+      ],
+      "officialUrl": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+      "popularityRank": 22,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "HH",
+        "G1",
+        "G2",
+        "B"
+      ],
+      "note": "Network not found. Official activity site."
+    },
+    {
+      "id": "ubot-m",
+      "issuer": "聯邦銀行",
+      "name": "聯邦M卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "幸福M卡"
+      ],
+      "tags": [
+        "cashback",
+        "overseas"
+      ],
+      "officialUrl": null,
+      "popularityRank": 23,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "HH",
+        "G1",
+        "G2"
+      ],
+      "note": "Formerly 幸福M卡 (renamed 2025 per 卡優). Official product page not found; network from a third-party site."
+    },
+    {
+      "id": "firstbank-ipass",
+      "issuer": "第一銀行",
+      "name": "一卡通聯名卡",
+      "networks": [],
+      "aliases": [
+        "一銀一卡通聯名卡"
+      ],
+      "tags": [
+        "co-brand",
+        "cashback",
+        "overseas"
+      ],
+      "officialUrl": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542",
+      "popularityRank": 24,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "C",
+        "G1",
+        "G2"
+      ],
+      "note": "Network not found."
+    },
+    {
+      "id": "firstbank-icash",
+      "issuer": "第一銀行",
+      "name": "icash聯名卡",
+      "networks": [],
+      "aliases": [
+        "一銀icash聯名卡"
+      ],
+      "tags": [
+        "co-brand",
+        "cashback"
+      ],
+      "officialUrl": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690689020",
+      "popularityRank": 25,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "C"
+      ],
+      "note": "Network not confirmed (page mentions JCB benefits)."
+    },
+    {
+      "id": "scsb-minions",
+      "issuer": "上海商銀",
+      "name": "小小兵回饋卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "小小兵卡"
+      ],
+      "tags": [
+        "co-brand",
+        "cashback",
+        "overseas"
+      ],
+      "officialUrl": "https://www.scsb.com.tw/content/card/card_1110222.html",
+      "popularityRank": 26,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "C"
+      ]
+    },
+    {
+      "id": "dbs-aov",
+      "issuer": "星展銀行",
+      "name": "星展傳說對決聯名卡",
+      "networks": [],
+      "aliases": [
+        "傳說對決聯名卡"
+      ],
+      "tags": [
+        "co-brand",
+        "cashback"
+      ],
+      "officialUrl": "https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html",
+      "popularityRank": 27,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "MM",
+        "G1"
+      ],
+      "note": "Network not found."
+    },
+    {
+      "id": "sinopac-sport",
+      "issuer": "永豐銀行",
+      "name": "永豐SPORT卡",
+      "networks": [],
+      "aliases": [
+        "SPORT卡"
+      ],
+      "tags": [
+        "points",
+        "everyday"
+      ],
+      "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html",
+      "popularityRank": 28,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "MM"
+      ],
+      "note": "Network not found."
+    },
+    {
+      "id": "rakuten-tigerair",
+      "issuer": "台灣樂天信用卡",
+      "name": "樂虎卡",
+      "networks": [],
+      "aliases": [
+        "樂天台灣虎航聯名卡"
+      ],
+      "tags": [
+        "co-brand",
+        "points"
+      ],
+      "officialUrl": "https://www.card.rakuten.com.tw/corp/ads/16.xhtml",
+      "popularityRank": 29,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "TR"
+      ],
+      "note": "Network not found."
+    },
+    {
+      "id": "esun-pi",
+      "issuer": "玉山銀行",
+      "name": "玉山 Pi 拍錢包信用卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "Pi卡",
+        "Pi拍錢包信用卡"
+      ],
+      "tags": [
+        "co-brand",
+        "points",
+        "everyday"
+      ],
+      "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/pi-card",
+      "popularityRank": 30,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "TR"
+      ],
+      "note": "Other networks not confirmed."
+    },
+    {
+      "id": "hsbc-cashback-titanium",
+      "issuer": "滙豐銀行",
+      "name": "滙豐匯鑽卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "匯鑽卡"
+      ],
+      "tags": [
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/cashback-titanium/",
+      "popularityRank": 31,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "MM",
+        "G1",
+        "G2"
+      ],
+      "note": "Network inferred from card tier."
+    },
+    {
+      "id": "esun-ubear",
+      "issuer": "玉山銀行",
+      "name": "玉山ＵBear信用卡",
+      "networks": [
+        "Mastercard"
+      ],
+      "aliases": [
+        "U Bear卡",
+        "UBear"
+      ],
+      "tags": [
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/u-bear",
+      "popularityRank": 32,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "MM",
+        "G1",
+        "G2",
+        "B"
+      ]
+    },
+    {
+      "id": "sinopac-daway",
+      "issuer": "永豐銀行",
+      "name": "DAWAY卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "永豐DAWAY卡"
+      ],
+      "tags": [
+        "cashback",
+        "overseas",
+        "everyday"
+      ],
+      "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWAY.html",
+      "popularityRank": 33,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "MM",
+        "G1",
+        "G2",
+        "B"
+      ]
+    },
+    {
+      "id": "hsbc-travelone-infinite",
+      "issuer": "滙豐銀行",
+      "name": "滙豐旅人無限卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "旅人無限卡"
+      ],
+      "tags": [
+        "miles",
+        "overseas"
+      ],
+      "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/travel/visa-infinite/",
+      "popularityRank": 34,
+      "japanSourceCount": 1,
+      "recommendedBy": [
+        "MM"
+      ],
+      "note": "Network inferred from card tier."
+    },
+    {
+      "id": "sinopac-mitsui",
+      "issuer": "永豐銀行",
+      "name": "永豐MITSUI OUTLET PARK聯名卡",
+      "networks": [
+        "JCB",
+        "Visa",
+        "Mastercard"
+      ],
+      "aliases": [
+        "三井聯名卡",
+        "MITSUI OUTLET PARK卡"
+      ],
+      "tags": [
+        "co-brand",
+        "everyday"
+      ],
+      "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/mitsui-outlet-park-card.html",
+      "popularityRank": 35,
+      "japanSourceCount": 0,
+      "recommendedBy": [],
+      "note": "Owner holds this card; no article recommends it. Japan bonuses only on the JCB version."
+    },
+    {
+      "id": "sinopac-dawho",
+      "issuer": "永豐銀行",
+      "name": "DAWHO現金回饋信用卡",
+      "networks": [
+        "Visa"
+      ],
+      "aliases": [
+        "DAWHO卡",
+        "大戶卡"
+      ],
+      "tags": [
+        "cashback",
+        "overseas",
+        "everyday"
+      ],
+      "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html",
+      "popularityRank": 36,
+      "japanSourceCount": 0,
+      "recommendedBy": [
+        "G1",
+        "G2",
+        "B"
+      ],
+      "note": "Network from a third-party site."
+    },
+    {
+      "id": "feib-happy",
+      "issuer": "遠東商銀",
+      "name": "遠東快樂信用卡",
+      "networks": [
+        "JCB"
+      ],
+      "aliases": [
+        "快樂卡"
+      ],
+      "tags": [
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+      "popularityRank": 37,
+      "japanSourceCount": 0,
+      "recommendedBy": [
+        "G1",
+        "G2"
+      ],
+      "note": "Other networks not confirmed."
+    },
+    {
+      "id": "cathay-asiamiles",
+      "issuer": "國泰世華銀行",
+      "name": "亞洲萬里通聯名卡",
+      "networks": [],
+      "aliases": [
+        "國泰亞洲萬里通卡"
+      ],
+      "tags": [
+        "miles",
+        "co-brand",
+        "overseas"
+      ],
+      "officialUrl": "https://www.cathaybk.com.tw/cathaybk/personal/product/credit-card/cards/asia-miles",
+      "popularityRank": 38,
+      "japanSourceCount": 0,
+      "recommendedBy": [
+        "G1",
+        "G2"
+      ],
+      "note": "Network not found."
+    },
+    {
+      "id": "sinopac-baobei",
+      "issuer": "永豐銀行",
+      "name": "永豐保倍卡",
+      "networks": [
+        "Visa",
+        "Mastercard",
+        "JCB"
+      ],
+      "aliases": [
+        "保倍卡"
+      ],
+      "tags": [
+        "cashback",
+        "everyday"
+      ],
+      "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/insurance-card.html",
+      "popularityRank": 39,
+      "japanSourceCount": 0,
+      "recommendedBy": [
+        "G1"
+      ]
+    }
+  ]
+}

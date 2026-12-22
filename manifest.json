@@ -1,26 +1,36 @@
 {
   "feedVersion": 1,
-  "ruleSetVersion": "2026-12-16T12:06:36+08:00",
-  "publishedAt": "2026-12-16T14:33:03+08:00",
+  "ruleSetVersion": "2026-12-22T11:15:32+08:00",
+  "publishedAt": "2026-12-22T11:15:35+08:00",
   "minAppSchemaVersion": 1,
   "rules": {
     "path": "rules.json",
-    "sha256": "11299a3663cde3d8116ed2c72c499e67158bd0a5be86a7f065685c24a6b1d8f6",
-    "bytes": 188457
+    "sha256": "f0aad93a76524d9fb40722d7f9966cc59e116ec835792738637d9b42125f9487",
+    "bytes": 453563
   },
   "summary": {
-    "cards": 7,
+    "cards": 18,
     "changes": [
-      "新增卡片：富邦J卡",
-      "新增卡片：聯邦吉鶴卡",
-      "新增卡片：永豐現金回饋JCB卡",
-      "新增卡片：永豐 MITSUI OUTLET PARK 聯名卡",
-      "新增卡片：永豐幣倍卡",
-      "新增卡片：玉山 Unicard",
-      "新增卡片：玉山熊本熊卡",
-      "店家：新增 64",
-      "店家清單：新增 5"
+      "新增卡片：台新Richart卡",
+      "新增卡片：CUBE信用卡",
+      "新增卡片：星展eco永續卡",
+      "新增卡片：中國信託LINE Pay卡",
+      "新增卡片：uniopen聯名卡",
+      "新增卡片：iLEO信用卡",
+      "新增卡片：滙豐Live+現金回饋卡",
+      "新增卡片：現金回饋御璽卡",
+      "新增卡片：滙豐旅人御璽卡",
+      "新增卡片：樂天Panda J卡",
+      "新增卡片：遠東樂家+卡",
+      "店家：新增 47",
+      "店家清單：新增 8"
     ],
-    "pendingConfirmation": 8
+    "pendingConfirmation": 12
+  },
+  "cardDirectory": {
+    "path": "card-directory.json",
+    "sha256": "0500cc98af381c278be2e4bf983143ba1fffc85c16529a78ea57e4b1a8101ceb",
+    "bytes": 26543,
+    "generatedAt": "2026-12-13T16:00:00+08:00"
   }
 }

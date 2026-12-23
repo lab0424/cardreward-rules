@@ -1,17 +1,24 @@
 {
   "feedVersion": 1,
-  "ruleSetVersion": "2026-12-22T11:59:11+08:00",
-  "publishedAt": "2026-12-23T11:19:29+08:00",
+  "ruleSetVersion": "2026-12-23T16:41:05+08:00",
+  "publishedAt": "2026-12-23T16:41:09+08:00",
   "minAppSchemaVersion": 1,
   "rules": {
     "path": "rules.json",
-    "sha256": "df7372e6a66ae3e8814a40541ef4c18260c3f6d4e5c94700388b521067256227",
-    "bytes": 985418
+    "sha256": "53dab24c3ee32ad25aea9859e10765613c6659db8f329b32940d58b7d6ebab6c",
+    "bytes": 985805
   },
   "summary": {
     "cards": 38,
     "changes": [
-      "卡片目錄更新（卡面圖片、卡名）"
+      "Unicard 冬日旅行季 累積滿 10 萬 再 +0.3%（共 0.8%）：登錄 （無） → unicard-winter-a-0_5",
+      "Unicard 冬日旅行季 累積滿 16 萬 再 +0.7%（共 1.5%）：登錄 （無） → unicard-winter-a-0_5",
+      "臺企鈦金商旅 賞楓踏雪 指定航空／旅行社月刷滿 2 萬加碼 2.5%：登錄 （無） → tbb-travel-overseas-2_5-2026w",
+      "AMEX耀金 Klook 單筆滿 NT$3,000 送 300 元刷卡金（第二期）：登錄 （無） → gold-klook-300-p1",
+      "AMEX耀金 Klook 單筆滿 NT$3,000 送 300 元刷卡金（第三期）：登錄 （無） → gold-klook-300-p1",
+      "AMEX耀金 Expedia 單筆滿 NT$6,000 送 1,000 元刷卡金（第二期）：登錄 （無） → gold-expedia-1000-p1",
+      "AMEX耀金 Expedia 單筆滿 NT$6,000 送 1,000 元刷卡金（第三期）：登錄 （無） → gold-expedia-1000-p1",
+      "Pi卡 每月一般消費滿 3 萬 再加碼 1.2% P幣（共加碼 2%，需登錄）：登錄 （無） → pi-bonus-0_8"
     ],
     "pendingConfirmation": 0
   },

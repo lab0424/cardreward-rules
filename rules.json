@@ -2576,6 +2576,7 @@
           },
           "rate": 0.003,
           "registration": {
+            "coveredBy": "unicard-winter-a-0_5",
             "note": "須由正卡人於 2027/2/28 前登錄【活動一】（日本、韓國、香港、泰國、越南、新加坡）；活動二需另外登錄。官網未寫登錄名額。",
             "required": true,
             "scope": "perCampaign",
@@ -2678,6 +2679,7 @@
           },
           "rate": 0.007,
           "registration": {
+            "coveredBy": "unicard-winter-a-0_5",
             "note": "須由正卡人於 2027/2/28 前登錄【活動一】（日本、韓國、香港、泰國、越南、新加坡）；活動二需另外登錄。官網未寫登錄名額。",
             "required": true,
             "scope": "perCampaign",
@@ -9461,6 +9463,7 @@
           },
           "rate": 0.025,
           "registration": {
+            "coveredBy": "tbb-travel-overseas-2_5-2026w",
             "note": "與海外實體商店加碼是同一個活動、同一次登錄。",
             "opensAt": [
               "2026-11-05T11:00:00+08:00"
@@ -10242,6 +10245,7 @@
             "type": "campaign"
           },
           "registration": {
+            "coveredBy": "gold-klook-300-p1",
             "note": "主卡登錄一次即可，三期都適用；登錄前的消費不回溯。",
             "required": true,
             "scope": "once",
@@ -10339,6 +10343,7 @@
             "type": "campaign"
           },
           "registration": {
+            "coveredBy": "gold-klook-300-p1",
             "note": "主卡登錄一次即可，三期都適用；登錄前的消費不回溯。",
             "required": true,
             "scope": "once",
@@ -10533,6 +10538,7 @@
             "type": "campaign"
           },
           "registration": {
+            "coveredBy": "gold-expedia-1000-p1",
             "note": "主卡登錄一次即可，三期都適用；登錄前的消費不回溯。",
             "required": true,
             "scope": "once",
@@ -10630,6 +10636,7 @@
             "type": "campaign"
           },
           "registration": {
+            "coveredBy": "gold-expedia-1000-p1",
             "note": "主卡登錄一次即可，三期都適用；登錄前的消費不回溯。",
             "required": true,
             "scope": "once",
@@ -13317,6 +13324,7 @@
           },
           "rate": 0.012,
           "registration": {
+            "coveredBy": "pi-bonus-0_8",
             "note": "與 0.8% 加碼同一個登錄（esun.co/jbnTO），活動期間登錄 1 次即可。",
             "required": true,
             "scope": "perCampaign",
@@ -20956,8 +20964,8 @@
       "tags": []
     }
   ],
-  "note": "approved 2026-12-22T11:59:11+08:00 by mac",
-  "ruleSetVersion": "2026-12-22T11:59:11+08:00",
+  "note": "approved 2026-12-23T16:41:05+08:00 by mac",
+  "ruleSetVersion": "2026-12-23T16:41:05+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

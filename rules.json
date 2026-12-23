@@ -949,7 +949,7 @@
       },
       "id": "sinopac-cashback-jcb",
       "issuer": "永豐銀行",
-      "lastVerified": "2026-12-15",
+      "lastVerified": "2026-12-23",
       "layers": [
         {
           "eligibility": {
@@ -973,20 +973,20 @@
               "sourceIndex": 0
             },
             {
-              "field": "window.end",
-              "quote": "活動期間：2026/7/1~2027/3/31",
-              "sourceIndex": 0
-            },
-            {
               "field": "period.dateBasis",
               "quote": "當期現金回饋金額係依據「當期帳單累計新增一般消費」扣除所有負項交易(包含退貨、帳務調整金額、調減金額等)乘以各卡別活動之回饋百分比率且以總額四捨五入計算至整數位計算回饋金額。",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 3
             }
           ],
           "id": "jcb-domestic-1",
           "kind": "percentage",
           "name": "國內一般消費 1%",
-          "notes": "陷阱：(1) 官網只在「新申辦綁定指定支付」活動列出 Apple Pay，沒寫既有卡友用 Apple Pay 的國內一般消費算不算基本 1%，保守不計入 Apple Pay。(2) 全聯、大全聯、超商、繳稅繳費、分期交易都不算一般消費。(3) 活動到 2027/3/31，2027/4/1 起的條款官網尚未公告；回饋依「當期帳單已入帳」的消費計算（官網：「若因特約商店未請款或請款延遲導致消費未及時入帳，恕不列入當期回饋計算。」），3 月底的消費若商店晚請款，可能落到活動結束後的帳單，請勿算進預算。 No cap (「國內一般消費享1%…現金回饋無上限」). Statement basis by posting date; total rounded per statement (card rounding round/period).",
+          "notes": "陷阱：(1) 官網只在「新申辦綁定指定支付」活動列出 Apple Pay，沒寫既有卡友用 Apple Pay 的國內一般消費算不算基本 1%，保守不計入 Apple Pay。(2) 全聯、大全聯、超商、繳稅繳費、分期交易都不算一般消費。(3) 活動到 2027/6/30，2027/7/1 起的條款官網尚未公告；回饋依「當期帳單已入帳」的消費計算（官網：「若因特約商店未請款或請款延遲導致消費未及時入帳，恕不列入當期回饋計算。」），6 月底的消費若商店晚請款，可能落到活動結束後的帳單（6 月帳單結帳日之後入帳的會進 7 月帳單），請勿算進預算。 No cap (「國內一般消費享1%…現金回饋無上限」). Statement basis by posting date; total rounded per statement (card rounding round/period).",
           "paymentHint": "官網沒寫一般卡友用 Apple Pay 的國內消費算不算 1%，用實體卡最保險",
           "period": {
             "dateBasis": "postingDate",
@@ -996,7 +996,7 @@
           "verification": "verified",
           "window": {
             "dateBasis": "postingDate",
-            "end": "2027-03-31",
+            "end": "2027-06-30",
             "start": "2026-07-01"
           }
         },
@@ -1025,11 +1025,6 @@
               "sourceIndex": 0
             },
             {
-              "field": "window.end",
-              "quote": "活動期間：2026/7/1~2027/3/31",
-              "sourceIndex": 0
-            },
-            {
               "field": "eligibility.excludeOriginalCurrencies",
               "quote": "係指特約商店或收單機構登記所在地非臺灣地區(臺、澎、金、馬)，且非新臺幣之交易",
               "sourceIndex": 0
@@ -1038,12 +1033,17 @@
               "field": "period.dateBasis",
               "quote": "當期現金回饋金額係依據「當期帳單累計新增一般消費」扣除所有負項交易(包含退貨、帳務調整金額、調減金額等)乘以各卡別活動之回饋百分比率且以總額四捨五入計算至整數位計算回饋金額。",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 3
             }
           ],
           "id": "jcb-overseas-2",
           "kind": "percentage",
           "name": "國外一般消費 2%",
-          "notes": "陷阱：(1) 國外消費＝商店或收單機構登記在臺灣以外「且非新臺幣交易」；店員問要不要用新臺幣結帳（DCC）、國外訂房網站刷新臺幣、網路消費沒顯示國別、飛機上消費都不算 2%。(2) 官網沒寫 Apple Pay／QUICPay 在國外算不算，保守不計入。(3) 分期交易不回饋。(4) 一般消費定義（官網公告「2026下半年一般消費定義」）不含：分期付款交易、信用卡自動儲值金、透過繳費及支付平台繳納的費用、聯合信用卡處理中心小額支付平台商店；公告的排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，官網也沒說它算一般消費，行前請勿把交通卡儲值的回饋算進預算。 (5) 活動到 2027/3/31，2027/4/1 起的條款官網尚未公告；回饋依「當期帳單已入帳」的消費計算（官網：「若因特約商店未請款或請款延遲導致消費未及時入帳，恕不列入當期回饋計算。」），3 月底的消費若商店晚請款，可能落到活動結束後的帳單，請勿算進預算。 No cap (「國外一般消費享2%現金回饋無上限」). Statement basis by posting date; total rounded per statement.",
+          "notes": "陷阱：(1) 國外消費＝商店或收單機構登記在臺灣以外「且非新臺幣交易」；店員問要不要用新臺幣結帳（DCC）、國外訂房網站刷新臺幣、網路消費沒顯示國別、飛機上消費都不算 2%。(2) 官網沒寫 Apple Pay／QUICPay 在國外算不算，保守不計入。(3) 分期交易不回饋。(4) 一般消費定義（官網公告「2027年上半年一般消費定義」）不含：分期付款交易、信用卡自動儲值金、透過繳費及支付平台繳納的費用、聯合信用卡處理中心小額支付平台商店；2027 年上半年起另外不含停車場等各型態付款、eTag，以及 Wise、Revolut、幣安、eToro 等境外投資及匯款轉帳平台的消費；公告的排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，官網也沒說它算一般消費，行前請勿把交通卡儲值的回饋算進預算。 (5) 活動到 2027/6/30，2027/7/1 起的條款官網尚未公告；回饋依「當期帳單已入帳」的消費計算（官網：「若因特約商店未請款或請款延遲導致消費未及時入帳，恕不列入當期回饋計算。」），6 月底的消費若商店晚請款，可能落到活動結束後的帳單（6 月帳單結帳日之後入帳的會進 7 月帳單），請勿算進預算。 No cap (「國外一般消費享2%現金回饋無上限」). Statement basis by posting date; total rounded per statement.",
           "paymentHint": "官網沒寫 Apple Pay／QUICPay 在國外算不算，用實體卡最保險；一定要用當地貨幣結帳（刷新臺幣不算國外消費）",
           "period": {
             "dateBasis": "postingDate",
@@ -1053,7 +1053,7 @@
           "verification": "verified",
           "window": {
             "dateBasis": "postingDate",
-            "end": "2027-03-31",
+            "end": "2027-06-30",
             "start": "2026-07-01"
           }
         },
@@ -1078,7 +1078,7 @@
                 "value": true
               },
               {
-                "id": "autopay",
+                "id": "autopay-sinopac",
                 "value": true
               }
             ]
@@ -1100,31 +1100,36 @@
               "sourceIndex": 0
             },
             {
-              "field": "window.end",
-              "quote": "活動期間：2026/7/1~2027/3/31",
-              "sourceIndex": 0
-            },
-            {
               "field": "eligibility.originalCurrencies",
               "quote": "日本：限交易地為日本，且交易幣別為日幣之一般消費。",
-              "sourceIndex": 0
-            },
-            {
-              "field": "eligibility.userConditions",
-              "quote": "■ 活動期間同時符合以下兩項任務，特選通路消費享最高5%現金回饋。",
               "sourceIndex": 0
             },
             {
               "field": "period.dateBasis",
               "quote": "特選通路加碼回饋金依當期信用卡帳單已入帳且符合之消費金額計算，於次期帳單回饋至有效正卡人之信用卡帳戶折抵消費款，每卡戶每期帳單回饋上限300元",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 3
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "任務A：設定信用卡帳單寄送方式為電子或行動帳單。",
+              "sourceIndex": 3
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "任務B：設定永豐帳戶自動扣繳永豐信用卡帳款。",
+              "sourceIndex": 3
             }
           ],
           "id": "jcb-select-jp-3",
           "kind": "percentage",
           "name": "特選通路（日本日幣消費）加碼 3%",
-          "notes": "陷阱：(1) 兩項任務缺一不可：電子或行動帳單＋永豐／京城帳戶自動扣繳，而且自動扣繳要在帳單結帳日前設定完成並「扣款成功」；原本設他行扣繳的人改設後次月結帳日才生效。(2) 每期帳單上限 300 元是「所有特選通路合計」（蝦皮、momo、PChome、漢神、遠東 SOGO、全支付等國內消費也吃這 300 元），等於每期只有 10,000 元的額度，App 看不到國內消費，實際剩餘額度可能更少。(3) 限商店或收單機構登記在日本且以日幣交易，用新臺幣結帳（DCC）不算。(4) 官網沒寫 Apple Pay／QUICPay 算不算，保守不計入。(5) 分期交易不回饋。(6) 活動到 2027/3/31，2027/4/1 起的條款官網尚未公告；回饋依「當期帳單已入帳」的消費計算（官網：「若因特約商店未請款或請款延遲導致消費未及時入帳，恕不列入當期回饋計算。」），3 月底的消費若商店晚請款，可能落到活動結束後的帳單，請勿算進預算。 Stacks on the 2% (最高 5%). Not limited to physical stores. Counted on spending posted in the statement, credited on the next statement.",
-          "paymentHint": "官網沒寫 Apple Pay／QUICPay 算不算，用實體卡最保險；要用日幣結帳；需電子／行動帳單＋永豐或京城自動扣繳",
+          "notes": "陷阱：(1) 兩項任務缺一不可：電子或行動帳單＋自動扣繳；2027/1 月帳單起（含 2026/12 的消費，官網跨月說明）新條款的任務只寫「設定永豐帳戶自動扣繳」（細則一句仍寫永豐／京城），用京城銀行帳戶扣繳的人保守當作不符合，請改設永豐帳戶（App 會重問這一題）；而且自動扣繳要在帳單結帳日前設定完成並「扣款成功」；原本設他行扣繳的人改設後次月結帳日才生效。(2) 每期帳單上限 300 元是「所有特選通路合計」（蝦皮、momo、PChome、漢神、遠東 SOGO、全支付等國內消費也吃這 300 元），等於每期只有 10,000 元的額度，App 看不到國內消費，實際剩餘額度可能更少。(3) 限商店或收單機構登記在日本且以日幣交易，用新臺幣結帳（DCC）不算。(4) 官網沒寫 Apple Pay／QUICPay 算不算，保守不計入。(5) 分期交易不回饋。(6) 活動到 2027/6/30，2027/7/1 起的條款官網尚未公告；回饋依「當期帳單已入帳」的消費計算（官網：「若因特約商店未請款或請款延遲導致消費未及時入帳，恕不列入當期回饋計算。」），6 月底的消費若商店晚請款，可能落到活動結束後的帳單，請勿算進預算；加碼按帳單月份計（官網：「2027/1月信用卡帳單(含2026/12月+2027/1月一般消費合併計算)」），6 月帳單結帳日之後入帳的消費會進 7 月帳單，保守當作沒有加碼。 Stacks on the 2% (最高 5%). Not limited to physical stores. Counted on spending posted in the statement, credited on the next statement.",
+          "paymentHint": "官網沒寫 Apple Pay／QUICPay 算不算，用實體卡最保險；要用日幣結帳；需電子／行動帳單＋永豐帳戶自動扣繳",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -1133,7 +1138,7 @@
           "verification": "verified",
           "window": {
             "dateBasis": "postingDate",
-            "end": "2027-03-31",
+            "end": "2027-06-30",
             "start": "2026-07-01"
           }
         },
@@ -1146,8 +1151,10 @@
             "channels": [
               "inStore"
             ],
-            "excludeOriginalCurrencies": [
-              "TWD"
+            "originalCurrencies": [
+              "JPY",
+              "KRW",
+              "THB"
             ],
             "paymentMethods": [
               "physicalCard"
@@ -1203,7 +1210,7 @@
           "id": "jcb-jkt-5-2026q4",
           "kind": "percentage",
           "name": "日韓泰實體消費滿額加碼 5%（2026 第四季）",
-          "notes": "陷阱：(1) 本季登錄（XH36）已在 2026/10/2 下午 17:49 額滿且不能補登：當時沒有登錄成功就完全沒有這 5%，請先在永豐網站「查詢已登錄活動」確認，沒登錄請在 App 把這一層標成未登錄。 (2) 每季（以消費日計）在日／韓／泰實體商店累計滿 20,000 元才有，差 1 元就是 0；滿額後依累計消費 × 5% 計算，上限 1,000 元＝剛好 20,000 元的額度，超過的部分沒有這 5%。(3) 只算實體商店、非新臺幣交易；網路消費、DCC 不算；官網：「若透過第三方串接之商城交易，或透過第三方支付平台(例如：LINE Pay、街口支付、Pi錢包、歐付寶、悠遊付、OPEN錢包等)之刷卡消費，可能因刷卡消費明細並未顯示該商店名稱，致永豐銀行無法辨識持卡人係在實體商店刷卡消費，恕不符本活動之參加資格。」(4) 官網沒寫 Apple Pay／QUICPay 算不算，保守不計入。(5) 退貨會從累計金額扣除，可能跌破門檻。(6) 一般消費定義（官網公告「2026下半年一般消費定義」）不含：分期付款交易、信用卡自動儲值金、透過繳費及支付平台繳納的費用、聯合信用卡處理中心小額支付平台商店；公告的排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，官網也沒說它算一般消費，行前請勿把交通卡儲值的回饋算進預算。 Whole-amount reading is the bank's formula (evidence threshold.mode); cap 1,000 = 5% × 20,000. Stacks with the basic 2% and the 特選 +3% for JPY spending.",
+          "notes": "陷阱：(1) 本季登錄（XH36）已在 2026/10/2 下午 17:49 額滿且不能補登：當時沒有登錄成功就完全沒有這 5%，請先在永豐網站「查詢已登錄活動」確認，沒登錄請在 App 把這一層標成未登錄。 (2) 每季（以消費日計）在日／韓／泰實體商店累計滿 20,000 元才有，差 1 元就是 0；滿額後依累計消費 × 5% 計算，上限 1,000 元＝剛好 20,000 元的額度，超過的部分沒有這 5%。(3) 只算實體商店、非新臺幣交易；網路消費、DCC 不算；官網：「若透過第三方串接之商城交易，或透過第三方支付平台(例如：LINE Pay、街口支付、Pi錢包、歐付寶、悠遊付、OPEN錢包等)之刷卡消費，可能因刷卡消費明細並未顯示該商店名稱，致永豐銀行無法辨識持卡人係在實體商店刷卡消費，恕不符本活動之參加資格。」(4) 官網沒寫 Apple Pay／QUICPay 算不算，保守不計入。(5) 退貨會從累計金額扣除，可能跌破門檻。(6) 一般消費定義（官網公告「2026下半年一般消費定義」）不含：分期付款交易、信用卡自動儲值金、透過繳費及支付平台繳納的費用、聯合信用卡處理中心小額支付平台商店；公告的排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，官網也沒說它算一般消費，行前請勿把交通卡儲值的回饋算進預算。 (7) 只算日圓／韓元／泰銖的消費：第四季的條款已從官網下架，同一活動 2027 年的條款寫「以日圓/韓元/泰銖之消費金額」換算，在韓國免稅店等地方用美元刷保守當作不算。 Whole-amount reading is the bank's formula (evidence threshold.mode); cap 1,000 = 5% × 20,000. Stacks with the basic 2% and the 特選 +3% for JPY spending.",
           "paymentHint": "官網沒寫 Apple Pay／QUICPay 算不算，用實體卡最保險；需登錄（每季限量 5,000 名）；請用當地貨幣結帳",
           "period": {
             "dateBasis": "transactionDate",
@@ -1240,8 +1247,10 @@
             "channels": [
               "inStore"
             ],
-            "excludeOriginalCurrencies": [
-              "TWD"
+            "originalCurrencies": [
+              "JPY",
+              "KRW",
+              "THB"
             ],
             "paymentMethods": [
               "physicalCard"
@@ -1292,12 +1301,17 @@
               "field": "eligibility.channels",
               "quote": "※「日本、韓國、泰國」實體消費定義：係指交易商店之國別為日本、韓國、泰國且交易幣別非新臺幣之實體商店一般消費",
               "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.originalCurrencies",
+              "quote": "並以日圓/韓元/泰銖之消費金額依各國際組織之匯率換算成新臺幣，且符合每季累積滿新臺幣20,000元。",
+              "sourceIndex": 3
             }
           ],
           "id": "jcb-jkt-5-2027q1",
           "kind": "percentage",
           "name": "日韓泰實體消費滿額加碼 5%（2027 第一季）",
-          "notes": "陷阱：(1) 2027 第一季要到 2027/3/25 上午 10:00 才開放登錄（XI88），每季限量 5,000 名；前兩季都在開放當天額滿（第三季約 2.5 小時、第四季約 8 小時），沒搶到就沒有回饋，刷之前不能當作一定拿得到。這也是目前公告的最後一季，2027/4/1 起尚未公告。 (2) 每季（以消費日計）在日／韓／泰實體商店累計滿 20,000 元才有，差 1 元就是 0；滿額後依累計消費 × 5% 計算，上限 1,000 元＝剛好 20,000 元的額度，超過的部分沒有這 5%。(3) 只算實體商店、非新臺幣交易；網路消費、DCC 不算；官網：「若透過第三方串接之商城交易，或透過第三方支付平台(例如：LINE Pay、街口支付、Pi錢包、歐付寶、悠遊付、OPEN錢包等)之刷卡消費，可能因刷卡消費明細並未顯示該商店名稱，致永豐銀行無法辨識持卡人係在實體商店刷卡消費，恕不符本活動之參加資格。」(4) 官網沒寫 Apple Pay／QUICPay 算不算，保守不計入。(5) 退貨會從累計金額扣除，可能跌破門檻。(6) 一般消費定義（官網公告「2026下半年一般消費定義」）不含：分期付款交易、信用卡自動儲值金、透過繳費及支付平台繳納的費用、聯合信用卡處理中心小額支付平台商店；公告的排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，官網也沒說它算一般消費，行前請勿把交通卡儲值的回饋算進預算。 Whole-amount reading is the bank's formula (evidence threshold.mode); cap 1,000 = 5% × 20,000. Stacks with the basic 2% and the 特選 +3% for JPY spending.",
+          "notes": "陷阱：(1) 2027 第一季要到 2027/3/25 上午 10:00 才開放登錄（XI88），每季限量 5,000 名；2026 第三、四季都在開放當天額滿（第三季約 2.5 小時、第四季約 8 小時），沒搶到就沒有回饋，刷之前不能當作一定拿得到。 (2) 每季（以消費日計）在日／韓／泰實體商店累計滿 20,000 元才有，差 1 元就是 0；滿額後依累計消費 × 5% 計算，上限 1,000 元＝剛好 20,000 元的額度，超過的部分沒有這 5%。(3) 只算實體商店、非新臺幣交易；網路消費、DCC 不算；官網：「若透過第三方串接之商城交易，或透過第三方支付平台(例如：LINE Pay、街口支付、Pi錢包、歐付寶、悠遊付、OPEN錢包等)之刷卡消費，可能因刷卡消費明細並未顯示該商店名稱，致永豐銀行無法辨識持卡人係在實體商店刷卡消費，恕不符本活動之參加資格。」(4) 官網沒寫 Apple Pay／QUICPay 算不算，保守不計入。(5) 退貨會從累計金額扣除，可能跌破門檻。(6) 一般消費定義（官網公告「2027年上半年一般消費定義」）不含：分期付款交易、信用卡自動儲值金、透過繳費及支付平台繳納的費用、聯合信用卡處理中心小額支付平台商店；2027 年上半年起另外不含停車場等各型態付款、eTag，以及 Wise、Revolut、幣安、eToro 等境外投資及匯款轉帳平台的消費；公告的排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，官網也沒說它算一般消費，行前請勿把交通卡儲值的回饋算進預算。 (7) 只算日圓／韓元／泰銖的消費（官網：以日圓/韓元/泰銖之消費金額換算），在韓國免稅店等地方用美元刷保守當作不算。 Whole-amount reading is the bank's formula (evidence threshold.mode); cap 1,000 = 5% × 20,000. Stacks with the basic 2% and the 特選 +3% for JPY spending.",
           "paymentHint": "官網沒寫 Apple Pay／QUICPay 算不算，用實體卡最保險；需登錄（每季限量 5,000 名）；請用當地貨幣結帳",
           "period": {
             "dateBasis": "transactionDate",
@@ -1324,11 +1338,112 @@
             "end": "2027-03-31",
             "start": "2027-01-01"
           }
+        },
+        {
+          "cap": {
+            "limit": 1000,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "originalCurrencies": [
+              "JPY",
+              "KRW",
+              "THB"
+            ],
+            "paymentMethods": [
+              "physicalCard"
+            ],
+            "regions": [
+              "JP",
+              "KR",
+              "TH"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "活動內容：活動期間持現金回饋JCB卡，每季於日本/韓國/泰國實體消費累計刷卡滿新臺幣20,000元，享5%刷卡金回饋。",
+              "sourceIndex": 3
+            },
+            {
+              "field": "cap.limit",
+              "quote": "(每卡戶每季回饋上限1,000元，需登錄，每季限量5,000名)",
+              "sourceIndex": 3
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "活動內容：活動期間持現金回饋JCB卡，每季於日本/韓國/泰國實體消費累計刷卡滿新臺幣20,000元，享5%刷卡金回饋。",
+              "sourceIndex": 3
+            },
+            {
+              "field": "window.start",
+              "quote": "持卡人於2027第二季2027/4/1~2027/6/30刷現金回饋JCB卡之日本/韓國/泰國實體消費累積滿新臺幣20,000元，並成功登錄2027第二季活動始享回饋資格，預計於2027/8月起回饋",
+              "sourceIndex": 3
+            },
+            {
+              "field": "window.end",
+              "quote": "持卡人於2027第二季2027/4/1~2027/6/30刷現金回饋JCB卡之日本/韓國/泰國實體消費累積滿新臺幣20,000元，並成功登錄2027第二季活動始享回饋資格，預計於2027/8月起回饋",
+              "sourceIndex": 3
+            },
+            {
+              "field": "threshold.mode",
+              "quote": "回饋金額係依據活動期間累計新增一般消費扣除所有負項交易（包含退貨、帳務調整金額、調減金額等）乘以各卡別活動之回饋百分比率且以總額四捨五入計算至整數位計算回饋金額。",
+              "sourceIndex": 3
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "符合之消費係以消費日為準",
+              "sourceIndex": 3
+            },
+            {
+              "field": "eligibility.channels",
+              "quote": "※「日本、韓國、泰國」實體消費定義：係指交易商店之國別為日本、韓國、泰國且交易幣別非新臺幣之實體商店一般消費",
+              "sourceIndex": 3
+            },
+            {
+              "field": "eligibility.originalCurrencies",
+              "quote": "並以日圓/韓元/泰銖之消費金額依各國際組織之匯率換算成新臺幣，且符合每季累積滿新臺幣20,000元。",
+              "sourceIndex": 3
+            }
+          ],
+          "id": "jcb-jkt-5-2027q2",
+          "kind": "percentage",
+          "name": "日韓泰實體消費滿額加碼 5%（2027 第二季）",
+          "notes": "陷阱：(1) 2027 第二季要到 2027/6/25 上午 10:00 才開放登錄（XJ97），每季限量 5,000 名；2026 第三、四季都在開放當天額滿（第三季約 2.5 小時、第四季約 8 小時），沒搶到就沒有回饋，刷之前不能當作一定拿得到。這是目前公告的最後一季，2027/7/1 起尚未公告。 (2) 每季（以消費日計）在日／韓／泰實體商店累計滿 20,000 元才有，差 1 元就是 0；滿額後依累計消費 × 5% 計算，上限 1,000 元＝剛好 20,000 元的額度，超過的部分沒有這 5%。(3) 只算實體商店、非新臺幣交易；網路消費、DCC 不算；官網：「若透過第三方串接之商城交易，或透過第三方支付平台(例如：LINE Pay、街口支付、Pi錢包、歐付寶、悠遊付、OPEN錢包等)之刷卡消費，可能因刷卡消費明細並未顯示該商店名稱，致永豐銀行無法辨識持卡人係在實體商店刷卡消費，恕不符本活動之參加資格。」(4) 官網沒寫 Apple Pay／QUICPay 算不算，保守不計入。(5) 退貨會從累計金額扣除，可能跌破門檻。(6) 一般消費定義（官網公告「2027年上半年一般消費定義」）不含：分期付款交易、信用卡自動儲值金、透過繳費及支付平台繳納的費用、聯合信用卡處理中心小額支付平台商店；2027 年上半年起另外不含停車場等各型態付款、eTag，以及 Wise、Revolut、幣安、eToro 等境外投資及匯款轉帳平台的消費；公告的排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，官網也沒說它算一般消費，行前請勿把交通卡儲值的回饋算進預算。 (7) 只算日圓／韓元／泰銖的消費（官網：以日圓/韓元/泰銖之消費金額換算），在韓國免稅店等地方用美元刷保守當作不算。 Whole-amount reading is the bank's formula (evidence threshold.mode); cap 1,000 = 5% × 20,000. Stacks with the basic 2% and the 特選 +3% for JPY spending.",
+          "paymentHint": "官網沒寫 Apple Pay／QUICPay 算不算，用實體卡最保險；需登錄（每季限量 5,000 名）；請用當地貨幣結帳",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarQuarter"
+          },
+          "rate": 0.05,
+          "registration": {
+            "note": "2027/6/25 上午 10:00 開放登錄（季末才開放），額滿後無法補登。",
+            "opensAt": [
+              "2027-06-25T10:00:00+08:00"
+            ],
+            "quota": "每季限量5,000名",
+            "required": true,
+            "scope": "perQuarter",
+            "url": "https://mma.sinopac.com/SinoCard/Activity/Register?Code=XJ97"
+          },
+          "threshold": {
+            "minimum": 20000,
+            "mode": "retroactive"
+          },
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-04-01"
+          }
         }
       ],
       "name": "永豐現金回饋JCB卡",
       "network": "JCB",
-      "notes": "陷阱總覽：(1) 日韓泰 5% 要登錄且限量：2026 第四季已額滿，2027 第一季 2027/3/25 10:00 才開放。(2) 特選 +3% 每期上限 300 元與國內特選通路共用，且要電子帳單＋永豐／京城自動扣繳。(3) 國外一定用當地貨幣結帳，DCC／刷新臺幣沒有國外回饋。(4) Apple Pay／QUICPay 官網沒寫，估算一律不計。(5) 現行條款到 2027/3/31，之後尚未公告。(6) 國外交易服務費 1.5%。 Read 2026-12-15 from the official product page, the bank's 一般消費定義 notice, the 2010_JCARD event page (same terms) and the fee schedule PDF (all fetched with curl and extracted locally). Network JCB (card name and page: 永豐現金回饋JCB卡).",
+      "notes": "陷阱總覽：(1) 日韓泰 5% 要登錄且限量：2026 第四季已額滿，2027 第一季 2027/3/25 10:00、第二季 2027/6/25 10:00 才開放（都在季末）。(2) 特選 +3% 每期上限 300 元與國內特選通路共用，且要電子帳單＋永豐帳戶自動扣繳（2027/1 月帳單起任務只寫永豐帳戶，京城帳戶保守不算）。(3) 國外一定用當地貨幣結帳，DCC／刷新臺幣沒有國外回饋；日韓泰 5% 只算日圓／韓元／泰銖。(4) Apple Pay／QUICPay 官網沒寫，估算一律不計。(5) 現行條款到 2027/6/30（國內滿額 50 元到 2027/3/31），之後尚未公告。(6) 國外交易服務費 1.5%。 Re-read 2026-12-23 (2027/1/1–6/30 terms, 2027 H1 一般消費定義 notice; the bank's 2027 benefit-adjustment PDF has nothing for this card); first read 2026-12-15 from the official product page, the bank's 一般消費定義 notice, the 2010_JCARD event page (same terms) and the fee schedule PDF (all fetched with curl and extracted locally). Network JCB (card name and page: 永豐現金回饋JCB卡).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -1355,12 +1470,22 @@
           "retrievedAt": "2026-12-15T19:30:00+08:00",
           "title": "永豐銀行 最新公告：2026下半年一般消費定義",
           "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/news/20260421090303483000000000000890.html"
+        },
+        {
+          "retrievedAt": "2026-12-23T19:30:00+08:00",
+          "title": "永豐銀行 永豐現金回饋JCB卡 卡片介紹（2027/1/1~2027/6/30 條款：特選通路最高5%、日韓泰 2027 第一、二季）",
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html"
+        },
+        {
+          "retrievedAt": "2026-12-23T19:30:00+08:00",
+          "title": "永豐銀行 最新公告：2027年上半年一般消費定義",
+          "url": "https://bank.sinopac.com/sinopacBT/personal/credit-card/news/20261027144258409000000000000820.html"
         }
       ],
       "unmodelledBenefits": [
-        "國內特選通路加碼 3%（蝦皮、momo、PChome、淘寶、東森、Yahoo 購物中心、friDay、台灣樂天、生活市集、Amazon、酷澎；漢神、遠東 SOGO、遠東百貨；全支付），與日本日幣消費合併每期上限 300 元，至 2027/3/31",
-        "國內消費滿額：當期帳單國內一般消費滿 10,000 元加碼 50 元刷卡金（需電子／行動帳單＋自動扣繳），2026/10/1–2027/3/31",
-        "新申辦（2026/10/1–12/31）綁定指定支付國內最高 10%、新戶全支付-全聯加碼 3%、新戶刷卡禮、保費代扣繳 1%（至 2026/12/31）",
+        "國內特選通路加碼 3%（蝦皮、momo、PChome、淘寶、東森、Yahoo 購物中心、friDay、台灣樂天、生活市集、Amazon、酷澎；漢神、遠東 SOGO、遠東百貨；全支付），與日本日幣消費合併每期上限 300 元，至 2027/6/30",
+        "國內消費滿額：當期帳單國內一般消費滿 10,000 元加碼 50 元刷卡金（需電子／行動帳單＋永豐／京城自動扣繳），2026/10/1–2027/3/31",
+        "新申辦（2026/10/1–12/31 申辦）綁定指定支付國內最高 10%（至 2027/3/31）、新戶刷卡禮（2026/7/1–12/31）、新戶全支付-全聯加碼 3%（2027/1/1–6/30 申辦的新戶，連續 6 個月、每月上限 100 元）、保費代扣繳 1%（2027/1/1–6/30）",
         "JCB「My Japan+ by JCB」APP 日本實體消費滿額回饋（JCB 國際組織活動，需在 APP 登錄）"
       ],
       "userConditions": [
@@ -1370,8 +1495,8 @@
           "scope": "always"
         },
         {
-          "id": "autopay",
-          "label": "是否已設定永豐／京城銀行帳戶自動扣繳永豐信用卡帳款（且扣款成功）？",
+          "id": "autopay-sinopac",
+          "label": "是否已設定永豐銀行帳戶自動扣繳永豐信用卡帳款（且扣款成功）？",
           "scope": "always"
         }
       ],
@@ -20964,8 +21089,8 @@
       "tags": []
     }
   ],
-  "note": "approved 2026-12-23T16:41:05+08:00 by mac",
-  "ruleSetVersion": "2026-12-23T16:41:05+08:00",
+  "note": "approved 2026-12-23T17:30:39+08:00 by mac",
+  "ruleSetVersion": "2026-12-23T17:30:39+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

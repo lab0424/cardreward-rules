@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T16:00:00+08:00",
-  "note": "Card NAMES only (no reward rules). v1 = popular Taiwanese cards, Japan-travel recommendations first, researched 2026-12-13 from 13 Japan-card articles and 3 general articles. Refresh with the skill command 「更新熱門卡清單」.",
+  "generatedAt": "2026-12-23T12:00:00+08:00",
+  "note": "Card NAMES only (no reward rules). v1 = popular Taiwanese cards, Japan-travel recommendations first, researched 2026-12-13 from 13 Japan-card articles and 3 general articles. Refresh with the skill command 「更新熱門卡清單」. imageUrl (2026-12-22) links to the card face image on the bank's own site; the app downloads it, nothing is re-hosted.",
   "sources": {
     "M": {
       "url": "https://www.money101.com.tw/blog/日本旅遊信用卡推薦-pod",
@@ -104,6 +104,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/",
+      "imageUrl": "https://www.taishinbank.com.tw/TSB/export/sites/TSB/images/creditcard/R111.gif",
       "popularityRank": 1,
       "japanSourceCount": 13,
       "recommendedBy": [
@@ -145,6 +146,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.cathaybk.com.tw/cathaybk/personal/product/credit-card/cards/cube",
+      "imageUrl": "https://www.cathay-cube.com.tw/content/dam/cub-aem-cs/Image/Personal/product/credit-card/digicard/cube/V_signature.png",
       "popularityRank": 2,
       "japanSourceCount": 13,
       "recommendedBy": [
@@ -182,6 +184,7 @@
         "cashback"
       ],
       "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card",
+      "imageUrl": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/Copy-of-e-card/A020_eA_1144x720px.jpg",
       "popularityRank": 3,
       "japanSourceCount": 12,
       "recommendedBy": [
@@ -219,6 +222,7 @@
         "cashback"
       ],
       "officialUrl": "https://www.fubon.com/banking/personal/credit_card/all_card/omiyage/omiyage.htm",
+      "imageUrl": "https://www.fubon.com/banking/images/personal/credit_card/TW/J%E5%8D%A1.gif",
       "popularityRank": 4,
       "japanSourceCount": 11,
       "recommendedBy": [
@@ -256,6 +260,7 @@
         "cashback"
       ],
       "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html",
+      "imageUrl": "https://bank.sinopac.com/upload/sinopac/picture/1a031bf87bf00000132f.png",
       "popularityRank": 5,
       "japanSourceCount": 10,
       "recommendedBy": [
@@ -291,6 +296,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
+      "imageUrl": "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/images/eco_cardface.png",
       "popularityRank": 6,
       "japanSourceCount": 9,
       "recommendedBy": [
@@ -324,6 +330,7 @@
         "cashback"
       ],
       "officialUrl": "https://activity.ubot.com.tw/2026JiHoCard/index.htm",
+      "imageUrl": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/JST59.png",
       "popularityRank": 7,
       "japanSourceCount": 9,
       "recommendedBy": [
@@ -358,6 +365,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/index.html",
+      "imageUrl": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_LINEPay_VEBH_8721.png",
       "popularityRank": 8,
       "japanSourceCount": 9,
       "recommendedBy": [
@@ -393,6 +401,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/unicard",
+      "imageUrl": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/Unicard/1144x720_jb_wallet_A033.png?h=720&w=1144&hash=48F534B0E151F4E3EEE632072420CEC3",
       "popularityRank": 9,
       "japanSourceCount": 9,
       "recommendedBy": [
@@ -429,6 +438,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html",
+      "imageUrl": "https://www.ctbcbank.com/content/dam/twrbo/images/creditcard/card/C_uniopen_MEH_6688.png",
       "popularityRank": 10,
       "japanSourceCount": 7,
       "recommendedBy": [
@@ -458,6 +468,7 @@
         "cashback"
       ],
       "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/liveplus/",
+      "imageUrl": "https://www.hsbc.com.tw/content/dam/hsbc/en/images/16-9/14248-hsbc-live-plus-visa-signature-vertical-card-face-800x450.jpg",
       "popularityRank": 11,
       "japanSourceCount": 6,
       "recommendedBy": [
@@ -488,6 +499,7 @@
         "cashback"
       ],
       "officialUrl": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690685937",
+      "imageUrl": "https://card.firstbank.com.tw/sites/card/image/1565708014253",
       "popularityRank": 12,
       "japanSourceCount": 5,
       "recommendedBy": [
@@ -517,6 +529,7 @@
         "cashback"
       ],
       "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/cashcardJCB.html",
+      "imageUrl": "https://bank.sinopac.com/upload/sinopac/picture/16c98d0bff700000bd35.jpg",
       "popularityRank": 13,
       "japanSourceCount": 5,
       "recommendedBy": [
@@ -544,6 +557,7 @@
         "cashback"
       ],
       "officialUrl": "https://www.card.rakuten.com.tw/corp/ads/04.xhtml",
+      "imageUrl": "https://image.card.tw.r10s.com/images/common/landing/ad04/card.gif",
       "popularityRank": 14,
       "japanSourceCount": 5,
       "recommendedBy": [
@@ -597,6 +611,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/cashback-signature/",
+      "imageUrl": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/signature.jpg",
       "popularityRank": 16,
       "japanSourceCount": 2,
       "recommendedBy": [
@@ -624,6 +639,7 @@
         "miles"
       ],
       "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/travelone-signature/",
+      "imageUrl": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/16-9/16557-travel-one-signature-1600x900.jpg",
       "popularityRank": 17,
       "japanSourceCount": 2,
       "recommendedBy": [
@@ -648,6 +664,7 @@
         "cashback"
       ],
       "officialUrl": "https://www.tbb.com.tw/zh-tw/personal/cards/products/overview/titanium-creditcard",
+      "imageUrl": "https://www.tbb.com.tw/zh-tw/-/media/tbb/images/zh-tw/personal/cards/products/overview/titanium-creditcard.png",
       "popularityRank": 18,
       "japanSourceCount": 2,
       "recommendedBy": [
@@ -672,6 +689,7 @@
         "cashback"
       ],
       "officialUrl": "https://www.megabank.com.tw/personal/credit-card/card/overview/cash-rebate-biz",
+      "imageUrl": "https://www.megabank.com.tw/-/media/mega/images/bankv2/personal/credit-card/card/credit-card-detail/520x520/06_cash-rebate-biz.png",
       "popularityRank": 19,
       "japanSourceCount": 2,
       "recommendedBy": [
@@ -696,6 +714,7 @@
         "points"
       ],
       "officialUrl": "https://www.americanexpress.com/zh-tw/charge-cards/gold/",
+      "imageUrl": "https://icm.aexp-static.com/Internet/internationalcardshop/zh_tw/images/cards/chg_gold_dod_480x304.png",
       "popularityRank": 20,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -719,6 +738,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.fubon.com/banking/personal/credit_card/all_card/costco/costco.htm",
+      "imageUrl": "https://www.fubon.com/banking/images/personal/credit_card/TW/C%E5%8D%A1%E5%8D%A1%E9%9D%A2.png",
       "popularityRank": 21,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -739,6 +759,7 @@
         "everyday"
       ],
       "officialUrl": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
+      "imageUrl": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/VSB99.png",
       "popularityRank": 22,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -764,6 +785,7 @@
         "overseas"
       ],
       "officialUrl": null,
+      "imageUrl": "https://activity.ubot.com.tw/eCardWeb/images/cardInfo/MTB42.png",
       "popularityRank": 23,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -787,6 +809,7 @@
         "overseas"
       ],
       "officialUrl": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690688542",
+      "imageUrl": "https://card.firstbank.com.tw/sites/card/image/1565691714780",
       "popularityRank": 24,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -809,6 +832,7 @@
         "cashback"
       ],
       "officialUrl": "https://card.firstbank.com.tw/sites/card/zh_TW/1565690689020",
+      "imageUrl": "https://card.firstbank.com.tw/sites/card/image/1565690679094",
       "popularityRank": 25,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -832,6 +856,7 @@
         "overseas"
       ],
       "officialUrl": "https://www.scsb.com.tw/content/card/card_1110222.html",
+      "imageUrl": "https://www.scsb.com.tw/content/card/files/cardcover/card_20220222.png",
       "popularityRank": 26,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -851,6 +876,7 @@
         "cashback"
       ],
       "officialUrl": "https://www.dbs.com.tw/personal-zh/cards/dbs-aov/index.html",
+      "imageUrl": "https://www.dbs.com.tw/personal-zh/cards/dbs-aov/images/cards/type_1.png",
       "popularityRank": 27,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -872,6 +898,7 @@
         "everyday"
       ],
       "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/sportcard.html",
+      "imageUrl": "https://bank.sinopac.com/upload/sinopac/picture/1a031c14a5d000001bcd.png",
       "popularityRank": 28,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -916,6 +943,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/pi-card",
+      "imageUrl": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/co-branded-card/pi-card/pi-card.webp",
       "popularityRank": 30,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -938,6 +966,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/cashback-titanium/",
+      "imageUrl": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/hsbc-titanium-business-pwsimg1116.jpg",
       "popularityRank": 31,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -963,6 +992,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/u-bear",
+      "imageUrl": "https://www.esunbank.com/zh-tw/-/media/New-ESUNBANK/Credit-Card/Card-Intro/bank-card/u-bear/u-bear_460x288_2022.webp",
       "popularityRank": 32,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -988,6 +1018,7 @@
         "everyday"
       ],
       "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWAY.html",
+      "imageUrl": "https://bank.sinopac.com/upload/sinopac/picture/1a031c04197000006d75.png",
       "popularityRank": 33,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -1012,6 +1043,7 @@
         "overseas"
       ],
       "officialUrl": "https://www.hsbc.com.tw/credit-cards/products/travel/visa-infinite/",
+      "imageUrl": "https://www.hsbc.com.tw/content/dam/hsbc/tw/images/credit-cards/16-9/16557-travel-one-1600x900.jpg",
       "popularityRank": 34,
       "japanSourceCount": 1,
       "recommendedBy": [
@@ -1037,6 +1069,7 @@
         "everyday"
       ],
       "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/co-brand/mitsui-outlet-park-card.html",
+      "imageUrl": "https://bank.sinopac.com/upload/sinopac/picture/1a031c0824d0000005d3.png",
       "popularityRank": 35,
       "japanSourceCount": 0,
       "recommendedBy": [],
@@ -1059,6 +1092,7 @@
         "everyday"
       ],
       "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/DAWHO.html",
+      "imageUrl": "https://bank.sinopac.com/upload/sinopac/picture/1a031bf3e0700000aa0f.png",
       "popularityRank": 36,
       "japanSourceCount": 0,
       "recommendedBy": [
@@ -1083,6 +1117,7 @@
         "everyday"
       ],
       "officialUrl": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/index.html",
+      "imageUrl": "https://www.feib.com.tw/upload/creditcard/HappyCardRed/img/card/card.webp",
       "popularityRank": 37,
       "japanSourceCount": 0,
       "recommendedBy": [
@@ -1130,6 +1165,7 @@
         "everyday"
       ],
       "officialUrl": "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/insurance-card.html",
+      "imageUrl": "https://bank.sinopac.com/upload/sinopac/picture/1a031c06191000002604.png",
       "popularityRank": 39,
       "japanSourceCount": 0,
       "recommendedBy": [

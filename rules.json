@@ -336,7 +336,7 @@
       },
       "id": "ubot-jihe",
       "issuer": "聯邦銀行",
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-25",
       "layers": [
         {
           "eligibility": {
@@ -389,7 +389,7 @@
           "id": "jihe-jpy-2_5",
           "kind": "percentage",
           "name": "日幣消費 2.5%",
-          "notes": "陷阱：認的是帳單幣別為日幣；在日本結帳若選新台幣（DCC），就不是日幣請款，拿不到 2.5%。陷阱：交通卡儲值不是一般消費，不給 2.5%。陷阱：聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」，依商店行業代碼（MCC）判斷、沒有限定台灣，所以日本 7-Eleven／全家／LAWSON 與速食店（麥當勞、松屋、すき家等）都不給 2.5%；停車場也不算，但 App 沒有停車場名單，請自行扣除。陷阱：以入帳日計月，12 月底的消費若 2027/1 才入帳，可能不在這檔活動期間內。 No cap. The test is the billing currency: general spending billed in JPY, whatever the country or channel. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). Transit card top-ups are not general spending (「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」). Apple Pay is included because the bank presents the mobile-payment bonus as an addition to this 2.5% (「日幣消費2.5%(無上限)+行動支付(Google Pay/Apple Pay)最高加碼2.5%」); QUICPay is not mentioned for this layer and is left out. The window is the period printed on the 2026 H2 campaign page; the card detail page lists 日幣消費 2.5% under 一般消費回饋無上限 without a date, and no 2027 page exists yet. General spending follows UBOT's 一般消費定義 (source 5), which the campaign terms incorporate (「上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。」) and which applies to the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」) by MCC (「註2：消費類別依商店請款時提供予本行之行業代碼(MCC CODE)進行判斷認列」); convenience stores and fast-food restaurants are excluded via merchant sets, parking cannot be listed.",
+          "notes": "陷阱：認的是帳單幣別為日幣；在日本結帳若選新台幣（DCC），就不是日幣請款，拿不到 2.5%。陷阱：交通卡儲值不是一般消費，不給 2.5%。陷阱：聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」，依商店行業代碼（MCC）判斷、沒有限定台灣，所以日本 7-Eleven／全家／LAWSON 與速食店（麥當勞、松屋、すき家等）都不給 2.5%；停車場也不算，但 App 沒有停車場名單，請自行扣除。陷阱：以入帳日計月，12 月底的消費若 2027/1 才入帳，可能不在這檔活動期間內。 No cap. The test is the billing currency: general spending billed in JPY, whatever the country or channel. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入). Transit card top-ups are not general spending (「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」). Apple Pay is included because the bank presents the mobile-payment bonus as an addition to this 2.5% (「日幣消費2.5%(無上限)+行動支付(Google Pay/Apple Pay)最高加碼2.5%」); QUICPay is not mentioned for this layer and is left out. The window is the period printed on the 2026 H2 campaign page; the card detail page lists 日幣消費 2.5% under 一般消費回饋無上限 without a date; from 2027-01-01 the 2027 H1 run applies (layer jihe-jpy-2_5-2027h1). General spending follows UBOT's 一般消費定義 (source 5), which the campaign terms incorporate (「上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。」) and which applies to the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」) by MCC (「註2：消費類別依商店請款時提供予本行之行業代碼(MCC CODE)進行判斷認列」); convenience stores and fast-food restaurants are excluded via merchant sets, parking cannot be listed.",
           "paymentHint": "以日幣結帳（不要選台幣 DCC）",
           "period": {
             "dateBasis": "postingDate",
@@ -645,7 +645,7 @@
           "id": "jihe-mobile-bill-1",
           "kind": "percentage",
           "name": "日本實體店 Apple Pay 前月帳單滿 3 萬加碼 1%",
-          "notes": "陷阱：銀行沒有寫明這項加碼是否也套用一般消費定義（排除便利超商、速食店），App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 與速食店不估這項加碼。陷阱：官網明寫「此活動不適用QUICPay交易」。在日本用 Apple Pay，店員若按 QUICPay（或你說「クイックペイで」）就不算；要說「タッチ決済／JCBコンタクトレス」走 NFC 感應。陷阱：要前一個月的聯邦信用卡帳單應繳總額滿 3 萬元才有，每月上限 200 元。陷阱：只算日本實體商店的感應交易，網路交易、交通類交易（車票、交通卡儲值）不算；單筆入帳金額要滿新台幣 100 元。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之消費」），12 月底的消費若 2027/1 才入帳，可能不在活動期間內。 No registration. Needs the previous month's UBOT card statement total (帳單應繳總額) of 30,000 TWD or more (user condition, asked each month). Own cap 200 TWD per month, separate from the 1.5% layer's 600 (「除原始活動加碼1%回饋(每月歸戶回饋上限200元)，再享登錄活動加碼1.5%回饋(每月歸戶回饋上限600元)」). Only contactless payments with the card in Apple Pay / Google Pay; the bank states 「此活動不適用QUICPay交易」, so an Apple Pay payment that the terminal routes through QUICPay does not count. Japan physical stores only, excluding online and transport transactions (「不含網路交易、交通類交易」; the transit top-up set is excluded here, other transport merchants such as railway tickets are also excluded by the bank but cannot be listed). Each transaction must be at least 100 TWD as posted. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入).  The bonus terms do not say whether UBOT's 一般消費定義 applies; the definition covers the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」), so convenience stores and fast-food restaurants are conservatively excluded.",
+          "notes": "陷阱：銀行沒有寫明這項加碼是否也套用一般消費定義（排除便利超商、速食店），App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 與速食店不估這項加碼。陷阱：官網明寫「此活動不適用QUICPay交易」。在日本用 Apple Pay，店員若按 QUICPay（或你說「クイックペイで」）就不算；要說「タッチ決済／JCBコンタクトレス」走 NFC 感應。陷阱：要前一個月的聯邦信用卡帳單應繳總額滿 3 萬元才有，每月上限 200 元。陷阱：只算日本實體商店的感應交易，網路交易、交通類交易（車票、交通卡儲值）不算；單筆入帳金額要滿新台幣 100 元。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之消費」），12 月底的消費若 2027/1 才入帳，可能不在活動期間內。 No registration. Needs the previous month's UBOT card statement total (帳單應繳總額) of 30,000 TWD or more (user condition, asked each month). Own cap 200 TWD per month, separate from the 1.5% layer's 600 (「除原始活動加碼1%回饋(每月歸戶回饋上限200元)，再享登錄活動加碼1.5%回饋(每月歸戶回饋上限600元)」). Only contactless payments with the card in Apple Pay / Google Pay; the bank states 「此活動不適用QUICPay交易」, so an Apple Pay payment that the terminal routes through QUICPay does not count. Japan physical stores only, excluding online and transport transactions (「不含網路交易、交通類交易」; the transit top-up set is excluded here, other transport merchants such as railway tickets are also excluded by the bank but cannot be listed). Each transaction must be at least 100 TWD as posted. Counted by posting month (「活動期間於每月1日至月底入帳之消費，次月15日回饋至信用卡帳上」); rounded to the unit (四捨五入).  The bonus terms do not say whether UBOT's 一般消費定義 applies; the definition covers the bank's cards and campaigns (「本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：」), so convenience stores and fast-food restaurants are conservatively excluded. 陷阱：2027 上半年的條款沒有這項「前月帳單滿 3 萬加碼 1%」，只到 2026/12/31。",
           "paymentHint": "Apple Pay 要走 NFC 感應（JCB Contactless），走 QUICPay 不算",
           "period": {
             "dateBasis": "postingDate",
@@ -834,7 +834,7 @@
           "id": "jihe-transit-topup-1_5",
           "kind": "percentage",
           "name": "日本三大交通卡儲值 1.5%",
-          "notes": "陷阱：銀行沒有寫明在 iPhone 錢包用 Apple Pay（或在交通卡 App 綁卡）儲值算不算，App 以對持卡人最保守的算法計算：只有實體卡儲值估 1.5%，Apple Pay 與 App 內儲值都不估（官網只寫「使用聯邦吉鶴卡日幣儲值SUICA、ICOCA 、PASMO」，活動注意事項、常見問題與登錄頁都沒寫支付方式，2026-12-22 再查一次仍然沒有）。陷阱：交通卡儲值不是一般消費，拿不到日幣 2.5%（「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」），也不算行動支付加碼（交通類交易排除），所以儲值最多只有 1.5%，沒登錄就是 0。陷阱：每個月都要重新登錄，每月 15 日 10:00 才開放、限量 10,000 名，當月消費要當月登錄，不能回溯；12 月登錄時段是 2026/12/15 10:00–12/31 23:59。陷阱：帳單明細要顯示銀行認定的交易名稱，否則不算；商店要在次月 10 日前請款。No cap is stated. By transaction date (「交易日以帳單所載之『消費日』為準」). Payment method: the terms, the FAQ and the registration page never name one; final conservative rule = physical card only (Apple Pay in Wallet and in-app card top-ups are not estimated).",
+          "notes": "陷阱：銀行沒有寫明在 iPhone 錢包用 Apple Pay（或在交通卡 App 綁卡）儲值算不算，App 以對持卡人最保守的算法計算：只有實體卡儲值估 1.5%，Apple Pay 與 App 內儲值都不估（官網只寫「使用聯邦吉鶴卡日幣儲值SUICA、ICOCA 、PASMO」，活動注意事項、常見問題與登錄頁都沒寫支付方式，2026-12-22 再查一次仍然沒有）。陷阱：交通卡儲值不是一般消費，拿不到日幣 2.5%（「日本交通卡儲值非屬一般消費，不提供日幣消費2.5%回饋」），也不算行動支付加碼（交通類交易排除），所以儲值最多只有 1.5%，沒登錄就是 0。陷阱：每個月都要重新登錄，每月 15 日 10:00 才開放、限量 10,000 名，當月消費要當月登錄，不能回溯；12 月登錄時段是 2026/12/15 10:00–12/31 23:59。陷阱：帳單明細要顯示銀行認定的交易名稱，否則不算；商店要在次月 10 日前請款。No cap is stated. By transaction date (「交易日以帳單所載之『消費日』為準」). Payment method: the terms, the FAQ and the registration page never name one; final conservative rule = physical card only (Apple Pay in Wallet and in-app card top-ups are not estimated). 陷阱：2027 上半年的玩日本頁面仍只列 115/7/1-115/12/31 的交通卡儲值活動，2027 年沒有續辦公告；2027/1/1 起儲值不估 1.5%。",
           "paymentHint": "官網沒寫 Apple Pay 錢包內儲值算不算，App 只估實體卡；要當月先登錄，且儲值拿不到日幣 2.5%",
           "period": {
             "dateBasis": "transactionDate",
@@ -862,11 +862,521 @@
             "end": "2026-12-31",
             "start": "2026-07-01"
           }
+        },
+        {
+          "eligibility": {
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "originalCurrencies": [
+              "JPY"
+            ],
+            "paymentMethods": [
+              "physicalCard",
+              "applePay",
+              "online"
+            ],
+            "regions": [
+              "ANY"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "日幣一般消費2.5%回饋：凡信用卡帳單「消費地金額及幣別」以日幣請款之一般消費即享日幣消費2.5%回饋，回饋無上限。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：116/1/1-116/6/30 *日本消費2.5%無上限",
+              "sourceIndex": 7
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：116/1/1-116/6/30 *日本消費2.5%無上限",
+              "sourceIndex": 7
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
+            }
+          ],
+          "id": "jihe-jpy-2_5-2027h1",
+          "kind": "percentage",
+          "name": "日幣消費 2.5%（2027 上半年）",
+          "notes": "陷阱：認的是帳單幣別為日幣；在日本結帳若選新台幣（DCC），就不是日幣請款，拿不到 2.5%。陷阱：交通卡儲值不是一般消費，不給 2.5%。陷阱：聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」，依商店行業代碼（MCC）判斷、沒有限定台灣，所以日本 7-Eleven／全家／LAWSON 與速食店（麥當勞、松屋、すき家等）都不給 2.5%；停車場也不算，但 App 沒有停車場名單，請自行扣除。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之累積消費」），6 月底的消費若 7 月才入帳，可能不在這檔活動期間內；7/1 起的條款還沒公布。 No cap. 2027 H1 run of the JPY 2.5% (「活動期間：116/1/1-116/6/30 *日本消費2.5%無上限」 on the 2027 campaign home page). The test is the billing currency: general spending billed in JPY, whatever the country or channel. Counted by posting month; rounded to the unit (四捨五入). Apple Pay is included because the bank adds the mobile-payment bonus on top of this 2.5% (「日本通路最高13%」 = 2.5% + autopay 1% + Google Pay/Apple Pay 2.5% + hot stores 3% + new customers 4%); QUICPay is not mentioned and is left out. General spending follows UBOT's 一般消費定義 (source 5), which the 2027 terms incorporate (「上述回饋皆須為新增一般消費…」).",
+          "paymentHint": "以日幣結帳（不要選台幣 DCC）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.025,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "eligibility": {
+            "excludeOriginalCurrencies": [
+              "JPY",
+              "TWD",
+              "EUR",
+              "GBP",
+              "CHF",
+              "SEK",
+              "DKK",
+              "NOK",
+              "ISK",
+              "PLN",
+              "CZK",
+              "HUF",
+              "RON",
+              "BGN"
+            ],
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "online"
+            ],
+            "regions": [
+              "FOREIGN"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外一般消費1%回饋：凡信用卡帳單「消費地金額及幣別」以外幣(不含日幣)請款之一般消費即享國外消費1%回饋，回饋無上限。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "玩日本這樣刷，回饋更多！116/1/1-116/6/30",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "玩日本這樣刷，回饋更多！116/1/1-116/6/30",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.excludeOriginalCurrencies",
+              "quote": "國外一般消費1%回饋：凡信用卡帳單「消費地金額及幣別」以外幣(不含日幣)請款之一般消費即享國外消費1%回饋，回饋無上限。",
+              "sourceIndex": 6
+            }
+          ],
+          "id": "jihe-foreign-1-2027h1",
+          "kind": "percentage",
+          "name": "國外消費（非日幣）1%（2027 上半年）",
+          "notes": "陷阱：認的是帳單「消費地金額及幣別」為外幣（不含日幣）；在國外選台幣結帳（DCC）不算。陷阱：聯邦的一般消費定義排除便利超商、速食店、停車場（依 MCC、沒有限定台灣），這些店不給 1%。陷阱：「部分歐洲地區國家實體商店交易不列入計算」（歐盟、英國、冰島、列支敦斯登、挪威等），App 分不出歐洲的實體店與網站，以對持卡人最保守的算法計算：歐元、英鎊、瑞士法郎與北歐、東歐等歐洲貨幣的消費一律不估 1%。陷阱：2027 的頁面把外幣 1% 寫在「日本消費2.5%無上限」的注意事項裡，沒有單獨寫日期，App 以同一檔活動期間（2027/1/1–6/30）計算。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之累積消費」），6 月底的消費若 7 月才入帳，可能不在這檔活動期間內；7/1 起的條款還沒公布。 No cap. General spending billed in a foreign currency other than JPY; the window is the period printed for the 2027 Japan page (「116/1/1-116/6/30」). The bank's text does not mention Apple Pay or QUICPay for this layer, so they are left out of paymentMethods. TWD is excluded (「以外幣(不含日幣)請款」); European currencies are left out entirely because European physical stores are excluded and the model cannot tell them from websites (conservative).",
+          "paymentHint": "實體卡最保險",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "cap": {
+            "limit": 300000,
+            "unit": "spend"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay"
+            ],
+            "regions": [
+              "JP"
+            ],
+            "userConditions": [
+              {
+                "id": "jihe-autopay",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "活動期間116/1/1-116/6/30，綁定聯邦帳戶(含實體帳戶、NewNewBank數位帳戶)自動扣繳信用卡款享日本實體新增一般消費及國內新增一般消費(不含保險交易)加碼1%，適用加碼回饋之消費金額，以正卡人之永久信用額度加計新台幣30萬元為限(實際可刷金額仍依信用額度為準)，超出此限額之消費或活動期間終止自動扣繳，恕不符合加碼回饋資格。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "cap.limit",
+              "quote": "活動期間116/1/1-116/6/30，綁定聯邦帳戶(含實體帳戶、NewNewBank數位帳戶)自動扣繳信用卡款享日本實體新增一般消費及國內新增一般消費(不含保險交易)加碼1%，適用加碼回饋之消費金額，以正卡人之永久信用額度加計新台幣30萬元為限(實際可刷金額仍依信用額度為準)，超出此限額之消費或活動期間終止自動扣繳，恕不符合加碼回饋資格。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "cap.limit",
+              "quote": "範例補充：若您的永久信用額度為10萬元(加計30萬元)，您在每月1日至月底入帳之累積消費，刷指定消費40萬元以內，通通都能享有綁定聯邦帳戶自扣加碼1%回饋。超出此限額的消費，則不再加碼回饋。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間116/1/1-116/6/30，綁定聯邦帳戶(含實體帳戶、NewNewBank數位帳戶)自動扣繳信用卡款享日本實體新增一般消費及國內新增一般消費(不含保險交易)加碼1%，適用加碼回饋之消費金額，以正卡人之永久信用額度加計新台幣30萬元為限(實際可刷金額仍依信用額度為準)，超出此限額之消費或活動期間終止自動扣繳，恕不符合加碼回饋資格。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間116/1/1-116/6/30，綁定聯邦帳戶(含實體帳戶、NewNewBank數位帳戶)自動扣繳信用卡款享日本實體新增一般消費及國內新增一般消費(不含保險交易)加碼1%，適用加碼回饋之消費金額，以正卡人之永久信用額度加計新台幣30萬元為限(實際可刷金額仍依信用額度為準)，超出此限額之消費或活動期間終止自動扣繳，恕不符合加碼回饋資格。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.paymentMethods",
+              "quote": "日本通路最高13% 日本消費2.5%無上限+綁定聯邦帳戶自扣加碼1% (活動登錄) +行動支付(Google Pay/Apple Pay)加碼2.5%(月上限600元) (活動登錄) +日本11大熱門商店加碼3%(活動期間上限600元)+新戶日本實體消費加碼4%(活動期間上限600元)",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "上述回饋皆須為新增一般消費，一般消費定義及各項相關注意事項及限制條件(自113/2/1起，特約商店分期付款之交易、部分歐洲地區國家實體商店交易不列入計算)，詳請見聯邦銀行信用卡官方網站說明。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
+            }
+          ],
+          "id": "jihe-autopay-1-2027h1",
+          "kind": "percentage",
+          "name": "日本實體消費 聯邦帳戶自扣加碼 1%",
+          "notes": "陷阱：要用聯邦銀行帳戶（含 New New Bank 數位帳戶）自動扣繳信用卡款，而且要登錄一次；活動期間停掉自扣就沒有。陷阱：登錄前的月份不回溯（「恕無法往前溯及尚未登錄之月份」），1 月要刷就 1 月先登錄。陷阱：每月適用的消費額是「永久信用額度＋30 萬元」，日本實體和國內消費共用；App 不知道你的額度，以最低的 30 萬元計算。陷阱：一般消費定義排除便利超商、速食店、停車場（2027 條款明寫「上述回饋皆須為新增一般消費」），日本 7-Eleven／全家／LAWSON 與速食店不給這 1%；網路與交通類交易不算日本實體。Apple Pay 也算：銀行把這項和行動支付（Google Pay/Apple Pay）加碼 2.5% 加總成「日本通路最高13%」，所以 Apple Pay 感應交易也列入；QUICPay 與網路交易不列入。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之累積消費」），6 月底的消費若 7 月才入帳，可能不在這檔活動期間內；7/1 起的條款還沒公布。 New in 2027 H1: autopay of the card bill from a UBOT account (user condition) plus a one-time registration (「活動需登錄，登錄名額不限」). Bonus 1% on Japan in-store and domestic general spending; the spend eligible per month is the cardholder's permanent credit limit + NT$300,000 (「以正卡人之永久信用額度加計新台幣30萬元為限」; monthly per the bank's example), modelled as a NT$300,000 monthly spend cap (the lowest possible). Domestic spending is not estimated (see unmodelledBenefits) but shares this limit. Payment: the bank's 「日本通路最高13%」 stacks this 1% with the Google Pay/Apple Pay 2.5%, so Apple Pay contactless counts; QUICPay and online are left out.",
+          "paymentHint": "先設定聯邦帳戶自扣並登錄一次（2027/1/1 起）；日本實體店刷實體卡或 Apple Pay 感應",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "registration": {
+            "note": "一般活動登錄專區登錄「綁定聯邦帳戶自扣加碼」，活動期間登錄一次即可；登錄前的月份不回溯。登錄頁要先登入才看得到活動，官網沒公布開放時間。",
+            "quota": "登錄名額不限",
+            "required": true,
+            "scope": "perCampaign",
+            "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx"
+          },
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "cap": {
+            "limit": 600,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "minSpendPerTransaction": {
+              "amount": 100,
+              "currency": "TWD"
+            },
+            "paymentMethods": [
+              "applePay"
+            ],
+            "regions": [
+              "JP"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "活動期間116/1/1-116/6/30，自完成登錄起活動期間於日本實體商店(不含網路交易、交通類交易)使用聯邦吉鶴卡綁定Google Pay/Apple Pay單筆感應支付換算台幣100元含以上,享活動加碼2.5%回饋(每月歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "minSpendPerTransaction.amount",
+              "quote": "活動期間116/1/1-116/6/30，自完成登錄起活動期間於日本實體商店(不含網路交易、交通類交易)使用聯邦吉鶴卡綁定Google Pay/Apple Pay單筆感應支付換算台幣100元含以上,享活動加碼2.5%回饋(每月歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "cap.limit",
+              "quote": "活動期間116/1/1-116/6/30，自完成登錄起活動期間於日本實體商店(不含網路交易、交通類交易)使用聯邦吉鶴卡綁定Google Pay/Apple Pay單筆感應支付換算台幣100元含以上,享活動加碼2.5%回饋(每月歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間116/1/1-116/6/30，自完成登錄起活動期間於日本實體商店(不含網路交易、交通類交易)使用聯邦吉鶴卡綁定Google Pay/Apple Pay單筆感應支付換算台幣100元含以上,享活動加碼2.5%回饋(每月歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間116/1/1-116/6/30，自完成登錄起活動期間於日本實體商店(不含網路交易、交通類交易)使用聯邦吉鶴卡綁定Google Pay/Apple Pay單筆感應支付換算台幣100元含以上,享活動加碼2.5%回饋(每月歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
+            }
+          ],
+          "id": "jihe-mobile-2_5-2027h1",
+          "kind": "percentage",
+          "name": "日本實體店 Apple Pay 登錄加碼 2.5%（2027 上半年）",
+          "notes": "陷阱：銀行沒有寫明這項加碼是否也套用一般消費定義（排除便利超商、速食店），App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 與速食店不估這項加碼。陷阱：2027 條款只寫「綁定Google Pay/Apple Pay單筆感應支付」，沒有提 QUICPay，App 以對持卡人最保守的算法計算：走 QUICPay 不算（2026 下半年的條款明寫「此活動不適用QUICPay交易」）。在日本用 Apple Pay 要說「タッチ決済／JCBコンタクトレス」走 NFC 感應。陷阱：要先登錄（活動期間一次即可），登錄前的月份不回溯：當月才登錄，之前月份的消費不補。陷阱：每月回饋上限 600 元（約當月新台幣 24,000 元）。陷阱：只算日本實體商店的感應交易，網路交易、交通類交易（車票、交通卡儲值）不算；單筆入帳金額要滿新台幣 100 元。陷阱：2026 年的「前月帳單滿 3 萬加碼 1%」2027 年沒有續辦。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之累積消費」），6 月底的消費若 7 月才入帳，可能不在這檔活動期間內；7/1 起的條款還沒公布。 2027 H1 run of the mobile-payment bonus, raised from 1.5% to 2.5%; cap 600 TWD per household per month; one registration (「登錄名額不限，活動期間僅須登錄乙次即享活動資格」). Only contactless payments with the card in Apple Pay / Google Pay; QUICPay is not named, so it is not counted. Japan physical stores only, excluding online and transport transactions. Each transaction at least 100 TWD as posted. Stacks on the JPY 2.5%. Convenience stores and fast food are conservatively excluded (the bonus terms do not say whether the general-spending definition applies).",
+          "paymentHint": "Apple Pay 要走 NFC 感應（JCB Contactless），QUICPay 保守不算；2027/1/1 起先登錄",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.025,
+          "registration": {
+            "note": "一般活動登錄專區登錄「行動支付加碼」，和 2026 年的登錄是不同活動，2027 要重新登錄一次；登錄前的月份不回溯。登錄頁要先登入才看得到活動，官網沒公布開放時間。",
+            "quota": "登錄名額不限",
+            "required": true,
+            "scope": "perCampaign",
+            "url": "https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx"
+          },
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "cap": {
+            "limit": 600,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "merchants": {
+              "include": [
+                "jihe-hot-2027h1"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay"
+            ],
+            "regions": [
+              "JP"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "活動期間116/1/1-116/6/30，於日本熱門商店使用聯邦吉鶴卡交易，享活動加碼3%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "cap.limit",
+              "quote": "活動期間116/1/1-116/6/30，於日本熱門商店使用聯邦吉鶴卡交易，享活動加碼3%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間116/1/1-116/6/30，於日本熱門商店使用聯邦吉鶴卡交易，享活動加碼3%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間116/1/1-116/6/30，於日本熱門商店使用聯邦吉鶴卡交易，享活動加碼3%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "※熱門商店：7-ELEVEN、FamilyMart、LAWSON、東京迪士尼、大阪環球影城、吉伊卡哇樂園、東京華納兄弟哈利波特影城、永旺、三越、高島屋、 BIC CAMERA",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "遊樂園：以「TOKYO DISNEY RESORT」、「USJ」、「CHIIKAWA PARK」、「WARNER BROS STUDIOS」判斷",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.paymentMethods",
+              "quote": "日本通路最高13% 日本消費2.5%無上限+綁定聯邦帳戶自扣加碼1% (活動登錄) +行動支付(Google Pay/Apple Pay)加碼2.5%(月上限600元) (活動登錄) +日本11大熱門商店加碼3%(活動期間上限600元)+新戶日本實體消費加碼4%(活動期間上限600元)",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "jihe-hotstore-3-2027h1",
+          "kind": "percentage",
+          "name": "日本 11 大熱門商店加碼 3%（2027 上半年）",
+          "notes": "陷阱：上限是整個活動期間（2027/1/1–6/30）合計 600 元，不是每月；約新台幣 20,000 元就到頂。陷阱：2027 的名單換了：拿掉 Yodobashi 和唐吉訶德，新增吉伊卡哇樂園（CHIIKAWA PARK）和東京華納兄弟哈利波特影城（WARNER BROS STUDIOS）。陷阱：帳單明細要顯示指定店名（SEVEN-ELEVEN、FAMILYMART、LAWSON、TOKYO DISNEY RESORT、USJ、CHIIKAWA PARK、WARNER BROS STUDIOS、AEON、MITSUKOSHI、TAKASHIMAYA、BIC CAMERA）才算；百貨、商場內的專櫃或店中店若帳單顯示別的名稱就不算。陷阱：網路交易不算；樂園外的街邊店（DISNEY STORE）、附屬飯店、在迪士尼／環球影城官網買的門票都不算。Apple Pay 也算：銀行把這項和行動支付（Google Pay/Apple Pay）加碼 2.5% 加總成「日本通路最高13%」，所以 Apple Pay 感應交易也列入；QUICPay 與網路交易不列入。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之累積消費」），6 月底的消費若 7 月才入帳，可能不在這檔活動期間內；7/1 起的條款還沒公布。 No registration. Cap 600 TWD of bonus per household for the whole campaign. 11 stores matched by the statement name; currency JPY or country Japan, not online (「消費幣別需為日圓或消費國別為日本(不含網路交易)」). Payment: the bank's 「日本通路最高13%」 stacks this 3% with the Google Pay/Apple Pay 2.5%, so Apple Pay contactless counts; QUICPay is not named and is left out.",
+          "paymentHint": "帳單店名要顯示指定名稱；實體卡或 Apple Pay 感應（QUICPay 保守不算）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "campaign"
+          },
+          "rate": 0.03,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "cap": {
+            "limit": 600,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "merchants": {
+              "exclude": [
+                "transit-topup",
+                "jp-convenience-stores",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay"
+            ],
+            "regions": [
+              "JP"
+            ],
+            "userConditions": [
+              {
+                "id": "jihe-new-customer-2027h1",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "活動期間116/1/1-116/6/30，新戶於活動期間申辦且核卡，並於日本實體商店交易，享新戶活動加碼4%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "cap.limit",
+              "quote": "活動期間116/1/1-116/6/30，新戶於活動期間申辦且核卡，並於日本實體商店交易，享新戶活動加碼4%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間116/1/1-116/6/30，新戶於活動期間申辦且核卡，並於日本實體商店交易，享新戶活動加碼4%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間116/1/1-116/6/30，新戶於活動期間申辦且核卡，並於日本實體商店交易，享新戶活動加碼4%回饋(活動期間歸戶回饋上限600元)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "日本實體商店係指於日本當地商店之消費，排除網路、交通類交易。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.paymentMethods",
+              "quote": "日本通路最高13% 日本消費2.5%無上限+綁定聯邦帳戶自扣加碼1% (活動登錄) +行動支付(Google Pay/Apple Pay)加碼2.5%(月上限600元) (活動登錄) +日本11大熱門商店加碼3%(活動期間上限600元)+新戶日本實體消費加碼4%(活動期間上限600元)",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "本行卡片及活動一般消費定義為一般刷卡消費及一般郵購項目，排除項目如下：",
+              "sourceIndex": 5
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費。",
+              "sourceIndex": 5
+            }
+          ],
+          "id": "jihe-newcustomer-4-2027h1",
+          "kind": "percentage",
+          "name": "新戶日本實體消費加碼 4%（2027 上半年）",
+          "notes": "陷阱：銀行沒有寫明這項加碼是否也套用一般消費定義（排除便利超商、速食店），App 以對持卡人最保守的算法計算：日本 7-Eleven／全家／LAWSON 與速食店不估這項加碼。陷阱：只有 2027/1/1–6/30 申辦且核卡的新戶（核卡前 6 個月內沒有任何聯邦信用卡）才有；上限是整個活動期間合計 600 元（約新台幣 15,000 元就到頂）；網路、交通類交易不算。Apple Pay 也算：銀行把這項和行動支付（Google Pay/Apple Pay）加碼 2.5% 加總成「日本通路最高13%」，所以 Apple Pay 感應交易也列入；QUICPay 與網路交易不列入。陷阱：以入帳日計月（「活動期間於每月1日至月底入帳之累積消費」），6 月底的消費若 7 月才入帳，可能不在這檔活動期間內；7/1 起的條款還沒公布。 Raised from 3% to 4% for 2027 H1. New customers only (「新戶定義：核卡前6個月內未曾持有任一聯邦信用卡者」, user condition). Cap 600 TWD for the whole campaign. Japan physical stores, excluding online and transport transactions. Convenience stores and fast food are conservatively excluded.",
+          "paymentHint": "限 2027/1–6 月核卡的新戶；實體卡或 Apple Pay 感應（QUICPay 保守不算）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "campaign"
+          },
+          "rate": 0.04,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
         }
       ],
       "name": "聯邦吉鶴卡",
       "network": "JCB",
-      "notes": "【把關重點】(1) 所有日本活動都只到 2026/12/31（115/12/31），2027 年條款還沒公布（activity.ubot.com.tw/2027JiHoCard/ 是 404，2026 頁面也沒有延長公告），2027/1/1 起的消費目前沒有規則可算。(2) Apple Pay 加碼不適用 QUICPay。(3) 熱門商店、新戶加碼的 600 元是整個活動期間的上限。(4) 交通卡儲值只有 1.5%、要每月登錄。(5) 指定國家加碼 3%（四張卡合併累計、每月限 1,350 名）官網顯示 7–12 月名額都已額滿（「12月符合活動回饋名額已額滿」），不列入估算，見 unmodelledBenefits。(6) 回饋是刷卡金，次月 15 日入帳，只能折抵消費，停卡歸零。(7) 聯邦的一般消費定義排除便利超商、速食店、停車場與各種儲／加值，依 MCC 判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店（麥當勞、松屋、すき家等）沒有日幣 2.5% 與外幣 1%；熱門商店 3% 是銀行明列 7-ELEVEN、FamilyMart、LAWSON，照算。陷阱：銀行沒有寫明在 iPhone 錢包用 Apple Pay（或在交通卡 App 綁卡）儲值 Suica／ICOCA／PASMO 算不算交通卡儲值 1.5%，App 以對持卡人最保守的算法計算：只有實體卡儲值估 1.5%，Apple Pay 與 App 內儲值都不估。陷阱：銀行沒有寫明行動支付加碼（1.5%、1%）與新戶加碼 3% 是否也套用一般消費定義，App 以對持卡人最保守的算法計算：日本便利超商與速食店不估這三項加碼。陷阱：外幣 1% 不含「部分歐洲地區國家實體商店交易」，App 分不出歐洲的實體店與網站，以對持卡人最保守的算法計算：歐元、英鎊、瑞士法郎與北歐、東歐等歐洲貨幣的消費一律不估 1%。陷阱：停車場也不算一般消費，App 沒有停車場名單，日本停車場刷卡的 2.5% 請自行扣除。Network JCB: 「目前JCB國際組織之信用卡尚不支援Samsung Pay。現行聯邦吉鶴卡僅支援Apple Pay及Google Pay。」 (FAQ, source 4). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 3). Read 2026-12-16 from the official pages (full HTML text); re-read 2026-12-22 (campaign terms, FAQ, overseas page, 一般消費定義 source 5, registration page).",
+      "notes": "【把關重點】(1) 2027/1/1–6/30（116 上半年）的日本活動已公布：日幣 2.5% 無上限、外幣 1%、聯邦帳戶自扣加碼 1%（需登錄）、Google Pay/Apple Pay 加碼 2.5%（需登錄，月上限 600 元）、11 大熱門商店 3%（期間上限 600 元）、新戶 4%（期間上限 600 元）；7/1 起的條款還沒公布。(2) 2027 年的兩個登錄（自扣加碼、行動支付加碼）是新活動，2026 年登錄過也要重新登錄；登錄前的月份不回溯；登錄頁要登入，官網沒公布開放時間。(3) Apple Pay 加碼只認 NFC 感應；2027 條款沒提 QUICPay，保守不算。(4) 熱門商店、新戶加碼的 600 元是整個活動期間的上限；2027 熱門商店拿掉 Yodobashi、唐吉訶德，新增吉伊卡哇樂園、哈利波特影城。(5) 交通卡儲值 1.5%、前月帳單滿 3 萬加碼 1%、指定國家加碼 3% 都只到 2026/12/31，2027 頁面沒有續辦（指定國家加碼 7–12 月名額都已額滿，不列入估算）。(6) 回饋是刷卡金，次月 15 日入帳，只能折抵消費，停卡歸零。(7) 聯邦的一般消費定義排除便利超商、速食店、停車場與各種儲／加值，依 MCC 判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店沒有日幣 2.5%、外幣 1% 與自扣 1%；熱門商店 3% 是銀行明列 7-ELEVEN、FamilyMart、LAWSON，照算。陷阱：自扣加碼的每月消費上限是「永久信用額度＋30 萬元」、日本實體與國內共用，App 以最低的 30 萬元計算。陷阱：銀行沒有寫明行動支付加碼與新戶加碼是否也套用一般消費定義，App 以對持卡人最保守的算法計算：日本便利超商與速食店不估這兩項加碼。陷阱：外幣 1% 不含「部分歐洲地區國家實體商店交易」，App 以最保守的算法計算：歐洲貨幣的消費一律不估 1%。陷阱：停車場也不算一般消費，App 沒有停車場名單，日本停車場刷卡的 2.5% 請自行扣除。Network JCB: 「目前JCB國際組織之信用卡尚不支援Samsung Pay。現行聯邦吉鶴卡僅支援Apple Pay及Google Pay。」 (FAQ, source 4). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 3). Apple Pay on the 2027 autopay, hot-store and new-customer bonuses: the card page sums them with the Google Pay/Apple Pay bonus as 「日本通路最高13%」 (source 1). Read 2026-12-16 and 2026-12-22 from the 2026 pages; re-read 2026-12-25: the 2026 Japan page and FAQ now return 404, the 2027 Japan page (source 6), the 2027 home page (source 7) and the card page (source 1) carry the 116/1/1-116/6/30 terms. The 2027 FAQ page still shows the 115/1/1-115/6/30 terms and was not used.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -881,16 +1391,16 @@
       "sources": [
         {
           "retrievedAt": "2026-12-22T11:56:00+08:00",
-          "title": "聯邦銀行 吉鶴卡 玩日本（日本旅遊祭最高11%、交通卡儲值1.5%）",
+          "title": "聯邦銀行 吉鶴卡 玩日本（2026 下半年；2026-12-25 起網址已 404）",
           "url": "https://activity.ubot.com.tw/2026JiHoCard/japan.htm"
         },
         {
-          "retrievedAt": "2026-12-16T10:30:00+08:00",
+          "retrievedAt": "2026-12-25T02:45:00+08:00",
           "title": "聯邦銀行 吉鶴卡 卡片介紹",
           "url": "https://card.ubot.com.tw/ecard_source/html/CardDetail/cardDetail202.htm"
         },
         {
-          "retrievedAt": "2026-12-22T11:56:00+08:00",
+          "retrievedAt": "2026-12-25T02:45:00+08:00",
           "title": "聯邦銀行 115年下半年海外最高14%回饋（指定國家加碼3%）",
           "url": "https://activity.ubot.com.tw/aws_act/2026/20260607overseas/index.htm"
         },
@@ -901,20 +1411,30 @@
         },
         {
           "retrievedAt": "2026-12-22T11:56:00+08:00",
-          "title": "聯邦銀行 吉鶴卡 常見問題",
+          "title": "聯邦銀行 吉鶴卡 常見問題（2026；2026-12-25 起網址已 404）",
           "url": "https://activity.ubot.com.tw/2026JiHoCard/faq.htm"
         },
         {
-          "retrievedAt": "2026-12-22T11:56:00+08:00",
+          "retrievedAt": "2026-12-25T02:45:00+08:00",
           "title": "聯邦銀行 信用卡 一般消費定義",
           "url": "https://card.ubot.com.tw/ecard_source/html/AnnounceDescription/nofeedback.htm"
+        },
+        {
+          "retrievedAt": "2026-12-25T02:45:00+08:00",
+          "title": "聯邦銀行 吉鶴卡 玩日本（116/1/1-116/6/30，日本實體 3.5%、通路最高 13%）",
+          "url": "https://activity.ubot.com.tw/2027JiHoCard/japan.htm"
+        },
+        {
+          "retrievedAt": "2026-12-25T02:45:00+08:00",
+          "title": "聯邦銀行 吉鶴卡 活動首頁（116 上半年）",
+          "url": "https://activity.ubot.com.tw/2027JiHoCard/index.htm"
         }
       ],
       "unmodelledBenefits": [
-        "指定國家（日本、韓國、泰國、美國、加拿大、墨西哥）實體店單月一般消費超過新台幣 15,000 元的部分加碼 3%，每戶每月上限 1,000 元，2026/7/1–12/31；需消費當月登錄（https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx，一般登錄活動專區→『115XX指定卡別海外加碼』），每月只回饋 1,350 名、官網顯示 7–12 月都已額滿（「12月符合活動回饋名額已額滿」）。未列入估算：門檻與上限是吉鶴卡、賴點卡、M卡、M世界卡合併累計，且限量名額依登錄與達標先後，App 無法判斷。",
-        "國內一般消費 1%；國內指定日系名店加碼 4%（每月上限 500 元）；新戶聯邦帳戶自動扣繳國內加碼 0.5%",
-        "日本三越伊勢丹、多慶屋、關西機場、近鐵百貨等精選通路優惠；日本清酒莊優惠",
-        "吉鶴卡週年慶國內消費活動（2026/10/1–2027/3/31，抽金鶴卡、滿額加碼 2%）"
+        "指定國家（日本、韓國、泰國、美國、加拿大、墨西哥）實體店單月一般消費超過新台幣 15,000 元的部分加碼 3%，每戶每月上限 1,000 元，2026/7/1–12/31；需消費當月登錄，每月只回饋 1,350 名、官網顯示 7–12 月都已額滿（「12月符合活動回饋名額已額滿」）；2027 年還沒有續辦公告。未列入估算：門檻與上限是吉鶴卡、賴點卡、M卡、M世界卡合併累計，且限量名額依登錄與達標先後，App 無法判斷。",
+        "國內一般消費 1% 無上限；綁定聯邦帳戶自扣國內加碼 1%（2027/1/1–6/30，需登錄，和日本實體共用「永久信用額度＋30 萬元」的每月消費上限）；國內消費當月累積滿 2 萬元加碼 2%（2027/1/1–3/31，每月 15 日 10:00 起登錄、每月限量 20,000 名、月上限 600 元）；國內嚴選日系名店加碼 4%（2027/1/1–6/30，月上限 500 元）；國內人氣餐廳週一至週五現折最高 10%",
+        "日本三越伊勢丹、多慶屋、關西機場、近鐵百貨等精選通路優惠；日本清酒莊優惠（2027/1/1–12/31）",
+        "吉鶴卡週年慶國內消費活動（2026/10/1–2027/3/31：國內單筆 5,000 元抽金鶴卡、2 筆單筆 500 元送綾鷹茶飲，需登錄）；新戶國內消費滿額最高送 650 元刷卡金（2027/1/1–3/31）"
       ],
       "userConditions": [
         {
@@ -925,6 +1445,16 @@
         {
           "id": "jihe-new-customer",
           "label": "是 2026/7/1–12/31 期間申辦並核卡的新戶（核卡前 6 個月內沒有任何聯邦信用卡）？",
+          "scope": "campaign"
+        },
+        {
+          "id": "jihe-autopay",
+          "label": "有用聯邦銀行帳戶（含 New New Bank 數位帳戶）自動扣繳吉鶴卡款？",
+          "scope": "campaign"
+        },
+        {
+          "id": "jihe-new-customer-2027h1",
+          "label": "是 2027/1/1–6/30 期間申辦並核卡的新戶（核卡前 6 個月內沒有任何聯邦信用卡）？",
           "scope": "campaign"
         }
       ],
@@ -3090,7 +3620,7 @@
           "id": "kuma-designated-6-2027q1",
           "kind": "percentage",
           "name": "指定日本商店加碼 6%（2027/1–3 月）",
-          "notes": "陷阱：2026 年登錄過也不算，2027/1–3 月要另外在 esun.co/7SJqP 登錄；日本頁的「立即登錄」esun.co/Hppc9 是 2026 下半年的登錄（登錄頁寫活動期間 2026/07/01 ~ 2026/12/31），登錄那裡不涵蓋 2027。2026/12/25 查時 7SJqP 還顯示「活動尚未開放登錄」，銀行沒寫開放時間，App 以 2027/1/1 09:00 提醒。陷阱：官網寫「完成活動登錄後方享指定日本商店加碼6%現金回饋」，沒寫登錄前的消費會不會補，保守當作不算：先登錄再刷。陷阱：指定商店 6% 不分日本、韓國、台灣（街口支付）與日本 PayPay，每期帳單合計上限 400 元（「與其他日本、韓國指定商店加碼回饋合併計算」）；在韓國、台灣刷的指定商店也會吃掉這 400 元，App 看不到那些消費。陷阱：帳單上的店名要含指定店名（例如 JOJOEN、MATSUMOTO KIYOSHI）；開在百貨、購物中心、飯店、車站、美食街裡的分店，帳單看不出店名就不算。陷阱：樂天旅遊只限日文版網站訂房，切到中文版會變成台灣網站交易。陷阱：回饋條文只寫「刷卡」，沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。陷阱：官網沒寫活動期間看消費日還是入帳日；App 以消費日計，活動最後幾天的消費若下個月才入帳，可能不算。陷阱：2027/3/31 之後的指定商店活動還沒公布。 Extension of the designated-store bonus to 2027-03-31 with the cap lowered to 400 TWD per statement from 2027-01-01, shared with the Korea and Taiwan designated stores and Japan PayPay (「加碼6%每歸戶每期回饋上限400元(與其他日本、韓國指定商店加碼回饋合併計算)」). The 2026 store list continues; stores added from 2027-01-01 are included (Japan ones only). The 2027 overview links its registration to esun.co/7SJqP. Window by transaction date (the page does not say; transaction date keeps the 2026 and 2027 layers apart, so no purchase gets both). Rewards are computed per statement on the closing day (「現金回饋金額於每月帳單結帳日當天計算」), so periods count by posting date. Registration: the 2027 overview links the Japan, Korea and Taiwan designated-store 6% to esun.co/7SJqP (event KU2612), which showed 「活動尚未開放登錄」 on 2026-12-25; esun.co/Hppc9 (Japan page) is the 2026H2 event (「2026H2指定日本商店消費加碼6%活動登錄」, 活動期間 2026/07/01 ~ 2026/12/31). Opening recorded as the window's first day 09:00 (「活動需登錄且活動期間內僅需登錄1次」, no time given).",
+          "notes": "陷阱：2026 年登錄過也不算，2027/1–3 月要另外在 esun.co/7SJqP 登錄；日本頁的「立即登錄」esun.co/Hppc9 是 2026 下半年的登錄（登錄頁寫活動期間 2026/07/01 ~ 2026/12/31），登錄那裡不涵蓋 2027。2026/12/25 查時 7SJqP 還顯示「活動尚未開放登錄」，官網沒公布開放時間（App 在活動首日提醒你去登錄頁確認）。陷阱：官網寫「完成活動登錄後方享指定日本商店加碼6%現金回饋」，沒寫登錄前的消費會不會補，保守當作不算：先登錄再刷。陷阱：指定商店 6% 不分日本、韓國、台灣（街口支付）與日本 PayPay，每期帳單合計上限 400 元（「與其他日本、韓國指定商店加碼回饋合併計算」）；在韓國、台灣刷的指定商店也會吃掉這 400 元，App 看不到那些消費。陷阱：帳單上的店名要含指定店名（例如 JOJOEN、MATSUMOTO KIYOSHI）；開在百貨、購物中心、飯店、車站、美食街裡的分店，帳單看不出店名就不算。陷阱：樂天旅遊只限日文版網站訂房，切到中文版會變成台灣網站交易。陷阱：回饋條文只寫「刷卡」，沒提 Apple Pay／QUICPay，App 只算實體卡與網路刷卡。陷阱：官網沒寫活動期間看消費日還是入帳日；App 以消費日計，活動最後幾天的消費若下個月才入帳，可能不算。陷阱：2027/3/31 之後的指定商店活動還沒公布。 Extension of the designated-store bonus to 2027-03-31 with the cap lowered to 400 TWD per statement from 2027-01-01, shared with the Korea and Taiwan designated stores and Japan PayPay (「加碼6%每歸戶每期回饋上限400元(與其他日本、韓國指定商店加碼回饋合併計算)」). The 2026 store list continues; stores added from 2027-01-01 are included (Japan ones only). The 2027 overview links its registration to esun.co/7SJqP. Window by transaction date (the page does not say; transaction date keeps the 2026 and 2027 layers apart, so no purchase gets both). Rewards are computed per statement on the closing day (「現金回饋金額於每月帳單結帳日當天計算」), so periods count by posting date. Registration: the 2027 overview links the Japan, Korea and Taiwan designated-store 6% to esun.co/7SJqP (event KU2612), which showed 「活動尚未開放登錄」 on 2026-12-25; esun.co/Hppc9 (Japan page) is the 2026H2 event (「2026H2指定日本商店消費加碼6%活動登錄」, 活動期間 2026/07/01 ~ 2026/12/31). The bank has not published when registration opens (「活動需登錄且活動期間內僅需登錄1次」, no time given), so no opening time is recorded.",
           "paymentHint": "實體卡最保險；2027/1/1 起先到 esun.co/7SJqP 登錄再刷；帳單店名要含店名",
           "period": {
             "dateBasis": "postingDate",
@@ -3098,10 +3628,7 @@
           },
           "rate": 0.06,
           "registration": {
-            "note": "2027/1–3 月的指定商店 6%（日本、韓國、台灣與日本 PayPay 共用）在官網優惠總覽的「登錄」esun.co/7SJqP 登錄 1 次即可（「加碼6%回饋需登錄，活動期間僅需登錄1次」）。日本頁的「立即登錄」esun.co/Hppc9 是 2026 下半年的登錄（登錄頁：「2026H2指定日本商店消費加碼6%活動登錄」，活動期間 2026/07/01 ~ 2026/12/31），不涵蓋 2027。2026/12/25 查時 7SJqP 顯示「活動尚未開放登錄」；銀行只寫「活動期間內僅需登錄1次」、沒寫開放時間，以活動首日 2027/1/1 記。銀行沒寫開放時間，以 09:00 記。",
-            "opensAt": [
-              "2027-01-01T09:00:00+08:00"
-            ],
+            "note": "2027/1–3 月的指定商店 6%（日本、韓國、台灣與日本 PayPay 共用）在官網優惠總覽的「登錄」esun.co/7SJqP 登錄 1 次即可（「加碼6%回饋需登錄，活動期間僅需登錄1次」）。日本頁的「立即登錄」esun.co/Hppc9 是 2026 下半年的登錄（登錄頁：「2026H2指定日本商店消費加碼6%活動登錄」，活動期間 2026/07/01 ~ 2026/12/31），不涵蓋 2027。2026/12/25 查時 7SJqP 顯示「活動尚未開放登錄」；銀行只寫「活動期間內僅需登錄1次」，官網沒公布開放時間。",
             "required": true,
             "scope": "perCampaign",
             "url": "https://esun.co/7SJqP"
@@ -3231,7 +3758,7 @@
       ],
       "name": "玉山熊本熊卡",
       "network": "JCB",
-      "notes": "【把關重點】(1) 日本一般 2.5% 到 2027/6/30；指定商店 6% 到 2027/3/31，之後的條款還沒公布。(2) 指定商店 6% 上限 2026 年每期 500 元，2027/1/1 起每期 400 元且日本、韓國、台灣指定商店與日本 PayPay 合計；陷阱：銀行沒有寫明跨年那一期（2026 年 12 月刷、2027 年結帳）的上限怎麼算，App 以對持卡人最保守的「2026 與 2027 指定商店 6% 合計每期 400 元」計算（官網寫回饋在帳單結帳日當天計算；2026 年內結帳的帳單實際上限 500 元，App 會少估最多 100 元）。(3) 2027/1–3 月的 6% 要另外在 esun.co/7SJqP 登錄（2026/12/25 查時顯示「活動尚未開放登錄」，App 以 2027/1/1 09:00 提醒）；日本頁的「立即登錄」esun.co/Hppc9 只是 2026 下半年的登錄，不涵蓋 2027。(4) 國外交易服務費 1.5%；PayPay 只寫 2026 年免收，App 一律扣 1.5% 估算（2026 年實際免收）。(5) 回饋條文只寫刷卡，沒提 Apple Pay，App 只算實體卡與網路刷卡。(6) 回饋於當期帳單折抵、逐筆無條件捨去；商店晚請款跨到不同期帳單不合併計算。(7) 雙幣卡在國外以日圓繳款。 Foreign fee: 「持熊本熊卡(含一般卡與雙幣卡)於國外消費，皆需收取1.5%國外交易服務費。」. PayPay waiver stated for 2026 only (「含日本PayPay消費3.5%+免收1.5%國外交易服務費」); fee overrides cannot carry dates, so none is set. Rounding: 「每期帳單現金回饋採逐筆消費無條件捨去法計算至新臺幣元」. Apple Pay is supported by the card (product page FAQ); Google Pay is not supported for JCB cards.",
+      "notes": "【把關重點】(1) 日本一般 2.5% 到 2027/6/30；指定商店 6% 到 2027/3/31，之後的條款還沒公布。(2) 指定商店 6% 上限 2026 年每期 500 元，2027/1/1 起每期 400 元且日本、韓國、台灣指定商店與日本 PayPay 合計；陷阱：銀行沒有寫明跨年那一期（2026 年 12 月刷、2027 年結帳）的上限怎麼算，App 以對持卡人最保守的「2026 與 2027 指定商店 6% 合計每期 400 元」計算（官網寫回饋在帳單結帳日當天計算；2026 年內結帳的帳單實際上限 500 元，App 會少估最多 100 元）。(3) 2027/1–3 月的 6% 要另外在 esun.co/7SJqP 登錄（2026/12/25 查時顯示「活動尚未開放登錄」，官網沒公布開放時間）；日本頁的「立即登錄」esun.co/Hppc9 只是 2026 下半年的登錄，不涵蓋 2027。(4) 國外交易服務費 1.5%；PayPay 只寫 2026 年免收，App 一律扣 1.5% 估算（2026 年實際免收）。(5) 回饋條文只寫刷卡，沒提 Apple Pay，App 只算實體卡與網路刷卡。(6) 回饋於當期帳單折抵、逐筆無條件捨去；商店晚請款跨到不同期帳單不合併計算。(7) 雙幣卡在國外以日圓繳款。 Foreign fee: 「持熊本熊卡(含一般卡與雙幣卡)於國外消費，皆需收取1.5%國外交易服務費。」. PayPay waiver stated for 2026 only (「含日本PayPay消費3.5%+免收1.5%國外交易服務費」); fee overrides cannot carry dates, so none is set. Rounding: 「每期帳單現金回饋採逐筆消費無條件捨去法計算至新臺幣元」. Apple Pay is supported by the card (product page FAQ); Google Pay is not supported for JCB cards.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -17889,6 +18416,17 @@
       ],
       "displayName": "7-Eleven",
       "key": "seven-eleven",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "店頭でのお支払いには次の方法がご利用いただけます。 … バーコード決済 PayPay … QUICPay … クレジットカード ブランドプリペイド ブランドデビット … コンタクトレスマークのついたカード（非接触、タッチ決済）",
+        "retrievedAt": "2026-12-25T03:01:12+08:00",
+        "url": "https://www.sej.co.jp/services/cash.html"
+      },
       "tags": [
         "convenience"
       ]
@@ -17902,6 +18440,17 @@
       ],
       "displayName": "FamilyMart",
       "key": "familymart",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "ご利用可能な決済サービス … クレジットカード … バーコード決済/PayPay PayPayでのお支払い方法をご紹介します。 … 電子マネー/QUICPay™ QUICPayでのお支払い方法をご紹介します。 … Apple Pay",
+        "retrievedAt": "2026-12-25T03:00:08+08:00",
+        "url": "https://www.family.co.jp/services/payment.html"
+      },
       "tags": [
         "convenience"
       ]
@@ -17914,6 +18463,17 @@
       ],
       "displayName": "LAWSON",
       "key": "lawson",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "クレジットカード、バーコード決済、電子マネーでお支払いが可能です。 クレジットカード Visa, MasterCard, JCB, AMEX, Diners Club, 銀聯, DISCOVER … au Pay, d払い, PayPay, Rakuten Pay … Apple Pay, Google Pay, iD, QUICK PAY",
+        "retrievedAt": "2026-12-25T03:00:08+08:00",
+        "url": "https://www.lawson.co.jp/service/others/in/index.html"
+      },
       "tags": [
         "convenience"
       ]
@@ -17978,6 +18538,17 @@
       ],
       "displayName": "Takashimaya",
       "key": "takashimaya",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "以下も各種ご利用いただけます クレジットカード Apple Pay、Google Pay、タッチ決済OK、VISA、mastercard、JCB、AMERICAN EXPRESS、Diners Clubカード、DISCOVERカード、UnionPay銀聯 … コード決済 PayPay … 電子マネー ※一部売場で使用できます。詳しくは売場係員へおたずねください。 … 楽天Edy、iD、QUICPay、PiTaPa、Apple Pay、Google Pay",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://www.takashimaya.co.jp/store/special/payment/"
+      },
       "tags": [
         "department"
       ]
@@ -17991,6 +18562,17 @@
       ],
       "displayName": "BicCamera",
       "key": "biccamera",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "ビックカメラでは各種クレジットカードをご利用いただけます。 … ご利用いただけるカード会社一覧 タッチ決済可能 VISA MASTER JCB アメックス … iD※3 QUICPay … バーコード・QR決済 PayPay d払い au PAY 楽天Pay … Apple Payでお店で簡単に、安全に、支払えます",
+        "retrievedAt": "2026-12-25T03:08:00+08:00",
+        "url": "https://www.biccamera.com/bc/c/super/okaimono/oshiharai/oshiharai/index.jsp"
+      },
       "tags": [
         "electronics"
       ]
@@ -18021,6 +18603,15 @@
       ],
       "displayName": "Don Quijote",
       "key": "donki",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "quicPay"
+        ],
+        "quote": "利用可能な支払い方法は以下の通りとなります。 ※PayPayやLINE Pay等のQRコード決済はご利用いただけません。予めご了承ください。 【クレジットカード】JCB、Visa、MasterCard、アメリカン・エキスプレス、ダイナースクラブ、Discoverのクレジットカードがご利用いただけます。 … 【電子マネー】majica、QUICPay+、iD、楽天Edy、Kitaca、Suica、PASMO",
+        "retrievedAt": "2026-12-25T03:10:55+08:00",
+        "url": "https://ppih.co.jp/ir/faq/detail.php?faqid=2253"
+      },
       "tags": [
         "discount"
       ]
@@ -18034,6 +18625,17 @@
       ],
       "displayName": "Sugi Pharmacy",
       "key": "sugi-drug",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "スギ薬局グループでご利用いただける現金以外のお支払い方法は以下の通りです。 ※一部店舗ではお取り扱いがない場合もございます。 … バーコード決済 スギPay PayPay … iD QUICPay+ … クレジットカード各種 タッチ決済できます※ … ※クレジットのタッチ決済（非接触IC）マークがついているクレジットカードは、決済端末にタッチでクレジット決済が可能となります。",
+        "retrievedAt": "2026-12-25T03:11:52+08:00",
+        "url": "https://www.sugi-net.jp/service/service/payment"
+      },
       "tags": [
         "drugstore"
       ]
@@ -18046,6 +18648,15 @@
       ],
       "displayName": "Rakuten",
       "key": "rakuten",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "楽天市場では、主に以下のお支払い方法のご利用が可能です。 ・ クレジットカード ・ 銀行振込 ・ 後払い決済 ・ Apple Pay ・コンビニ決済",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://ichiba.faq.rakuten.net/detail/000006488"
+      },
       "tags": [
         "shopping"
       ]
@@ -18083,6 +18694,15 @@
       ],
       "displayName": "TOYOTA Rent a Car",
       "key": "toyota-rent",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "online"
+        ],
+        "quote": "Web決済をご利用の場合、ご予約時にクレジットカード情報をご登録いただきます。 … 原則クレジットカードでのお支払いをお願いしております。 … ※QRコード決済不可",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://rent.toyota.co.jp/static/guide/payment/"
+      },
       "tags": [
         "carRental"
       ]
@@ -18107,6 +18727,15 @@
       ],
       "displayName": "NIPPON RENT-A-CAR",
       "key": "nippon-rent",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "online"
+        ],
+        "quote": "原則クレジットカード（デビットカード含む）でのお支払いをお願いいたします。 … ご予約時に登録したクレジットカードでレンタカー料金を決済できるネットクレジット決済をご利用いただけます。",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://www.nipponrentacar.co.jp/service/info/info133.htm"
+      },
       "tags": [
         "carRental"
       ]
@@ -18131,6 +18760,17 @@
       ],
       "displayName": "ORIX Rent-A-Car",
       "key": "orix-rent",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "quicPay",
+          "payPay",
+          "online"
+        ],
+        "quote": "原則として当社が提携するクレジットカードでのお支払いをお願いいたします … QUICPay、各社交通系ICカードでお支払いができます。 … AEON Pay、PayPay、d払い … でのお支払いが出来ます。 … ネットクレジット決済",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://car.orix.co.jp/userguide/payment.html"
+      },
       "tags": [
         "carRental"
       ]
@@ -18178,6 +18818,15 @@
       ],
       "displayName": "Japan Airlines",
       "key": "jal",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "国際線航空券の各種お支払い方法をご案内します。 各種お支払い方法 クレジットカード … e JALポイント … Apple Pay … コンビニ（現金） … 銀行・郵便局ATM … インターネット振り込み … JAL旅行券",
+        "retrievedAt": "2026-12-25T03:14:00+08:00",
+        "url": "https://www.jal.co.jp/ja-jp/book/payment.html"
+      },
       "tags": [
         "airline"
       ]
@@ -18190,6 +18839,14 @@
       ],
       "displayName": "Rakuten Travel",
       "key": "rakuten-travel",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "国内宿泊では以下のお支払い方法がご利用いただけます。 … ▼クレジットカードで支払う(オンラインカード決済) 予約完了と同時に即時お支払いいただく決済方法です。 … ▼楽天ポイント/楽天ペイ残高利用",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://travel.faq.rakuten.net/detail/000004330"
+      },
       "tags": [
         "lodging"
       ]
@@ -18236,10 +18893,21 @@
         "ワーナー ブラザース スタジオツアー東京",
         "Warner Bros. Studio Tour Tokyo",
         "東京華納兄弟哈利波特影城",
-        "哈利波特影城"
+        "哈利波特影城",
+        "WARNER BROS STUDIOS"
       ],
       "displayName": "Warner Bros. Studio Tour Tokyo",
       "key": "wb-studio-tokyo",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "payPay"
+        ],
+        "quote": "ショップで利用できる支払い方法は何ですか？ 現金以外に、以下のお支払い方法をご利用いただけます。 ・クレジットカードまたはデビットカード（VISA、Mastercard、American Express、JCB、Diners、銀聯） ・Apple Pay（上記ブランドのクレジットカードのみ使用可能） ・コード決済（PayPay, Alipay, WeChat pay) ※交通系IC決済、iDやQUICPayなどの非接触決済、電子マネー決済はご使用いただけません。",
+        "retrievedAt": "2026-12-25T03:00:10+08:00",
+        "url": "https://www.wbstudiotour.jp/faqs/facilities/"
+      },
       "tags": [
         "attraction"
       ]
@@ -18265,6 +18933,16 @@
       ],
       "displayName": "Kyushu African Safari",
       "key": "kyushu-safari",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "クレジットカードのご利用 … 上記のほか、主要なクレジットカードをご利用いただけます。 … 電子マネーのご利用 … QUICPay … QRコード決済のご利用 … PayPay … クレジットカード・電子マネー・QRコード決済がご利用できる場所 入園チケット ジャングルバスチケット アローザ売店 ドッグサロン売店 レストランサルビア",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://africansafari.co.jp/information/"
+      },
       "tags": [
         "attraction"
       ]
@@ -18370,6 +19048,17 @@
       ],
       "displayName": "DOUTOR",
       "key": "doutor",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "コード決済 QR CODE PAYMENT paypay … quicpay … クレジットカード CREDIT CARD touch apple google visa master jcb … クレジットカードによるコンタクトレス決済（サインレス決済）もご利用いただけます。 VISAのタッチ決済 … ※クレジット決済は一部の店舗ではご利用いただけない場合がございます。",
+        "retrievedAt": "2026-12-25T03:00:09+08:00",
+        "url": "https://www.doutor.co.jp/dcs/service/payment.html"
+      },
       "tags": [
         "dining"
       ]
@@ -18591,6 +19280,16 @@
       ],
       "displayName": "Ghibli Park",
       "key": "ghibli-park",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "quicPay",
+          "payPay"
+        ],
+        "quote": "ショップやカフェなど全ての店舗で以下の決済方法をご利用になれます。 ▼クレジットカード VISA、Mastercard、銀聯、JCB、AMERICAN EXPRESS、Diners ▼電子マネー iD、交通系ICカード、QUICPay、楽天Edy、WAON、nanaco ▼電子マネー（QRコード系） PayPay、楽天ペイ、d払い、au PAY、ゆうちょPay、メルペイ、Alipay、WeChat Pay",
+        "retrievedAt": "2026-12-25T03:00:10+08:00",
+        "url": "https://ghibli-park.jp/faq/"
+      },
       "tags": [
         "attraction"
       ]
@@ -18642,6 +19341,15 @@
       ],
       "displayName": "ANA (All Nippon Airways)",
       "key": "ana",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "ANAウェブサイトでは、お客様のご要望に応じて、航空券のさまざまなお支払い方法をご利用できます。 … クレジットカード *1 所定の期日にクレジットカード取扱口座から引き落としさせていただきます。 … Apple Pay*2 Appleウォレットに登録されたクレジットカードの所定の期日に、取扱口座から引き落としいたします。 … PayPal *3",
+        "retrievedAt": "2026-12-25T03:14:40+08:00",
+        "url": "https://www.ana.co.jp/ja/jp/guide/reservation/payment/"
+      },
       "tags": [
         "airline"
       ]
@@ -18656,6 +19364,15 @@
       ],
       "displayName": "Peach Aviation",
       "key": "peach",
+      "payment": {
+        "methods": [
+          "payPay",
+          "online"
+        ],
+        "quote": "お支払い方法一覧 ピーチポイント クレジットカード バーコード決済 … お客さまのご都合にあわせてお支払い方法をお選びいただけます。 … VISA Master JCB ダイナースクラブ American Express DISCOVER Union Pay … 楽天ペイ Paypay d払い Alipay WeChat Pay … *PayPayでの決済は、あらかじめチャージされた「PayPay残高払い」のみご利用いただけます。",
+        "retrievedAt": "2026-12-25T03:15:10+08:00",
+        "url": "https://www.flypeach.com/lm/fares/payment"
+      },
       "tags": [
         "airline"
       ]
@@ -18717,6 +19434,16 @@
       ],
       "displayName": "Klook",
       "key": "klook",
+      "payment": {
+        "methods": [
+          "applePay",
+          "payPay",
+          "online"
+        ],
+        "quote": "Credit and debit cards are the most widely-accepted payment method on our website. … Apple Pay (Global) … PayPay Wallet (JPY)",
+        "retrievedAt": "2026-12-25T03:00:10+08:00",
+        "url": "https://www.klook.com/en-US/faq/category-56-question-920/"
+      },
       "tags": [
         "travelActivity"
       ]
@@ -18772,6 +19499,15 @@
       ],
       "displayName": "Airbnb",
       "key": "airbnb",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "在大多數國家，您可以使用主要信用卡和可作為信用卡處理的簽帳金融卡付款。 我們也接受Apple Pay和Google Pay等數位錢包，以及PayPal和Klarna等線上服務。 … 大多數國家／地區都有提供付款選項 Visa、MasterCard、Amex、JCB 和可作為信用卡使用的簽帳金融卡 Apple Pay Google Pay PayPal",
+        "retrievedAt": "2026-12-25T03:15:30+08:00",
+        "url": "https://www.airbnb.com.tw/help/article/126"
+      },
       "tags": [
         "lodging"
       ]
@@ -18868,6 +19604,15 @@
       ],
       "displayName": "NPC gas station",
       "key": "npc-gas",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay"
+        ],
+        "quote": "1.人工島加油：現金、信用卡、全國大利PAY、國民旅遊卡、悠遊卡、一卡通 2.自助島加油：全國大利PAY、信用卡、行動支付(限Apple Pay、Samsung Pay及Google Pay等NFC感應支付)",
+        "retrievedAt": "2026-12-25T03:00:10+08:00",
+        "url": "https://www.npcgas.com.tw/Consultant/Faq"
+      },
       "tags": [
         "gasStation"
       ]
@@ -18945,6 +19690,16 @@
       ],
       "displayName": "Colatour",
       "key": "colatour",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "online"
+        ],
+        "quote": "線上刷卡：目前接受 VISA、MASTER、JCB、AE 之信用卡，不會另外收取刷卡手續費。 … 行動支付：目前提供 Line Pay、街口支付、全支付、Apple Pay、Google Pay 等支付方式。Apple Pay 及 Google Pay 僅提供 APP 付款及線下支付，並限用於團體旅遊與國內自由行商品。 … 來店刷卡：訂購者本人、同行旅客至所指定服務據點，使用信用卡付款。",
+        "retrievedAt": "2026-12-25T03:00:10+08:00",
+        "url": "https://www.colatour.com.tw/webDM/Portal/intro/faq.html"
+      },
       "tags": [
         "travelAgency"
       ]
@@ -19003,6 +19758,14 @@
       ],
       "displayName": "Travel4U",
       "key": "travel4u",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "ATM 轉帳、至各門市繳款、信用卡授權書傳真刷卡 (服務據點) 線上信用卡付款機制為即時與銀行連線作業，為旅客繳款日當天即請款",
+        "retrievedAt": "2026-12-25T03:00:11+08:00",
+        "url": "https://www.travel4u.com.tw/instructions/"
+      },
       "tags": [
         "travelAgency"
       ]
@@ -19014,6 +19777,15 @@
       ],
       "displayName": "Phoenix Tours",
       "key": "phoenix-tours",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "online"
+        ],
+        "quote": "線上刷卡 於報名頁面輸入相關信用卡資訊 … 親臨公司刷卡 您可至鳳凰旅遊全台總公司及各分公司營業據點，親臨公司刷卡。",
+        "retrievedAt": "2026-12-25T03:00:11+08:00",
+        "url": "https://event.travel.com.tw/order_flowchart/payments.html"
+      },
       "tags": [
         "travelAgency"
       ]
@@ -19060,6 +19832,14 @@
       ],
       "displayName": "Kangxun Travel",
       "key": "kangxun-travel",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "(一)付款方式 1.信用卡支付 我們接受Visa、MasterCard、JCB所發行之信用卡於線上進行支付。 2.旅遊點數 … 3.匯款或ATM",
+        "retrievedAt": "2026-12-25T03:00:11+08:00",
+        "url": "https://www.payeasy.com.tw/168/all/qa/q1-3.htm"
+      },
       "tags": [
         "travelAgency"
       ]
@@ -19189,6 +19969,14 @@
       ],
       "displayName": "Mandarin Airlines",
       "key": "mandarin-airlines",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "華信航空網路購票提供的付款方式 : 信用卡及LINE Pay交易 。",
+        "retrievedAt": "2026-12-25T03:00:11+08:00",
+        "url": "https://www.mandarin-airlines.com/b2c/bookingnpurchase"
+      },
       "tags": [
         "airline"
       ]
@@ -19275,6 +20063,16 @@
       ],
       "displayName": "Cathay Pacific",
       "key": "cathay-pacific",
+      "payment": {
+        "methods": [
+          "applePay",
+          "payPay",
+          "online"
+        ],
+        "quote": "Payment options Options may differ by market and product. Credit card / Debit card … Digital Wallets Apple Pay (Visa, Mastercard, American Express) … Other payment methods … PayPal PayPay PayTM",
+        "retrievedAt": "2026-12-25T03:00:11+08:00",
+        "url": "https://www.cathaypacific.com/cx/en_US/payment-options.html"
+      },
       "tags": [
         "airline"
       ]
@@ -19311,6 +20109,14 @@
       ],
       "displayName": "Vietnam Airlines",
       "key": "vietnam-airlines",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "Vietnam Airlines accepts payment by international credit or debit cards, including Visa, MasterCard, American Express, UATP and JCB. This method of payment is accepted for ticket purchases on Vietnam Airlines' website/app in all markets.",
+        "retrievedAt": "2026-12-25T03:00:11+08:00",
+        "url": "https://www.vietnamairlines.com/hk/en/buy-tickets-other-products/how-to-buy-tickets-and-make-payment/how-to-make-payment"
+      },
       "tags": [
         "airline"
       ]
@@ -19348,6 +20154,14 @@
       ],
       "displayName": "Qantas",
       "key": "qantas",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "Pay for your flight using one of the following options: Visa, Mastercard, American Express – excluding Papua New Guinea, … Apple Pay If your flight departs from Australia, you can choose to pay with Apple Pay when using an Apple device and payment is entirely in cash.",
+        "retrievedAt": "2026-12-25T03:00:11+08:00",
+        "url": "https://www.qantas.com/en-us/book/flights/payment-options"
+      },
       "tags": [
         "airline"
       ]
@@ -19451,6 +20265,14 @@
       ],
       "displayName": "Costco",
       "key": "costco",
+      "payment": {
+        "methods": [
+          "physicalCard"
+        ],
+        "quote": "コストコでは、お支払は現金、コストコ・ショップカード、コストコ・グローバル・カード（提携）、すべてのMastercard ® ブランドのクレジットカードがご利用可能です（一部の商品にはご利用いただけません）。",
+        "retrievedAt": "2026-12-25T03:00:12+08:00",
+        "url": "https://www.costco.co.jp/OtherTermsAndConditions"
+      },
       "tags": [
         "warehouse"
       ]
@@ -19496,6 +20318,15 @@
       ],
       "displayName": "FunNow",
       "key": "funnow",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "目前僅接受信用卡付款：限卡別 Visa、Master、JCB，或有 Visa 功能的金融提款卡，另外也支援 LINE Pay、八達通、Grab Pay、FPX 銀行轉帳、PromtPay、Apple Pay 與 Google Pay，未來將會開放更多付費方式。",
+        "retrievedAt": "2026-12-25T03:15:50+08:00",
+        "url": "https://help.myfunnow.com/hc/zh-tw/articles/47081548762649"
+      },
       "tags": [
         "travelActivity"
       ]
@@ -19508,6 +20339,14 @@
       ],
       "displayName": "Netflix",
       "key": "netflix",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "Netflix 提供多種付款方式。我們可能會視您所在的國家/地區提供不同的付款方式。 … 信用卡與金融卡 我們接受下列卡片，但必須啟用自動扣繳功能。 … Visa MasterCard American Express JCB",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://help.netflix.com/zh-tw/node/116380"
+      },
       "tags": [
         "digital"
       ]
@@ -19626,6 +20465,14 @@
       ],
       "displayName": "Amazon.com（美國站）",
       "key": "amazon-com",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "Amazon.com accepts a variety of payment options, including credit and debit cards. The following payment methods are available for use: Visa (including the Amazon Rewards Visa Signature Card) … MasterCard/EuroCard … JCB",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GFBWMNXEPYVJAY9A&language=en_US"
+      },
       "tags": [
         "shopping"
       ]
@@ -19673,6 +20520,15 @@
       ],
       "displayName": "Shopbop",
       "key": "shopbop",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "Shopbop accepts Visa, Master Card, American Express, Discover, JCB, Diners Club, UnionPay, and ApplePay",
+        "retrievedAt": "2026-12-25T03:00:14+08:00",
+        "url": "https://www.shopbop.com/ci/aboutShopBop/customerservice.html"
+      },
       "tags": [
         "shopping"
       ]
@@ -19684,6 +20540,15 @@
       ],
       "displayName": "MYTHERESA",
       "key": "mytheresa",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "We accept the following credit cards and debit cards: Visa, Mastercard, American Express, Diner Club, Union Pay and Discover. … Payment by PayPal … Payment by Apple Pay",
+        "retrievedAt": "2026-12-25T03:17:30+08:00",
+        "url": "https://www.mytheresa.com/us/en/customer-care/payment"
+      },
       "tags": [
         "shopping"
       ]
@@ -19696,6 +20561,15 @@
       ],
       "displayName": "eBay",
       "key": "ebay",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "In most categories, credit cards, debit cards, Apple Pay, Google Pay, Venmo, Klarna, and PayPal are accepted.",
+        "retrievedAt": "2026-12-25T03:00:15+08:00",
+        "url": "https://www.ebay.com/help/buying/paying-items/paying-items?id=4009"
+      },
       "tags": [
         "shopping"
       ]
@@ -19720,6 +20594,14 @@
       ],
       "displayName": "GMARKET",
       "key": "gmarket",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "Credit Card We accept all major credit cards (VISA, Master, Union Pay, JCB, AMEX and others) issued by international credit card companies. PayPal Select PayPal as your payment method when you place an order.",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://mg.gmarket.co.kr/CustomerCenter/Payment?gmheadertype=Simple"
+      },
       "tags": [
         "shopping"
       ]
@@ -19743,6 +20625,15 @@
       ],
       "displayName": "Disney Plus",
       "key": "disney-plus",
+      "payment": {
+        "methods": [
+          "payPay",
+          "online"
+        ],
+        "quote": "公式ホームページ（Disneyplus.com）からご入会の場合、クレジットカード、デビットカード、PayPal、PayPay、キャリア決済のいずれかのお支払い方法をお選びいただけます。",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://www.disneyplus.com/ja-jp"
+      },
       "tags": [
         "digital"
       ]
@@ -19766,6 +20657,14 @@
       ],
       "displayName": "Spotify",
       "key": "spotify",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "お支払い方法: 以下のお支払い方法が利用できます。 クレジットカード 当社のギフトカード Sony PlayStation® Store Paypal Pay-easy 提携銀行でのオンラインバンキング 提携携帯電話会社でのキャリア決済 提携コンビニエンスストアでの現金決済",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://www.spotify.com/jp/legal/specified-commercial-transactions/"
+      },
       "tags": [
         "digital"
       ]
@@ -19778,6 +20677,15 @@
       ],
       "displayName": "Nintendo",
       "key": "nintendo",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "Nintendo Storeでは、次のお支払い方法をご利用いただけます。 クレジットカード ニンテンドーアカウントの残高 あと払いペイディ（コンビニ / 銀行） Apple Pay Google Pay PayPal 上記以外は利用できません。",
+        "retrievedAt": "2026-12-25T03:16:40+08:00",
+        "url": "https://support-jp.nintendo.com/app/answers/detail/a_id/33878"
+      },
       "tags": [
         "digital"
       ]
@@ -19789,6 +20697,16 @@
       ],
       "displayName": "App Store",
       "key": "app-store",
+      "payment": {
+        "methods": [
+          "applePay",
+          "payPay",
+          "online"
+        ],
+        "quote": "日本 … Apple Pay 1、3、4 … メルペイ … キャリア決済 5 … 大半のクレジットカードとデビットカード … PayPay",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://support.apple.com/ja-jp/111741"
+      },
       "tags": [
         "digital"
       ]
@@ -19801,6 +20719,15 @@
       ],
       "displayName": "Google Play",
       "key": "google-play",
+      "payment": {
+        "methods": [
+          "payPay",
+          "online"
+        ],
+        "quote": "アカウントに追加できるクレジット カードとデビットカードは次のとおりです。 … PayPay を使用して Google Play でアプリやデジタル コンテンツを購入できます。",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://support.google.com/googleplay/answer/2651410?hl=ja&co=GENIE.CountryCode%3DJP"
+      },
       "tags": [
         "digital"
       ]
@@ -19856,6 +20783,15 @@
       ],
       "displayName": "巴哈姆特",
       "key": "bahamut",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "虛擬商城我們提供以下付款方式： Apple Pay 、 Google Pay 、 網路 ATM 、 全家 FamiPort 代碼繳費 、 支付寶 、 LINE Pay 。 … 商城僅有開放台灣地區發行的信用卡購買。",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://buy.gamer.com.tw/atmQA.php"
+      },
       "tags": [
         "digital"
       ]
@@ -19868,6 +20804,15 @@
       ],
       "displayName": "Logitech",
       "key": "logitech",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "PayPal、Google Pay、Apple Pay、Visa、Masterカード/Euroカード、Discover、American Express、Diner's Club、JCB、および上記の大手クレジットカード会社の1つと関連しているデビットカードまたはATMカードをご利用いただけます。",
+        "retrievedAt": "2026-12-25T03:00:14+08:00",
+        "url": "https://www.logitech.com/ja-jp/order-faqs"
+      },
       "tags": [
         "electronics"
       ]
@@ -19902,6 +20847,14 @@
       ],
       "displayName": "寬宏售票",
       "key": "kham",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "(3)選擇付款方式： 刷卡付款 信用卡僅限VISA、MasterCard、JCB（無法使用AE、大來卡、銀聯） … ATM轉帳",
+        "retrievedAt": "2026-12-25T03:00:13+08:00",
+        "url": "https://kham.com.tw/application/UTK01/UTK0108_.aspx"
+      },
       "tags": [
         "ticket"
       ]
@@ -19924,6 +20877,14 @@
       ],
       "displayName": "年代售票",
       "key": "era-ticket",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "網路購票：信用卡付款、ATM轉帳(取票方式：郵寄/現場/超商) … 目前信用卡僅接受─VISA卡、MasterCard（萬事達）卡、JBC卡、UnionPay (銀聯卡)、American Express（美國運通）卡，",
+        "retrievedAt": "2026-12-25T03:00:14+08:00",
+        "url": "https://ticket.com.tw/application/UTK01/UTK0112_.aspx?TP=1"
+      },
       "tags": [
         "ticket"
       ]
@@ -19935,6 +20896,14 @@
       ],
       "displayName": "拓元售票",
       "key": "tixcraft",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "本系統提供的付款方式如下所示，每個節目的付款方式設定不同，請詳閱您購買節目的【購票提醒】。 1. 信用卡付款。（說明） 2. ATM虛擬帳號付款。（說明） 3. 7-11 ibon付款。（說明） 4. 全家 FamiPort付款。（說明） 5.LINE Pay付款方式說明 。（說明）",
+        "retrievedAt": "2026-12-25T03:17:00+08:00",
+        "url": "https://help.tixcraft.com/hc/zh-tw/articles/4404372049809"
+      },
       "tags": [
         "ticket"
       ]
@@ -19966,6 +20935,14 @@
       ],
       "displayName": "愛奇藝",
       "key": "iqiyi",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "以下是我们支援的所有支付方式和使用方法（不支援超商、转帐、现金等方式），请您按需选用购买会员即可： 1. 直接使用信用卡/签帐金融卡（MasterCard/Visa/JCB）/街口支付/全支付",
+        "retrievedAt": "2026-12-25T03:00:14+08:00",
+        "url": "https://help.iqiyi.com/m/v2/tw-passport/questionInfo/31849.html"
+      },
       "tags": [
         "digital"
       ]
@@ -19976,6 +20953,14 @@
       ],
       "displayName": "CATCHPLAY",
       "key": "catchplay",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "由於各個平台的付款規範不同，CATCHPLAY+ 在各裝置平台提供的付款方式如下： … 信用卡（VISA、Mastercard、JCB） LINE Pay",
+        "retrievedAt": "2026-12-25T03:00:14+08:00",
+        "url": "https://support-tw.catchplay.com/zh-TW/support/solutions/articles/67000675715"
+      },
       "tags": [
         "digital"
       ]
@@ -19986,6 +20971,14 @@
       ],
       "displayName": "KKBOX",
       "key": "kkbox",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "即時入帳：信用卡 (VISA/MasterCard/JCB)、LINE Pay、悠遊付※1、全支付※1、全盈支付※1※2、街口支付※1。 … 非即時入帳 (需3工作天)： 7-11 ibon、ATM 轉帳、超商代收 (全家/OK)、郵局代收。",
+        "retrievedAt": "2026-12-25T03:00:15+08:00",
+        "url": "https://help.kkbox.com/tw/zh-tw/billing/pay-types/2839?p=kkbox"
+      },
       "tags": [
         "digital"
       ]
@@ -20006,6 +20999,14 @@
       ],
       "displayName": "LiTV",
       "key": "litv",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "1. 在電視，可選擇「信用卡」付款。 … 3. 在網站上訂購：可選擇「信用卡」、「ATM 轉帳」、「超商代收」付款 3 種方式",
+        "retrievedAt": "2026-12-25T03:16:20+08:00",
+        "url": "https://support.litv.tv/hc/zh-tw/articles/115001250114"
+      },
       "tags": [
         "digital"
       ]
@@ -20017,6 +21018,15 @@
       ],
       "displayName": "foodpanda",
       "key": "foodpanda",
+      "payment": {
+        "methods": [
+          "applePay",
+          "online"
+        ],
+        "quote": "7.6 您可以選擇使用平台上提供的任何不同付款方式支付訂單，包括： 7.6.1 我們的支付合作夥伴：Visa、Mastercard、JCB、Apple Pay、Line Pay和其他顯示於平台上支付選項的合作夥伴；或 7.6.2 貨到付款。",
+        "retrievedAt": "2026-12-25T03:00:15+08:00",
+        "url": "https://www.foodpanda.com.tw/contents/terms-and-conditions.htm"
+      },
       "tags": [
         "dining"
       ]
@@ -20029,6 +21039,18 @@
       ],
       "displayName": "McDonald's",
       "key": "mcdonalds",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay",
+          "quicPay",
+          "payPay",
+          "online"
+        ],
+        "quote": "店頭レジでのお支払い 現金を含む以下のお支払い方法がご利用いただけます。 … PayPay … QUICPay … モバイル決済 Apple Pay … クレジットカード/プリペイドカード Visa … モバイルオーダーでのお支払い 以下のキャッシュレス決済がご利用いただけます。",
+        "retrievedAt": "2026-12-25T03:00:15+08:00",
+        "url": "https://www.mcdonalds.co.jp/shop/payment/"
+      },
       "tags": [
         "dining"
       ]
@@ -20211,6 +21233,14 @@
       ],
       "displayName": "Curves",
       "key": "curves",
+      "payment": {
+        "methods": [
+          "physicalCard"
+        ],
+        "quote": "会費のお支払い方法は、クレジットカードもしくは口座引き落としの2種類です。",
+        "retrievedAt": "2026-12-25T03:00:15+08:00",
+        "url": "https://fitness.curves.co.jp/price/"
+      },
       "tags": [
         "fitness"
       ]
@@ -20285,6 +21315,14 @@
       ],
       "displayName": "Anytime Fitness",
       "key": "anytime-fitness",
+      "payment": {
+        "methods": [
+          "physicalCard"
+        ],
+        "quote": "初期費用（セキュリティキー発行手数料、入会当月、翌月の月会費）は、お手持ちのVISA、MasterCard、JCB、American Express、Diners Clubのクレジットカードもしくはこれらのブランドのデビットカードよりお支払いをお願いします。",
+        "retrievedAt": "2026-12-25T03:00:15+08:00",
+        "url": "https://www.anytimefitness.co.jp/faq/"
+      },
       "tags": [
         "fitness"
       ]
@@ -20305,6 +21343,14 @@
       ],
       "displayName": "DAZN",
       "key": "dazn",
+      "payment": {
+        "methods": [
+          "online"
+        ],
+        "quote": "We accept the following debit and credit cards, which must be enabled for e-commerce transactions. Mastercard Visa JCB … PayPal We accept PayPal. Gift Code You can use your gift codes as a payment method for any subscriptions.",
+        "retrievedAt": "2026-12-25T03:18:00+08:00",
+        "url": "https://www.dazn.com/en-TW/help/articles/16176397938461-how-to-pay-for-DAZN"
+      },
       "tags": [
         "digital"
       ]
@@ -20338,6 +21384,15 @@
       ],
       "displayName": "寶雅",
       "key": "poya",
+      "payment": {
+        "methods": [
+          "physicalCard",
+          "applePay"
+        ],
+        "quote": "信用卡（VISA、Master、JCB、銀聯卡、美國運通卡【部分門市無配合】）、行動支付（POYA支付、Apple Pay、Android Pay、Samsung Pay、台灣Pay、LINE Pay、街口支付、悠遊付）付款，無配合大來卡",
+        "retrievedAt": "2026-12-25T03:00:16+08:00",
+        "url": "https://www.poya.com.tw/faq/8/"
+      },
       "tags": [
         "drugstore"
       ]
@@ -21113,10 +22168,28 @@
       ],
       "name": "遠東快樂卡 高鐵／台鐵",
       "tags": []
+    },
+    {
+      "id": "jihe-hot-2027h1",
+      "merchantKeys": [
+        "seven-eleven",
+        "familymart",
+        "lawson",
+        "tokyo-disney",
+        "usj",
+        "chiikawa-park",
+        "wb-studio-tokyo",
+        "aeon",
+        "mitsukoshi",
+        "takashimaya",
+        "biccamera"
+      ],
+      "name": "聯邦吉鶴 日本 11 大熱門商店（2027 上半年）",
+      "tags": []
     }
   ],
-  "note": "approved 2026-12-25T02:28:33+08:00 by telegram",
-  "ruleSetVersion": "2026-12-25T02:28:33+08:00",
+  "note": "approved 2026-12-25T07:07:21+08:00 by mac",
+  "ruleSetVersion": "2026-12-25T07:07:21+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

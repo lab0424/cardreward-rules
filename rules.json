@@ -20454,6 +20454,17 @@
       "tags": [
         "transport"
       ]
+    },
+    {
+      "aliases": [
+        "ゲオ",
+        "GEO"
+      ],
+      "displayName": "GEO",
+      "key": "geo",
+      "tags": [
+        "shopping"
+      ]
     }
   ],
   "merchantSets": [
@@ -21089,8 +21100,8 @@
       "tags": []
     }
   ],
-  "note": "approved 2026-12-23T17:30:39+08:00 by mac",
-  "ruleSetVersion": "2026-12-23T17:30:39+08:00",
+  "note": "approved 2026-12-24T14:43:11+08:00 by mac",
+  "ruleSetVersion": "2026-12-24T14:43:11+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

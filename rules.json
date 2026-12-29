@@ -35859,6 +35859,53 @@
       "tags": [
         "transitTopUp"
       ]
+    },
+    {
+      "aliases": [
+        "ハンズ",
+        "東急ハンズ",
+        "TOKYU HANDS",
+        "東急手創館"
+      ],
+      "displayName": "HANDS",
+      "key": "hands",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "aliases": [
+        "アメリカンホリック",
+        "AMERICAN HOLIC"
+      ],
+      "displayName": "AMERICAN HOLIC",
+      "key": "american-holic",
+      "tags": [
+        "apparel"
+      ]
+    },
+    {
+      "aliases": [
+        "ブルーボトルコーヒー",
+        "BLUE BOTTLE COFFEE",
+        "藍瓶咖啡"
+      ],
+      "displayName": "Blue Bottle Coffee",
+      "key": "blue-bottle-coffee",
+      "tags": [
+        "dining"
+      ]
+    },
+    {
+      "aliases": [
+        "イトウゴフク",
+        "ITO GOFUKU"
+      ],
+      "displayName": "ITO GOFUKU",
+      "key": "ito-gofuku",
+      "tags": [
+        "apparel"
+      ]
     }
   ],
   "merchantSets": [
@@ -36687,8 +36734,8 @@
       "tags": []
     }
   ],
-  "note": "approved 2026-12-25T11:33:36+08:00 by telegram",
-  "ruleSetVersion": "2026-12-25T11:33:36+08:00",
+  "note": "approved 2026-12-29T08:54:57+08:00 by telegram",
+  "ruleSetVersion": "2026-12-29T08:54:57+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

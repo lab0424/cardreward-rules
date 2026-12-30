@@ -2682,7 +2682,7 @@
         }
       ],
       "unmodelledBenefits": [
-        "特選通路 7% 刷卡金（館外實體餐飲／全盈+PAY），每期帳單上限 100 元；2026/7/1–12/31 需登錄 XH64、2027/1/1–6/30 需登錄 https://mma.sinopac.com/SinoCard/Activity/Register?Code=XJ91 ＋電子或行動帳單＋自動扣繳。境外實體餐廳也算，但官網以商店類別代碼 5811–5814 認定，百貨／商場／飯店內的餐廳、第三方平台、行動支付都不算；App 看不到商店類別代碼，無法判斷哪一筆符合，所以不列入估算。",
+        "特選通路 7% 刷卡金（館外實體餐飲／全盈+PAY），每期帳單上限 100 元；2026/7/1–12/31 需登錄 XH64、2027/1/1–6/30 需登錄 https://mma.sinopac.com/SinoCard/Activity/Register?Code=XJ91 ＋電子或行動帳單＋自動扣繳。2027/1/1–6/30 的餐飲限台灣境內（官網 2026/12/30 改為「交易地點為台灣境內（含離島）之實體餐飲消費」，之前寫含境外），而且官網以商店類別代碼 5811–5814 認定，百貨／商場／飯店內的餐廳、第三方平台、行動支付都不算；App 看不到商店類別代碼，無法判斷哪一筆符合，所以不列入估算。",
         "MITSUI OUTLET PARK 林口／台中港／台南館內一般消費 0.5%（1~29,999 元）或 1%（30,000 元以上）豐點，至 2027/6/30。",
         "日本購物專屬禮遇（2027/1/1–2027/12/31）：指定日本 MITSUI OUTLET PARK／LaLaport 等購物中心外國旅客服務中心出示聯名卡及 QR Code，外國人專屬最高 10% 折扣＋500 日圓購物券 2 張（聯名卡消費滿 10,000 日圓可用 1 張、限當日）＋免稅 10%，每人每日限兌換一次。",
         "JCB「My Japan+ by JCB」APP 日本實體消費滿 100,000 日圓回饋 10,000 日圓等活動（JCB 國際組織活動，需在 APP 登錄）。",
@@ -5202,7 +5202,7 @@
           "rate": 0.06,
           "registration": {
             "afterRegistrationOnly": true,
-            "note": "官網沒公布開放時間：2027/1/1~2027/3/31 優惠總覽寫日本 6%「活動需登錄」，連到 esun.co/7SJqP（遊韓國、遊台灣的指定商店 6% 也連這裡，「加碼6%回饋需登錄，活動期間僅需登錄1次」）；2026/12/25 查時這個登錄頁顯示「活動尚未開放登錄」，官網沒寫何時開放。登錄完成後的消費才算（官網：「本活動須於完成活動登錄後方享指定商店加碼6%現金回饋」）。官網沒寫清楚：遊日本的「指定日本商店消費」寫「活動期間：2026/7/1~2026/12/31(活動延長至2027/3/31)」、「活動需登錄且活動期間內僅需登錄1次」，立即登錄連到 esun.co/Hppc9（那個登錄頁寫活動期間 2026/07/01 ~ 2026/12/31）；官網沒寫 2026 年在 Hppc9 的登錄是否涵蓋 2027/1–3 月。App 照 2027/1/1~2027/3/31 優惠總覽與台日韓指定商店的字面，以 7SJqP 為這一期的登錄。",
+            "note": "官網沒公布開放時間：2027/1/1~2027/3/31 優惠總覽寫日本 6%「活動需登錄」，連到 esun.co/7SJqP（遊韓國、遊台灣的指定商店 6% 也連這裡，「加碼6%回饋需登錄，活動期間僅需登錄1次」）；2026/12/30 查時這個登錄頁顯示「活動尚未開放登錄」，官網沒寫何時開放。登錄完成後的消費才算（官網：「本活動須於完成活動登錄後方享指定商店加碼6%現金回饋」）。官網沒寫清楚：遊日本的「指定日本商店消費」寫「活動期間：2026/7/1~2026/12/31(活動延長至2027/3/31)」、「活動需登錄且活動期間內僅需登錄1次」，立即登錄連到 esun.co/Hppc9（那個登錄頁寫活動期間 2026/07/01 ~ 2026/12/31）；官網沒寫 2026 年在 Hppc9 的登錄是否涵蓋 2027/1–3 月。App 照 2027/1/1~2027/3/31 優惠總覽與台日韓指定商店的字面，以 7SJqP 為這一期的登錄。",
             "required": true,
             "scope": "perCampaign",
             "url": "https://esun.co/7SJqP"
@@ -5310,7 +5310,7 @@
           },
           "rate": 0.025,
           "registration": {
-            "note": "須於 2027/3/31 前由正卡人登錄（官網：「本活動須於2027/3/31前完成登錄，活動期間內僅需登錄1次」）；韓國實體 2.5% 與指定商店 6% 要分別登錄。官網沒公布開放時間：2026/12/25 查時登錄頁 esun.co/voFp5 顯示「活動尚未開放登錄」。",
+            "note": "須於 2027/3/31 前由正卡人登錄（官網：「本活動須於2027/3/31前完成登錄，活動期間內僅需登錄1次」）；韓國實體 2.5% 與指定商店 6% 要分別登錄。官網沒公布開放時間：2026/12/30 查時登錄頁 esun.co/voFp5 顯示「活動尚未開放登錄」。",
             "required": true,
             "scope": "perCampaign",
             "url": "https://esun.co/voFp5"
@@ -5522,7 +5522,7 @@
           "registration": {
             "afterRegistrationOnly": true,
             "coveredBy": "kuma-designated-6-2027q1",
-            "note": "日本 PayPay 是 2027/1/1 起的指定商店之一（官網：「玉山Wallet綁定日本PayPay(以新臺幣扣款)」），和指定商店 6% 同一個登錄（esun.co/7SJqP，「活動期間內僅需登錄1次」）；登錄完成後的消費才算。官網沒公布開放時間（2026/12/25 查時顯示「活動尚未開放登錄」）。",
+            "note": "日本 PayPay 是 2027/1/1 起的指定商店之一（官網：「玉山Wallet綁定日本PayPay(以新臺幣扣款)」），和指定商店 6% 同一個登錄（esun.co/7SJqP，「活動期間內僅需登錄1次」）；登錄完成後的消費才算。官網沒公布開放時間（2026/12/30 查時顯示「活動尚未開放登錄」）。",
             "required": true,
             "scope": "perCampaign",
             "url": "https://esun.co/7SJqP"
@@ -5572,9 +5572,9 @@
           "url": "https://event.esunbank.com.tw/credit/kumamon-card/faq.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
-          "title": "玉山熊本熊卡 2027/1–3 月指定商店加碼 6% 活動登錄頁（KU2612，優惠總覽、遊韓國、遊台灣的「登錄」連結；2026/12/25 顯示「活動尚未開放登錄」）",
-          "url": "https://esun.co/7SJqP"
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
+          "title": "玉山熊本熊卡 2027/1–3 月指定商店加碼 6% 活動登錄頁（KU2612；官網連結 esun.co/7SJqP 轉到這裡；2026/12/30 仍顯示「活動尚未開放登錄」）",
+          "url": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=KU2612&mac=7b1ed9e40961358206536e82be91e9f1a90e59304bb6d3369e15ca3152aa1245&PRJCD=ACTIVITY"
         },
         {
           "retrievedAt": "2026-12-25T08:19:25+08:00",
@@ -5587,9 +5587,9 @@
           "url": "https://event.esunbank.com.tw/credit/notice/index.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
-          "title": "玉山熊本熊卡 2027/1–3 月韓國實體消費 2.5% 活動登錄頁（KU2701，遊韓國的「立即登錄」連結；2026/12/25 顯示「活動尚未開放登錄」）",
-          "url": "https://esun.co/voFp5"
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
+          "title": "玉山熊本熊卡 2027/1–3 月韓國實體消費 2.5% 活動登錄頁（KU2701；官網連結 esun.co/voFp5 轉到這裡；2026/12/30 仍顯示「活動尚未開放登錄」）",
+          "url": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=KU2701&mac=a18db6cddc55bc210b040f66bb5b31e3a1204db563e677d78c105d259c14cb41&PRJCD=ACTIVITY"
         }
       ],
       "unmodelledBenefits": [
@@ -11631,7 +11631,7 @@
             },
             {
               "field": "eligibility.regions",
-              "quote": "海外實體商店消費，排除部分歐洲地區國家實體商店消費",
+              "quote": "新戶海外外幣消費（10%）與海外實體商店消費（1%），排除部分歐洲地區國家之消費",
               "sourceIndex": 1
             },
             {
@@ -12077,7 +12077,7 @@
         }
       ],
       "unmodelledBenefits": [
-        "新戶首刷禮（2027/1/1–6/30）：新戶申辦 iLEO 數位帳戶扣繳＋電子帳單，核卡 60 天內海外外幣（含實體店家／網購）10% 現金回饋，每戶上限 500 元；新戶＝核卡日前 1 年內沒有一銀信用卡正卡；期間依各人核卡日而定，App 不估。",
+        "新戶首刷禮（2027/1/1–6/30）：新戶申辦 iLEO 數位帳戶扣繳＋電子帳單，核卡 60 天內海外外幣（含實體店家／網購）10% 現金回饋，每戶上限 500 元；排除部分歐洲地區國家（歐盟、冰島、列支敦斯登、挪威、英國等，官網 2026/12/30 起寫「新戶海外外幣消費（10%）與海外實體商店消費（1%），排除部分歐洲地區國家之消費」）；新戶＝核卡日前 1 年內沒有一銀信用卡正卡；期間依各人核卡日而定，App 不估。",
         "國內指定通路 2%（LINE Pay、街口、網購、電信、串流、國內旅行社、航空公司、昇恆昌、KKday、Klook、外送）與 LINE Pay／街口筆筆 2%：依帳單店名與行業代碼認定，和海外外幣加碼共用每期 500 元上限，App 不估。",
         "捷運／輕軌最高 10%、momo、蝦皮、酷澎等網購領券加碼 5%、指定訂閱制、美食外送 5%（每月 22 日登錄、限量）、消費登錄 3 期 0 利率：國內、需登錄或限量，App 不估。"
       ],
@@ -15518,7 +15518,7 @@
       ],
       "unmodelledBenefits": [
         "指定百貨／加油最高 4%（含原回饋）：當期一般消費滿 6,000 元且登錄，依 MCC 判斷，加碼每戶每期上限 500 元（2026/1/1–12/31；2027/1/1–12/31 續辦，2027 新增三創生活）",
-        "生日當月國內差旅最高 3%（加碼 2.4% 每戶上限 300 元）、台灣高鐵購票加碼 8.5%（當月一般消費滿 2 萬並登錄，每月上限 300 元），皆到 2026/12/31；台灣Pay 掃碼加碼 1.5%（每戶每期上限 100 元，2026 年與 2027/1/1–12/31）",
+        "生日當月國內差旅最高 3%（加碼 2.4% 每戶上限 300 元，延長到 2027/12/31）、台灣高鐵購票加碼 8.5%（當月一般消費滿 2 萬並登錄；2026 年每月上限 300 元，2027/1/1–12/31 每戶每月上限 500 元）；台灣Pay 掃碼加碼 1.5%（每戶每期上限 100 元，2026 年與 2027/1/1–12/31）",
         "賞楓踏雪加碼禮：2026/11/1–2027/2/28 指定旅遊通路＋海外實體店累積滿 100 萬元加贈 8,000 元刷卡金（限量 30 名、需登錄）",
         "機場貴賓室（2027 年每人當年度最多 3 次，需刷機票／團費單筆滿 2 萬或年度一般消費每滿 15 萬）、年度消費 50 萬元起免費機場接送（需登錄，2027/1/1–12/31）、機場停車、市區停車、旅遊平安險最高 3,000 萬元",
         "新戶首刷禮 500 元刷卡金與加碼禮（2027/1/1–12/31：核卡後 60 日內每筆 666 元以上共 3 筆；加碼禮萬家福／樂家康即享券 200 元，限量 500 份）",
@@ -17147,7 +17147,7 @@
       },
       "id": "ubot-laidian",
       "issuer": "聯邦銀行",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-30",
       "layers": [
         {
           "campaignId": "laidian-foreign",
@@ -17193,7 +17193,7 @@
           "id": "laidian-foreign-3",
           "kind": "percentage",
           "name": "外幣一般消費 3%（LINE POINTS）",
-          "notes": "陷阱：一定要申辦電子化帳單並把賴點卡綁在台灣 LINE Pay 帳號，否則完全沒有 LINE POINTS（「若未成功申辦電子化帳單及綁定聯邦賴點卡於LINE Pay(僅限綁定台灣LINE帳號)，則將無法享有LINE POINTS點數回饋」）。陷阱：認的是帳單「消費地金額及幣別」為外幣；在國外選台幣結帳（DCC）不算。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」、全聯與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與 Suica／PASMO／ICOCA 儲值都沒有點數。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。陷阱：歐洲指定國家實體商店的 3% 是另一項「期間限定回饋」：當月消費要在次月 13 日前入帳才算。官網沒寫清楚：活動期間 115/7/1-115/12/31 沒寫看消費日還是入帳日（點數在商店請款後才發），App 照「活動期間」的字面以消費日計。陷阱：2027 年的條款官網還沒公布（2027 年的賴點卡活動頁還沒有），2027/1/1 起的消費目前沒有規則可算。陷阱：LINE POINTS 最後一次獲得點數起 180 天到期。 No cap. Points per transaction on the posted TWD amount, rounded (「LINE POINTS點數回饋係以聯邦賴點卡一般消費請款之新台幣金額逐筆計算，未足1點採四捨五入計算」). Every payment method of the card counts: the FAQ says 「無論使用實體卡、行動支付或網路購物，國內外之一般新增消費皆可獲得高額LINE POINTS回饋」; LINE Pay itself cannot be used abroad. European physical stores are excluded from 一般消費 but get the same 3% through the period-limited Europe offer (「歐洲指定國家實體商店享期間限定回饋3%無上限」), so one layer covers both.",
+          "notes": "陷阱：一定要申辦電子化帳單並把賴點卡綁在台灣 LINE Pay 帳號，否則完全沒有 LINE POINTS（「若未成功申辦電子化帳單及綁定聯邦賴點卡於LINE Pay(僅限綁定台灣LINE帳號)，則將無法享有LINE POINTS點數回饋」）。陷阱：認的是帳單「消費地金額及幣別」為外幣；在國外選台幣結帳（DCC）不算。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」、全聯與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與 Suica／PASMO／ICOCA 儲值都沒有點數。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。陷阱：歐洲指定國家實體商店的 3% 是另一項「期間限定回饋」：當月消費要在次月 13 日前入帳才算。官網沒寫清楚：活動期間 115/7/1-115/12/31 沒寫看消費日還是入帳日（點數在商店請款後才發），App 照「活動期間」的字面以消費日計。陷阱：LINE POINTS 最後一次獲得點數起 180 天到期。 No cap. Points per transaction on the posted TWD amount, rounded (「LINE POINTS點數回饋係以聯邦賴點卡一般消費請款之新台幣金額逐筆計算，未足1點採四捨五入計算」). Every payment method of the card counts: the FAQ says 「無論使用實體卡、行動支付或網路購物，國內外之一般新增消費皆可獲得高額LINE POINTS回饋」; LINE Pay itself cannot be used abroad. European physical stores are excluded from 一般消費 but get the same 3% through the period-limited Europe offer (「歐洲指定國家實體商店享期間限定回饋3%無上限」), so one layer covers both.",
           "paymentHint": "以當地幣別結帳（不要選台幣 DCC）；要先申辦電子化帳單並綁定台灣 LINE Pay",
           "period": {
             "dateBasis": "postingDate",
@@ -17205,6 +17205,64 @@
             "dateBasis": "transactionDate",
             "end": "2026-12-31",
             "start": "2026-07-01"
+          }
+        },
+        {
+          "campaignId": "laidian-foreign",
+          "eligibility": {
+            "excludeOriginalCurrencies": [
+              "TWD"
+            ],
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "transit-topup",
+                "rakuten-excluded-tw",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "regions": [
+              "ANY"
+            ],
+            "userConditions": [
+              {
+                "id": "laidian-ebill-linepay",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國內外消費回饋：國內一般消費享基本回饋1%無上限；凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費享基本回饋3%無上限",
+              "sourceIndex": 8
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：116/1/1~116/6/30",
+              "sourceIndex": 8
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：116/1/1~116/6/30",
+              "sourceIndex": 8
+            }
+          ],
+          "id": "laidian-foreign-3-2027h1",
+          "kind": "percentage",
+          "name": "外幣一般消費 3%（LINE POINTS）",
+          "notes": "陷阱：一定要申辦電子化帳單並把賴點卡綁在台灣 LINE Pay 帳號，否則完全沒有 LINE POINTS（「若未成功申辦電子化帳單及綁定聯邦賴點卡於LINE Pay(僅限綁定台灣LINE帳號)，則將無法享有LINE POINTS點數回饋」）。陷阱：認的是帳單「消費地金額及幣別」為外幣；在國外選台幣結帳（DCC）不算。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」、全聯與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與 Suica／PASMO／ICOCA 儲值都沒有點數。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。陷阱：歐洲指定國家實體商店的 3% 是另一項「期間限定回饋」：當月消費要在次月 13 日前入帳才算。官網沒寫清楚：活動期間 116/1/1~116/6/30 沒寫看消費日還是入帳日（點數在商店請款後才發），App 照「活動期間」的字面以消費日計。陷阱：這期只到 2027/6/30（116/1/1~116/6/30），2027/7/1 起的條款官網還沒公布。陷阱：LINE POINTS 最後一次獲得點數起 180 天到期。 No cap. Points per transaction on the posted TWD amount, rounded (「LINE POINTS點數回饋係以聯邦賴點卡一般消費請款之新台幣金額逐筆計算，未足1點採四捨五入計算」). Every payment method of the card counts: the FAQ says 「無論使用實體卡、行動支付或網路購物，國內外之一般新增消費皆可獲得高額LINE POINTS回饋」; LINE Pay itself cannot be used abroad. European physical stores are excluded from 一般消費 but get the same 3% through the period-limited Europe offer (「歐洲指定國家實體商店享期間限定回饋3%無上限」), so one layer covers both.",
+          "paymentHint": "以當地幣別結帳（不要選台幣 DCC）；要先申辦電子化帳單並綁定台灣 LINE Pay",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.03,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
           }
         },
         {
@@ -17248,7 +17306,7 @@
           "id": "laidian-domestic-1",
           "kind": "percentage",
           "name": "國內一般消費 1%（LINE POINTS）",
-          "notes": "陷阱：要電子化帳單＋綁定台灣 LINE Pay 才有點數。陷阱：超商、速食店、停車場、全聯、儲值、電信費等不算一般消費。官網沒寫清楚：活動期間 115/7/1-115/12/31 沒寫看消費日還是入帳日（點數在商店請款後才發），App 照「活動期間」的字面以消費日計。陷阱：2027 年的條款官網還沒公布（2027 年的賴點卡活動頁還沒有），2027/1/1 起的消費目前沒有規則可算。 No cap; per-transaction rounding. LINE Pay bonuses on domestic spending are in unmodelledBenefits (LINE Pay is not a payment method the app models).",
+          "notes": "陷阱：要電子化帳單＋綁定台灣 LINE Pay 才有點數。陷阱：超商、速食店、停車場、全聯、儲值、電信費等不算一般消費。官網沒寫清楚：活動期間 115/7/1-115/12/31 沒寫看消費日還是入帳日（點數在商店請款後才發），App 照「活動期間」的字面以消費日計。 No cap; per-transaction rounding. LINE Pay bonuses on domestic spending are in unmodelledBenefits (LINE Pay is not a payment method the app models).",
           "period": {
             "dateBasis": "postingDate",
             "type": "calendarMonth"
@@ -17260,11 +17318,65 @@
             "end": "2026-12-31",
             "start": "2026-07-01"
           }
+        },
+        {
+          "campaignId": "laidian-domestic",
+          "eligibility": {
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "transit-topup",
+                "rakuten-excluded-tw",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "regions": [
+              "TW"
+            ],
+            "userConditions": [
+              {
+                "id": "laidian-ebill-linepay",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國內外消費回饋：國內一般消費享基本回饋1%無上限；凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費享基本回饋3%無上限",
+              "sourceIndex": 8
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：116/1/1~116/6/30",
+              "sourceIndex": 8
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：116/1/1~116/6/30",
+              "sourceIndex": 8
+            }
+          ],
+          "id": "laidian-domestic-1-2027h1",
+          "kind": "percentage",
+          "name": "國內一般消費 1%（LINE POINTS）",
+          "notes": "陷阱：要電子化帳單＋綁定台灣 LINE Pay 才有點數。陷阱：超商、速食店、停車場、全聯、儲值、電信費等不算一般消費。官網沒寫清楚：活動期間 116/1/1~116/6/30 沒寫看消費日還是入帳日（點數在商店請款後才發），App 照「活動期間」的字面以消費日計。陷阱：這期只到 2027/6/30（116/1/1~116/6/30），2027/7/1 起的條款官網還沒公布。 No cap; per-transaction rounding. LINE Pay bonuses on domestic spending are in unmodelledBenefits (LINE Pay is not a payment method the app models).",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
         }
       ],
       "name": "聯邦賴點卡",
       "network": "Visa",
-      "notes": "【把關重點】(1) 國外外幣消費 3% 無上限（含歐洲指定國家實體商店的期間限定 3%），要申辦電子化帳單並綁定台灣 LINE Pay 帳號，回饋是 LINE POINTS（1 點 = 1 元，180 天未再獲點就失效）。實體卡、行動支付、網路刷卡都算。(2) 所有回饋只到 2026/12/31（115/7/1-115/12/31），2027 年條款還沒公布，2027/1/1 起的消費目前沒有規則可算。(3) 一般消費排除便利超商、速食店、停車場、儲值，依 MCC 判斷、沒限定台灣：日本超商、速食、交通卡儲值沒有點數。(4) 指定國家加碼 3% 官網寫 7–12 月名額都已額滿，未列入估算。(5) 每人限申請一張。Network Visa (「卡別 VISA 御璽卡」). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 5). Re-researched 2026-12-25 under the owner's literal-reading rules (all sources read today; 2027LaiDianCard pages still 404; the bank's campaign list shows 「賴點卡有感回饋」 only until 2026-12-31).",
+      "notes": "【把關重點】(1) 國外外幣消費 3% 無上限（含歐洲指定國家實體商店的期間限定 3%），要申辦電子化帳單並綁定台灣 LINE Pay 帳號，回饋是 LINE POINTS（1 點 = 1 元，180 天未再獲點就失效）。實體卡、行動支付、網路刷卡都算。(2) 2027/1/1–6/30（116/1/1~116/6/30）的條款已公布：國外 3%、國內 1% 都不變；2027/7/1 起的條款還沒公布。(3) 一般消費排除便利超商、速食店、停車場、儲值，依 MCC 判斷、沒限定台灣：日本超商、速食、交通卡儲值沒有點數。(4) 指定國家加碼 3% 官網寫 7–12 月名額都已額滿，未列入估算。(5) 每人限申請一張。Network Visa (「卡別 VISA 御璽卡」). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 5). Re-researched 2026-12-25 under the owner's literal-reading rules (all sources read today; 2027LaiDianCard pages still 404; the bank's campaign list shows 「賴點卡有感回饋」 only until 2026-12-31). Updated 2026-12-30 from the 2027 site (2027LaiDianCard/index.htm and faq.htm; the 2026 FAQ is 404, the 2026 index now shows the 2027 terms).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -17278,19 +17390,19 @@
       "shortName": "賴點",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:30:00+08:00",
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
           "title": "聯邦銀行 賴點卡 活動網站（國內最高11%、國外消費3%無上限）",
           "url": "https://activity.ubot.com.tw/2026LaiDianCard/index.htm"
         },
         {
-          "retrievedAt": "2026-12-25T08:30:00+08:00",
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
           "title": "聯邦銀行 聯邦賴點卡 卡片介紹",
           "url": "https://card.ubot.com.tw/ecard_source/html/CardDetail/cardDetail201.htm"
         },
         {
-          "retrievedAt": "2026-12-25T08:30:00+08:00",
-          "title": "聯邦銀行 賴點卡 Q&A",
-          "url": "https://activity.ubot.com.tw/2026LaiDianCard/faq.htm"
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
+          "title": "聯邦銀行 賴點卡 Q&A（2027 網站）",
+          "url": "https://activity.ubot.com.tw/2027LaiDianCard/faq.htm"
         },
         {
           "retrievedAt": "2026-12-25T08:30:00+08:00",
@@ -17308,7 +17420,7 @@
           "url": "https://web.ubot.com.tw/UB/20110520/img/11312.pdf"
         },
         {
-          "retrievedAt": "2026-12-25T08:30:00+08:00",
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
           "title": "聯邦銀行 LINE Pay遊韓最高25%（賴點卡）",
           "url": "https://activity.ubot.com.tw/aws_act/2026/2026q4linepay_korea/index.htm"
         },
@@ -17316,14 +17428,19 @@
           "retrievedAt": "2026-12-25T08:30:00+08:00",
           "title": "聯邦銀行 115年Q4聯邦陪您輕鬆玩世界（指定旅遊滿額禮）",
           "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm"
+        },
+        {
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
+          "title": "聯邦銀行 2027 聯邦賴點卡 活動網站（116/1/1~116/6/30 國內外消費回饋）",
+          "url": "https://activity.ubot.com.tw/2027LaiDianCard/index.htm"
         }
       ],
       "unmodelledBenefits": [
         "指定國家（日本、韓國、泰國、美國、加拿大、墨西哥）實體店單月一般消費超過新台幣 15,000 元的部分加碼 3%，每戶每月上限 1,000 元，2026/7/1–12/31；需消費當月登錄（https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx，一般登錄活動專區→『115XX指定卡別海外加碼』），每月只回饋 1,350 名，官網顯示 7–12 月都已額滿。未列入估算：門檻與上限是吉鶴卡、賴點卡、M卡、M世界卡合併累計，限量名額依登錄與達標先後。",
         "115 年 Q4 指定旅遊滿額禮（2026/10/1–12/31，所有聯邦信用卡）：航空公司（MCC）、國內外飯店（MCC）、指定訂房網與旅行社單月累積滿 2 萬送 300 元、5 萬送 900 元……最高 20 萬送 5,000 元刷卡金，每戶每月擇優一次；每月 10 日 15:00 開放登錄、限 12,000 名。擇優的級距無法用加總的方式估算，未列入。",
         "Visa 提供的日本優惠（需先在 Visa Select 優選回饋平台註冊並報名）：日本指定商戶最高 10%（聯邦海外活動頁的舉例）；日本指定藥妝電器門市（科摩思、國民藥妝、杉藥局、鶴羽、愛電王）單筆滿 20,000 日圓回饋 2,000 日圓（115/8/15-116/8/14，要出示專屬券碼與護照、實體刷卡）。由 Visa 依各店條件回饋，未列入估算。",
-        "LINE Pay 遊韓最高 25%（2026/10/1–12/31）：只限 LINE Pay 綁定賴點卡在韓國指定店家付款（加碼 5%／10%／7% 各有每月點數上限與總量），App 沒有 LINE Pay 付款方式，未列入估算。",
-        "國內 LINE Pay 加碼 1%（單筆滿 100 元，每月上限 200 點）、新戶 LINE Pay 國內加碼 4%（核卡次月起 6 個月，每月上限 300 點）、偶數日 LINE Pay 指定通路加碼 5%（每月上限 150 點，12 月已於 2026/12/12 額滿）、IP 商店／票券／影城加碼 5%（每月上限 200 點）、萊爾富現折 5%、新戶保費最高 2%：都是國內通路或 LINE Pay 付款，未列入估算（2026/7/1–12/31）。"
+        "LINE Pay 遊韓最高 25%（2026/10/1–12/31，續辦 2027/1/1–3/31）：只限 LINE Pay 綁定賴點卡在韓國指定店家付款（加碼 5%／10%／7% 各有每月點數上限與總量；旅遊購物店家另有加碼 3%／2%），App 沒有 LINE Pay 付款方式，未列入估算。",
+        "國內 LINE Pay 加碼 1%（單筆滿 100 元，每月上限 200 點）、新戶 LINE Pay 國內加碼 4%（核卡次月起 6 個月，每月上限 300 點）、偶數日 LINE Pay 指定通路加碼 5%（每月上限 150 點，12 月已於 2026/12/12 額滿）、IP 商店／票券／影城加碼 5%（每月上限 200 點）、萊爾富現折 5%、新戶保費最高 2%：都是國內通路或 LINE Pay 付款，未列入估算（2026/7/1–12/31）。 2027/1/1–6/30：國內 LINE Pay 加碼 1% 改為要綁定聯邦帳戶自扣並登錄（每月上限 600 點）、新戶 LINE Pay 加碼 6%（每月上限 600 點）、偶數日指定通路 5%（每月上限 100 點）、首繳保費最高 2.2%（加碼上限 600 元），同樣未列入估算。"
       ],
       "userConditions": [
         {
@@ -17345,6 +17462,16 @@
             "type": "calendarMonth"
           },
           "unit": "reward"
+        },
+        {
+          "id": "ubotm-travel-spend-5000-2027",
+          "limit": 5000,
+          "notes": "2027: the 5-channel 6% (with e-statement) has a monthly reward cap of 300 TWD, i.e. 5,000 TWD of channel spend per month (300 / 6%); the domestic +5% and foreign +3% bonus layers share it in posting order.",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "unit": "spend"
         }
       ],
       "foreignFee": {
@@ -17353,7 +17480,7 @@
       },
       "id": "ubot-m",
       "issuer": "聯邦銀行",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-30",
       "layers": [
         {
           "campaignId": "ubotm-foreign",
@@ -17400,7 +17527,7 @@
           "id": "ubotm-foreign-3",
           "kind": "percentage",
           "name": "外幣一般消費 3%（電子化帳單）",
-          "notes": "陷阱：要申辦電子化帳單（Email／簡訊／LINE 帳單）且回饋時仍有效，否則只有 1.5%。陷阱：在國外選台幣結帳（DCC）不算外幣消費。陷阱：航空、指定訂房網／旅遊平台、指定交通、旅行社不算這 3%，改依五大場景 6%（每月回饋上限 300 元，之後 1%）。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. 海外回饋升級: online and European physical stores included (「回饋國家含歐洲指定國家實體商店之交易」). Designated transport/travel is excluded (「(指定交通/旅遊依其專屬活動回饋計算)」). Rounded to the unit.",
+          "notes": "陷阱：要申辦電子化帳單（Email／簡訊／LINE 帳單）且回饋時仍有效，否則只有 1.5%。陷阱：在國外選台幣結帳（DCC）不算外幣消費。陷阱：航空、指定訂房網／旅遊平台、指定交通、旅行社不算這 3%，改依五大場景 6%（每月回饋上限 300 元，之後 1%）。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. 海外回饋升級: online and European physical stores included (「回饋國家含歐洲指定國家實體商店之交易」). Designated transport/travel is excluded (「(指定交通/旅遊依其專屬活動回饋計算)」). Rounded to the unit.",
           "paymentHint": "以當地幣別結帳（不要選台幣 DCC）",
           "period": {
             "dateBasis": "postingDate",
@@ -17459,7 +17586,7 @@
           "id": "ubotm-foreign-1_5-noebill",
           "kind": "percentage",
           "name": "外幣一般消費 1.5%（未申辦電子化帳單）",
-          "notes": "陷阱：沒申辦電子化帳單只有 1.5%。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit.",
+          "notes": "陷阱：沒申辦電子化帳單只有 1.5%。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit.",
           "paymentHint": "以當地幣別結帳（不要選台幣 DCC）",
           "period": {
             "dateBasis": "postingDate",
@@ -17516,7 +17643,7 @@
           "id": "ubotm-domestic-1",
           "kind": "percentage",
           "name": "國內一般消費 1%（電子化帳單）",
-          "notes": "陷阱：超商、速食店、停車場、全聯、儲值、電信費等不算一般消費；國內保險與指定交通/旅遊另計。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit.",
+          "notes": "陷阱：超商、速食店、停車場、全聯、儲值、電信費等不算一般消費；國內保險與指定交通/旅遊另計。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit.",
           "period": {
             "dateBasis": "postingDate",
             "type": "calendarMonth"
@@ -17571,7 +17698,7 @@
           "id": "ubotm-domestic-0_5-noebill",
           "kind": "percentage",
           "name": "國內一般消費 0.5%（未申辦電子化帳單）",
-          "notes": "陷阱：沒申辦電子化帳單只有 0.5%。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit.",
+          "notes": "陷阱：沒申辦電子化帳單只有 0.5%。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit.",
           "period": {
             "dateBasis": "postingDate",
             "type": "calendarMonth"
@@ -17632,7 +17759,7 @@
           "id": "ubotm-travel-6",
           "kind": "percentage",
           "name": "五大場景（航空／旅遊平台／訂房網／交通／旅行社）6%",
-          "notes": "陷阱：每月回饋上限 300 元（約刷 5,000 元就到頂），之後只剩 1%（另一層「五大場景達回饋額度後 1%」），而且這些通路不能再拿外幣 3%。陷阱：航空依交易型態判斷；飯店只有「國內飯店」算，日本當地飯店直接付款不算（走一般外幣 3%）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Designated merchants: 「(1)【航空】係以收單商店於刷卡授權時提供之交易型態作為判定依據」「(2)【訂房網及旅遊平台】國內飯店(…)、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、AsiaYo、ezTravel、Airbnb、Klook、KKday、Funnow、萬達通。」「(3)【旅行社】東南、山富、五福、雄獅、鳳凰、可樂旅遊(康福)。」「(4)【交通】台鐵購票、指定客運購票(國光、統聯、和欣、葛瑪蘭)、指定計程車(Uber、LINE GO、yoxi、台灣大車隊、大都會計程車)、指定租車(聯邦、和運、格上租車)。」 Only merchants already in the app's directory (plus AsiaYo and FunNow) are in the set; Taiwan-only transport, domestic hotels and 萬達通 are not listed, so they get the domestic 1% in the estimate. Uber is included wherever it is used because the bank names Uber without a country. The 250 TWD cross-scene monthly bonus is in unmodelledBenefits.",
+          "notes": "陷阱：每月回饋上限 300 元（約刷 5,000 元就到頂），之後只剩 1%（另一層「五大場景達回饋額度後 1%」），而且這些通路不能再拿外幣 3%。陷阱：航空依交易型態判斷；飯店只有「國內飯店」算，日本當地飯店直接付款不算（走一般外幣 3%）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Designated merchants: 「(1)【航空】係以收單商店於刷卡授權時提供之交易型態作為判定依據」「(2)【訂房網及旅遊平台】國內飯店(…)、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、AsiaYo、ezTravel、Airbnb、Klook、KKday、Funnow、萬達通。」「(3)【旅行社】東南、山富、五福、雄獅、鳳凰、可樂旅遊(康福)。」「(4)【交通】台鐵購票、指定客運購票(國光、統聯、和欣、葛瑪蘭)、指定計程車(Uber、LINE GO、yoxi、台灣大車隊、大都會計程車)、指定租車(聯邦、和運、格上租車)。」 Only merchants already in the app's directory (plus AsiaYo and FunNow) are in the set; Taiwan-only transport, domestic hotels and 萬達通 are not listed, so they get the domestic 1% in the estimate. Uber is included wherever it is used because the bank names Uber without a country. The 250 TWD cross-scene monthly bonus is in unmodelledBenefits.",
           "paymentHint": "帳單要顯示指定通路名稱",
           "period": {
             "dateBasis": "postingDate",
@@ -17689,7 +17816,7 @@
           "id": "ubotm-travel-after-cap-1",
           "kind": "percentage",
           "name": "五大場景達回饋額度後 1%",
-          "notes": "五大場景每月回饋到 300 元上限後，超過的消費「以1%計之」：6% 的回饋在當月五大場景消費滿 5,000 元時剛好到 300 元，所以 App 對當月超過 5,000 元的部分算 1%。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Post-cap rate of the designated transport/travel reward with e-statement (「達回饋上限後之回饋以1%計之」). threshold.minimum 5,000 = the monthly reward cap 300 ÷ 6%: below it ubotm-travel-6 pays 6%, above it this layer pays 1% on the excess, which reproduces the bank's 300 + 1% exactly.",
+          "notes": "五大場景每月回饋到 300 元上限後，超過的消費「以1%計之」：6% 的回饋在當月五大場景消費滿 5,000 元時剛好到 300 元，所以 App 對當月超過 5,000 元的部分算 1%。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Post-cap rate of the designated transport/travel reward with e-statement (「達回饋上限後之回饋以1%計之」). threshold.minimum 5,000 = the monthly reward cap 300 ÷ 6%: below it ubotm-travel-6 pays 6%, above it this layer pays 1% on the excess, which reproduces the bank's 300 + 1% exactly.",
           "period": {
             "dateBasis": "postingDate",
             "type": "calendarMonth"
@@ -17752,7 +17879,7 @@
           "id": "ubotm-travel-foreign-1_5-noebill",
           "kind": "percentage",
           "name": "國外五大場景 1.5%（未申辦電子化帳單）",
-          "notes": "陷阱：沒申辦電子化帳單時國外五大場景只有 1.5%，國內 0.5% 與國外 1.5% 合計每月上限 300 元；達上限後的 0.5% App 沒有算（見無法估算的權益）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Rounded to the unit.",
+          "notes": "陷阱：沒申辦電子化帳單時國外五大場景只有 1.5%，國內 0.5% 與國外 1.5% 合計每月上限 300 元；達上限後的 0.5% App 沒有算（見無法估算的權益）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Rounded to the unit.",
           "period": {
             "dateBasis": "postingDate",
             "type": "calendarMonth"
@@ -17812,7 +17939,7 @@
           "id": "ubotm-travel-tw-0_5-noebill",
           "kind": "percentage",
           "name": "國內五大場景 0.5%（未申辦電子化帳單）",
-          "notes": "陷阱：沒申辦電子化帳單時國內五大場景只有 0.5%，國內 0.5% 與國外 1.5% 合計每月上限 300 元；達上限後的 0.5% App 沒有算（見無法估算的權益）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：活動只到 2026/12/31，2027 年條款官網還沒公布；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Rounded to the unit.",
+          "notes": "陷阱：沒申辦電子化帳單時國內五大場景只有 0.5%，國內 0.5% 與國外 1.5% 合計每月上限 300 元；達上限後的 0.5% App 沒有算（見無法估算的權益）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：這期只到 2026/12/31；以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」），12 月底的消費若 2027/1 才入帳就不在活動期間。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Rounded to the unit.",
           "period": {
             "dateBasis": "postingDate",
             "type": "calendarMonth"
@@ -17825,11 +17952,357 @@
             "end": "2026-12-31",
             "start": "2026-01-01"
           }
+        },
+        {
+          "campaignId": "ubotm-foreign",
+          "eligibility": {
+            "excludeOriginalCurrencies": [
+              "TWD"
+            ],
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "transit-topup",
+                "rakuten-excluded-tw",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "regions": [
+              "ANY"
+            ],
+            "userConditions": [
+              {
+                "id": "ubotm-ebill",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "自116/1/1-116/12/31止，凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費，且申辦電子化帳單享基本回饋3%無上限；未申辦電子化帳單享基本回饋1.5%無上限",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "自116/1/1-116/12/31止，凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費，且申辦電子化帳單享基本回饋3%無上限；未申辦電子化帳單享基本回饋1.5%無上限",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "自116/1/1-116/12/31止，凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費，且申辦電子化帳單享基本回饋3%無上限；未申辦電子化帳單享基本回饋1.5%無上限",
+              "sourceIndex": 6
+            }
+          ],
+          "id": "ubotm-foreign-3-2027",
+          "kind": "percentage",
+          "name": "外幣一般消費 3%（電子化帳單）",
+          "notes": "陷阱：要申辦電子化帳單（Email／簡訊／LINE 帳單）且回饋時仍有效，否則只有 1.5%。陷阱：在國外選台幣結帳（DCC）不算外幣消費。海外實體、歐洲實體、海外網路都算（「回饋國家含歐洲指定國家實體商店之交易」）。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」）。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit. 2027: the designated 5 channels are not excluded here because the app models their 6% as this base rate plus a bonus layer (see ubotm-travel-*-2027).",
+          "paymentHint": "以當地幣別結帳（不要選台幣 DCC）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.03,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "ubotm-foreign",
+          "eligibility": {
+            "excludeOriginalCurrencies": [
+              "TWD"
+            ],
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "transit-topup",
+                "rakuten-excluded-tw",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "regions": [
+              "ANY"
+            ],
+            "userConditions": [
+              {
+                "id": "ubotm-ebill",
+                "value": false
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "自116/1/1-116/12/31止，凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費，且申辦電子化帳單享基本回饋3%無上限；未申辦電子化帳單享基本回饋1.5%無上限",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "自116/1/1-116/12/31止，凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費，且申辦電子化帳單享基本回饋3%無上限；未申辦電子化帳單享基本回饋1.5%無上限",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "自116/1/1-116/12/31止，凡信用卡帳單「消費地金額及幣別」以外幣請款之一般消費，且申辦電子化帳單享基本回饋3%無上限；未申辦電子化帳單享基本回饋1.5%無上限",
+              "sourceIndex": 6
+            }
+          ],
+          "id": "ubotm-foreign-1_5-noebill-2027",
+          "kind": "percentage",
+          "name": "外幣一般消費 1.5%（未申辦電子化帳單）",
+          "notes": "陷阱：沒申辦電子化帳單只有 1.5%。未申辦電子化帳單時，5大通路國外也是 1.5%（「國外指定通路1.5%」），和這層相同。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」）。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit. 2027: the designated 5 channels are not excluded here because the app models their 6% as this base rate plus a bonus layer (see ubotm-travel-*-2027).",
+          "paymentHint": "以當地幣別結帳（不要選台幣 DCC）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.015,
+          "variantOf": "ubotm-foreign-3-2027",
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "ubotm-domestic",
+          "eligibility": {
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "transit-topup",
+                "rakuten-excluded-tw",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "regions": [
+              "TW"
+            ],
+            "userConditions": [
+              {
+                "id": "ubotm-ebill",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國內一般消費最高1％回饋：自116/1/1-116/12/31止，申辦電子化帳單享國內1%刷卡金回饋，未申辦電子化帳單享國內0.5%刷卡金回饋，回饋無上限。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.start",
+              "quote": "國內一般消費最高1％回饋：自116/1/1-116/12/31止，申辦電子化帳單享國內1%刷卡金回饋，未申辦電子化帳單享國內0.5%刷卡金回饋，回饋無上限。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國內一般消費最高1％回饋：自116/1/1-116/12/31止，申辦電子化帳單享國內1%刷卡金回饋，未申辦電子化帳單享國內0.5%刷卡金回饋，回饋無上限。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "ubotm-domestic-1-2027",
+          "kind": "percentage",
+          "name": "國內一般消費 1%（電子化帳單）",
+          "notes": "陷阱：超商、速食店、停車場、全聯、儲值、電信費等不算一般消費；國內保險另計。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」）。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit. 2027: the designated 5 channels are not excluded here because the app models their 6% as this base rate plus a bonus layer (see ubotm-travel-*-2027).",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "ubotm-domestic",
+          "eligibility": {
+            "merchants": {
+              "exclude": [
+                "jp-convenience-stores",
+                "transit-topup",
+                "rakuten-excluded-tw",
+                "ubot-fastfood-excluded"
+              ]
+            },
+            "regions": [
+              "TW"
+            ],
+            "userConditions": [
+              {
+                "id": "ubotm-ebill",
+                "value": false
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國內一般消費最高1％回饋：自116/1/1-116/12/31止，申辦電子化帳單享國內1%刷卡金回饋，未申辦電子化帳單享國內0.5%刷卡金回饋，回饋無上限。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.start",
+              "quote": "國內一般消費最高1％回饋：自116/1/1-116/12/31止，申辦電子化帳單享國內1%刷卡金回饋，未申辦電子化帳單享國內0.5%刷卡金回饋，回饋無上限。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國內一般消費最高1％回饋：自116/1/1-116/12/31止，申辦電子化帳單享國內1%刷卡金回饋，未申辦電子化帳單享國內0.5%刷卡金回饋，回饋無上限。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "ubotm-domestic-0_5-noebill-2027",
+          "kind": "percentage",
+          "name": "國內一般消費 0.5%（未申辦電子化帳單）",
+          "notes": "陷阱：沒申辦電子化帳單只有 0.5%。未申辦電子化帳單時，5大通路國內也是 0.5%（「國內指定通路0.5%」），和這層相同。陷阱：條款寫「一般消費」，聯邦的一般消費定義排除「便利超商(7-11、全家、萊爾富、OK超商)、速食店、停車場等各型態付款之消費」與各種儲／加值，依商店行業代碼（MCC）判斷、沒有限定台灣：日本 7-Eleven／全家／LAWSON、速食店與交通卡儲值都沒有回饋。官網沒寫清楚：「速食店」依 MCC 判斷，App 把連鎖速食、漢堡店與牛丼店都算速食店。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」）。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 No cap. Rounded to the unit. 2027: the designated 5 channels are not excluded here because the app models their 6% as this base rate plus a bonus layer (see ubotm-travel-*-2027).",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.005,
+          "variantOf": "ubotm-domestic-1-2027",
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "ubotm-travel",
+          "cap": {
+            "groupId": "ubotm-travel-spend-5000-2027"
+          },
+          "eligibility": {
+            "merchants": {
+              "include": [
+                "ubot-m-travel-2027"
+              ]
+            },
+            "regions": [
+              "TW"
+            ],
+            "userConditions": [
+              {
+                "id": "ubotm-ebill",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "申辦電子化帳單享指定5大通路6%刷卡金回饋，月回饋上限300元；達上限後回饋以國內外原始回饋計算。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "cap.limit",
+              "quote": "申辦電子化帳單享指定5大通路6%刷卡金回饋，月回饋上限300元；達上限後回饋以國內外原始回饋計算。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間自116/1/1至116/12/31止",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間自116/1/1至116/12/31止",
+              "sourceIndex": 6
+            }
+          ],
+          "id": "ubotm-travel-tw-5-2027",
+          "kind": "percentage",
+          "name": "國內5大通路加碼 5%（合計 6%）",
+          "notes": "5大通路：航空（依交易型態）、交通（台鐵、指定客運、Uber／LINE GO／yoxi／台灣大車隊／大都會計程車／Bolt、指定租車）、旅行社（雄獅、東南、山富、五福、鳳凰、可樂旅遊、旅天下、加利利旅遊）、旅遊訂房（國內飯店、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、AsiaYo、ezTravel、Airbnb）、行程購票（Klook、KKday、Funnow、萬達通）。陷阱：要申辦電子化帳單才有 6%；每月回饋上限 300 元（約刷 5,000 元就到頂），之後回到國內 1%／國外 3%（「達上限後回饋以國內外原始回饋計算」）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」）。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Modelled as base + bonus: the bank pays 6% on the channels until 300 TWD a month, then the original domestic/foreign rates; the base layers (1% / 3%) cover all channel spend and these bonus layers add 5% (domestic) or 3% (foreign) on the first 5,000 TWD of channel spend per month (shared spend cap group), which reproduces 6% → 300 → original rates exactly, also in months that mix domestic and foreign. Only merchants in the app directory are in the set (Bolt, 旅天下, Taiwan transport, domestic hotels and 萬達通 are not listed, so they get the base rate in the estimate).",
+          "paymentHint": "帳單要顯示指定通路名稱",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.05,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "ubotm-travel",
+          "cap": {
+            "groupId": "ubotm-travel-spend-5000-2027"
+          },
+          "eligibility": {
+            "merchants": {
+              "include": [
+                "ubot-m-travel-2027"
+              ]
+            },
+            "regions": [
+              "FOREIGN"
+            ],
+            "userConditions": [
+              {
+                "id": "ubotm-ebill",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "申辦電子化帳單享指定5大通路6%刷卡金回饋，月回饋上限300元；達上限後回饋以國內外原始回饋計算。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "cap.limit",
+              "quote": "申辦電子化帳單享指定5大通路6%刷卡金回饋，月回饋上限300元；達上限後回饋以國內外原始回饋計算。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間自116/1/1至116/12/31止",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間自116/1/1至116/12/31止",
+              "sourceIndex": 6
+            }
+          ],
+          "id": "ubotm-travel-foreign-3-2027",
+          "kind": "percentage",
+          "name": "國外5大通路加碼 3%（合計 6%）",
+          "notes": "5大通路：航空（依交易型態）、交通（台鐵、指定客運、Uber／LINE GO／yoxi／台灣大車隊／大都會計程車／Bolt、指定租車）、旅行社（雄獅、東南、山富、五福、鳳凰、可樂旅遊、旅天下、加利利旅遊）、旅遊訂房（國內飯店、Booking.com、Agoda、Hotels.com、Expedia、Trip.com、AsiaYo、ezTravel、Airbnb）、行程購票（Klook、KKday、Funnow、萬達通）。陷阱：要申辦電子化帳單才有 6%；每月回饋上限 300 元（約刷 5,000 元就到頂），之後回到國內 1%／國外 3%（「達上限後回饋以國內外原始回饋計算」）。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。以入帳日計（「活動期間於每月1日至月底入帳之消費，次月15日回饋」）。陷阱：當期帳單最低應繳金額沒按時繳足，當期新增消費下期不給回饋。 Modelled as base + bonus: the bank pays 6% on the channels until 300 TWD a month, then the original domestic/foreign rates; the base layers (1% / 3%) cover all channel spend and these bonus layers add 5% (domestic) or 3% (foreign) on the first 5,000 TWD of channel spend per month (shared spend cap group), which reproduces 6% → 300 → original rates exactly, also in months that mix domestic and foreign. Only merchants in the app directory are in the set (Bolt, 旅天下, Taiwan transport, domestic hotels and 萬達通 are not listed, so they get the base rate in the estimate).",
+          "paymentHint": "帳單要顯示指定通路名稱",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.03,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "postingDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
         }
       ],
       "name": "聯邦M卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 外幣一般消費 3% 無上限（含網路與歐洲實體店），要申辦電子化帳單；沒申辦只有 1.5%。(2) 所有回饋只到 2026/12/31，2027 年條款還沒公布（2027Mcard 頁面是 404），2027/1/1 起的消費目前沒有規則可算。(3) 航空、Agoda／Booking.com 等訂房網、Klook／KKday、Uber、旅行社是「五大場景」6%，每月回饋上限 300 元，超過後 1%，而且不能再拿 3%。(4) 一般消費排除便利超商、速食店、停車場、儲值，依 MCC 判斷、沒限定台灣：日本超商、速食、交通卡儲值沒有回饋。(5) 回饋是刷卡金，次月 15 日入帳，停卡歸零。(6) 指定國家加碼 3% 官網寫 7–12 月名額都已額滿。Card: 聯邦Ｍ卡, 「卡別 Mastercard鈦商卡」; also issued as 聯邦M悠遊鈦商卡／聯邦M一卡通鈦商卡. Apple Pay is listed at card level because the bank's overseas campaign for this card counts 行動支付 (「行動支付係指Apple Pay、Samsung Pay、Google Pay…等」). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 4). Re-researched 2026-12-25 under the owner's literal-reading rules (all sources read today).",
+      "notes": "【把關重點】(1) 外幣一般消費 3% 無上限（含網路與歐洲實體店），要申辦電子化帳單；沒申辦只有 1.5%。(2) 2027/1/1–12/31（116/1/1-116/12/31）的條款已公布：外幣 3%、國內 1% 不變；5大通路 6% 每月上限 300 元，達上限後回到國內 1%／國外 3%（2026 年是 1%）。(3) 航空、Agoda／Booking.com 等訂房網、Klook／KKday、Uber、旅行社是「五大場景」6%，每月回饋上限 300 元，超過後 1%，而且不能再拿 3%。(4) 一般消費排除便利超商、速食店、停車場、儲值，依 MCC 判斷、沒限定台灣：日本超商、速食、交通卡儲值沒有回饋。(5) 回饋是刷卡金，次月 15 日入帳，停卡歸零。(6) 指定國家加碼 3% 官網寫 7–12 月名額都已額滿。Card: 聯邦Ｍ卡, 「卡別 Mastercard鈦商卡」; also issued as 聯邦M悠遊鈦商卡／聯邦M一卡通鈦商卡. Apple Pay is listed at card level because the bank's overseas campaign for this card counts 行動支付 (「行動支付係指Apple Pay、Samsung Pay、Google Pay…等」). Foreign fee 1.5% is stated by the bank: 「發卡機構以交易金額百分之○．五計算之國外交易服務費」 + 「各信用卡國際組織向發卡機構收取之手續費率為交易金額百分之一」 (fee schedule 113/12, source 4). Re-researched 2026-12-25 under the owner's literal-reading rules (all sources read today). Updated 2026-12-30 from the 2027 site (2027Mcard/index.htm) and the card page.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -17843,12 +18316,12 @@
       "shortName": "聯邦M",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:30:00+08:00",
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
           "title": "聯邦銀行 聯邦M卡 帶你看世界（海外回饋升級、五大場景、國內外一般消費）",
           "url": "https://activity.ubot.com.tw/2026Mcard/index.htm"
         },
         {
-          "retrievedAt": "2026-12-25T08:30:00+08:00",
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
           "title": "聯邦銀行 聯邦M卡 卡片介紹",
           "url": "https://card.ubot.com.tw/ecard_source/html/CardDetail/cardDetail203.htm"
         },
@@ -17871,14 +18344,19 @@
           "retrievedAt": "2026-12-25T08:30:00+08:00",
           "title": "聯邦銀行 115年Q4聯邦陪您輕鬆玩世界（指定旅遊滿額禮）",
           "url": "https://activity.ubot.com.tw/aws_act/2026/202610travel/index.htm"
+        },
+        {
+          "retrievedAt": "2026-12-30T02:00:00+08:00",
+          "title": "聯邦銀行 聯邦M系列 2027 活動網站（116/1/1-116/12/31：5大通路最高6%、海外3%、國內1%）",
+          "url": "https://activity.ubot.com.tw/2027Mcard/index.htm"
         }
       ],
       "unmodelledBenefits": [
         "指定國家（日本、韓國、泰國、美國、加拿大、墨西哥）實體店單月一般消費超過新台幣 15,000 元的部分加碼 3%，每戶每月上限 1,000 元，2026/7/1–12/31；需消費當月登錄（https://card.ubot.com.tw/eCard/activity_login/register_activity.aspx，一般登錄活動專區→『115XX指定卡別海外加碼』），每月只回饋 1,350 名，官網顯示 7–12 月都已額滿。未列入估算：門檻與上限是吉鶴卡、賴點卡、M卡、M世界卡合併累計，限量名額依登錄與達標先後。",
-        "五大場景跨場景加碼 250 元刷卡金（2026/4/10–12/31）：當月五大場景累積滿 5,000 元且消費 3 個以上場景，每月每戶 1 份、活動期間最多 2 份、每月限量 1,000 份；需電子化帳單。跨場景條件與限量無法估算，未列入。",
-        "Mastercard Travel Rewards 熱門國家指定商戶（2026/10/1–12/31，Mastercard 提供）：日本 Matsumoto Kiyoshi 滿 20,000 日圓回饋 2,000 日圓、Isetan Mitsukoshi 滿 80,000 日圓回饋 8,000 日圓、Don Quijote 滿 10,000 日圓回饋 1,000 日圓、Cocokara Fine 滿 20,000 日圓回饋 2,000 日圓、SEIBU&SOGO 滿 30,000 日圓回饋 3,000 日圓；消費前要先在 https://travelrewards.mastercardtaiwan.com/ubotmtr/login 註冊並啟用優惠，回饋 30 天內入帳。以日圓單筆門檻計，App 無法估算，未列入。",
+        "五大場景跨場景加碼 250 元刷卡金（2026/4/10–12/31）：當月五大場景累積滿 5,000 元且消費 3 個以上場景，每月每戶 1 份、活動期間最多 2 份、每月限量 1,000 份；需電子化帳單。跨場景條件與限量無法估算，未列入。（2027 年官網沒有這項。）",
+        "Mastercard Travel Rewards 熱門國家指定商戶（2026/10/1–12/31，續辦 2027/1/1–3/31，Mastercard 提供，550+ 指定商戶，每季更新）：2027 Q1 日本例如 Matsumoto Kiyoshi 滿 20,000 日圓回饋 2,000 日圓、Isetan Mitsukoshi 滿 80,000 日圓回饋 8,000 日圓、BicCamera 滿 30,000 日圓回饋 2,000 日圓、Cocokara Fine 滿 20,000 日圓回饋 2,000 日圓、SEIBU&SOGO 滿 30,000 日圓回饋 3,000 日圓；消費前要先在 https://travelrewards.mastercardtaiwan.com/ubotmtr/login 註冊，回饋 30 天內入帳。以外幣單筆門檻計，App 無法估算，未列入。",
         "115 年 Q4 指定旅遊滿額禮（2026/10/1–12/31，所有聯邦信用卡）：航空公司、國內外飯店（MCC）、指定訂房網與旅行社單月累積滿 2 萬送 300 元……最高 20 萬送 5,000 元刷卡金，每戶每月擇優一次；每月 10 日 15:00 開放登錄、限 12,000 名。未列入估算。",
-        "國內保險 1.2%（活動期間保險回饋上限 1 萬元）或保險分期 0 利率二選一、自動加值每筆 5 元（每月上限 100 元，限實體卡）、iPASS MONEY 繳卡費 1% 一卡通綠點（每月上限 200 點）、新戶保險滿 15,000 元送 500 元（限量 1,000 名）、好友推薦每名 300 元：國內或一次性優惠，未列入估算（2026 年內）。",
+        "國內保險 1.2%（活動期間保險回饋上限 1 萬元）或保險分期 0 利率二選一、自動加值每筆 5 元（每月上限 100 元，限實體卡）、iPASS MONEY 繳卡費 1% 一卡通綠點（每月上限 200 點）、新戶保險滿 15,000 元送 500 元（限量 1,000 名）、好友推薦每名 300 元：國內或一次性優惠，未列入估算（2026 年內）。 2027/1/1–12/31：國內保險 1.2%（上限 1 萬元）或單筆滿 1,000 元保費分期 0 利率二選一，116 年新戶可兩者同享；自動加值每筆 5 元（每月上限 100 元）。",
         "未申辦電子化帳單時，五大場景達每月回饋上限 300 元之後的 0.5%（「達回饋上限後之回饋以0.5%計之」）：國內 0.5% 與國外 1.5% 共用這個上限，達到上限時的消費額依國內外比例而定，App 無法計算，未列入。"
       ],
       "userConditions": [
@@ -36732,10 +37210,38 @@
       ],
       "name": "玉山 Pi 卡不給 P 幣：連鎖速食店（Pi 拍錢包說明；麥當勞、肯德基、摩斯、Shake Shack、松屋、すき家）",
       "tags": []
+    },
+    {
+      "id": "ubot-m-travel-2027",
+      "merchantKeys": [
+        "klook",
+        "kkday",
+        "funnow",
+        "booking-com",
+        "agoda",
+        "hotels-com",
+        "expedia",
+        "trip-com",
+        "asiayo",
+        "eztravel",
+        "airbnb",
+        "uber",
+        "settour",
+        "travel4u",
+        "lifetour",
+        "lion-travel",
+        "phoenix-tours",
+        "colatour",
+        "jialili-travel"
+      ],
+      "name": "聯邦M卡 指定5大通路（航空依交易型態，2027）",
+      "tags": [
+        "airline"
+      ]
     }
   ],
-  "note": "approved 2026-12-29T08:54:57+08:00 by telegram",
-  "ruleSetVersion": "2026-12-29T08:54:57+08:00",
+  "note": "approved 2026-12-30T08:53:28+08:00 by mac",
+  "ruleSetVersion": "2026-12-30T08:53:28+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

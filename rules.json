@@ -8036,7 +8036,7 @@
       },
       "id": "ctbc-linepay",
       "issuer": "中國信託",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-31",
       "layers": [
         {
           "eligibility": {
@@ -8309,7 +8309,7 @@
           "id": "linepay-general-1-2026",
           "kind": "percentage",
           "name": "國內外一般消費 1%",
-          "notes": "國內外一般消費＝「國內外一般刷卡交易，不含本行不回饋交易項目」；計劃沒有限制付款方式（LINE Pay 綁卡支付也算）。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「限以中國信託 LINE Pay 卡完成綁定臺灣 LINE Pay 帳號者方可參加本活動」）。分期交易沒有回饋。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。這些國家的網路消費仍算，由「歐洲部分國家網路消費 1%」計算。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 LINE Pay 卡回饋計劃與國外實體商店加碼條款官網尚未公布（現行計劃「適用期間自民國115年1月1日起至民國115年12月31日止」）。 No cap (FAQ: 「中國信託 LINE Pay 卡主打國內一般、國外實體消費無上限」). Points are LINE POINTS credited about 5 business days after posting; the bank values one point at NT$1 when clawing back (「本行將以1點等同於1元之比例」).",
+          "notes": "國內外一般消費＝「國內外一般刷卡交易，不含本行不回饋交易項目」；計劃沒有限制付款方式（LINE Pay 綁卡支付也算）。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「限以中國信託 LINE Pay 卡完成綁定臺灣 LINE Pay 帳號者方可參加本活動」）。分期交易沒有回饋。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。這些國家的網路消費仍算，由「歐洲部分國家網路消費 1%」計算。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期計劃到 2026/12/31 為止。 No cap (FAQ: 「中國信託 LINE Pay 卡主打國內一般、國外實體消費無上限」). Points are LINE POINTS credited about 5 business days after posting; the bank values one point at NT$1 when clawing back (「本行將以1點等同於1元之比例」).",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
@@ -8408,7 +8408,7 @@
           "id": "linepay-eu-online-1-2026",
           "kind": "percentage",
           "name": "歐洲部分國家網路消費 1%",
-          "notes": "不回饋交易項目只排除歐盟 27 國＋英國、冰島、列支敦斯登、挪威的「實體商店之消費」，在這些國家的網路消費照國內外一般消費 1% 計算（App 依網路交易判斷）。其他條件同「國內外一般消費 1%」。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「限以中國信託 LINE Pay 卡完成綁定臺灣 LINE Pay 帳號者方可參加本活動」）。分期交易沒有回饋。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 LINE Pay 卡回饋計劃與國外實體商店加碼條款官網尚未公布（現行計劃「適用期間自民國115年1月1日起至民國115年12月31日止」）。 No cap.",
+          "notes": "不回饋交易項目只排除歐盟 27 國＋英國、冰島、列支敦斯登、挪威的「實體商店之消費」，在這些國家的網路消費照國內外一般消費 1% 計算（App 依網路交易判斷）。其他條件同「國內外一般消費 1%」。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「限以中國信託 LINE Pay 卡完成綁定臺灣 LINE Pay 帳號者方可參加本活動」）。分期交易沒有回饋。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期計劃到 2026/12/31 為止。 No cap.",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
@@ -8709,7 +8709,7 @@
           "id": "linepay-foreign-instore-1_8-2026h2",
           "kind": "percentage",
           "name": "國外實體商店加碼 1.8%",
-          "notes": "國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay於實體商店支付)」；網路交易、條碼支付、第三方支付不算（LINE Pay 公告的韓國指定商店掃碼例外，App 不估）。限信用卡，LINE Pay 簽帳金融卡在國外只有 1%。常見問題寫「國外實體商店加碼排除歐盟及本行不回饋項目」。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「限以中國信託 LINE Pay 卡完成綁定臺灣 LINE Pay 帳號者方可參加本活動」）。分期交易沒有回饋。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 LINE Pay 卡回饋計劃與國外實體商店加碼條款官網尚未公布（現行計劃「適用期間自民國115年1月1日起至民國115年12月31日止」）。 Total 2.8% = general 1% + this 1.8%. No cap (FAQ: 「中國信託 LINE Pay 信用卡於國外實體商店消費最高可享 2.8% 回饋無上限」).",
+          "notes": "國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay於實體商店支付)」；網路交易、條碼支付、第三方支付不算（LINE Pay 公告的韓國指定商店掃碼例外，App 不估）。限信用卡，LINE Pay 簽帳金融卡在國外只有 1%。常見問題寫「國外實體商店加碼排除歐盟及本行不回饋項目」。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「限以中國信託 LINE Pay 卡完成綁定臺灣 LINE Pay 帳號者方可參加本活動」）。分期交易沒有回饋。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期計劃到 2026/12/31 為止。 Total 2.8% = general 1% + this 1.8%. No cap (FAQ: 「中國信託 LINE Pay 信用卡於國外實體商店消費最高可享 2.8% 回饋無上限」).",
           "paymentHint": "實體卡或 Apple Pay 在店內刷；條碼支付、第三方支付不算",
           "period": {
             "dateBasis": "transactionDate",
@@ -8722,11 +8722,696 @@
             "end": "2026-12-31",
             "start": "2026-07-01"
           }
+        },
+        {
+          "eligibility": {
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "regions": [
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AX",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BL",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GF",
+              "GG",
+              "GH",
+              "GI",
+              "GL",
+              "GM",
+              "GN",
+              "GP",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IM",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JE",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MF",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MQ",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NC",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PF",
+              "PG",
+              "PH",
+              "PK",
+              "PM",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RE",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TF",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TW",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WF",
+              "WS",
+              "XK",
+              "YE",
+              "YT",
+              "ZA",
+              "ZM",
+              "ZW"
+            ],
+            "userConditions": [
+              {
+                "id": "linepay-bound",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外實體商店信用卡2.8%｜國內外一般消費1%",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於部分歐洲地區國家(即奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含 7-11、全家、萊爾富、OK 超商之實體門市或線上商城)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "LINE Pay卡 LINE POINTS回饋計劃適用期間自2027/1/1起至2027/12/31止。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "LINE Pay卡 LINE POINTS回饋計劃適用期間自2027/1/1起至2027/12/31止。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "linepay-general-1-2027",
+          "kind": "percentage",
+          "name": "國內外一般消費 1%",
+          "notes": "國內外一般消費＝「國內外一般刷卡交易，不含本行不回饋交易項目」；計劃沒有限制付款方式（LINE Pay 綁卡支付也算）。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「並限以中國信託LINE Pay卡完成綁定有效臺灣LINE Pay帳號，方可參加本活動」）。分期交易沒有回饋。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。這些國家的網路消費仍算，由「歐洲部分國家網路消費 1%」計算。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/12/31，之後的條款官網還沒公布。 No cap (FAQ: 「中國信託 LINE Pay 卡主打國內一般、國外實體消費無上限」). Points are LINE POINTS credited about 5 business days after posting; the bank values one point at NT$1 when clawing back (「本行將以1點等同於1元之比例」). 2027 plan (notice page) and the 116 年度不回饋交易項目 PDF (source 6) read 2026-12-31; exclusions unchanged.",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "eligibility": {
+            "channels": [
+              "online"
+            ],
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "regions": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "GB",
+              "IS",
+              "LI",
+              "NO"
+            ],
+            "userConditions": [
+              {
+                "id": "linepay-bound",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外實體商店信用卡2.8%｜國內外一般消費1%",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含 7-11、全家、萊爾富、OK 超商之實體門市或線上商城)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.channels",
+              "quote": "於部分歐洲地區國家(即奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "LINE Pay卡 LINE POINTS回饋計劃適用期間自2027/1/1起至2027/12/31止。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "LINE Pay卡 LINE POINTS回饋計劃適用期間自2027/1/1起至2027/12/31止。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "linepay-eu-online-1-2027",
+          "kind": "percentage",
+          "name": "歐洲部分國家網路消費 1%",
+          "notes": "不回饋交易項目只排除歐盟 27 國＋英國、冰島、列支敦斯登、挪威的「實體商店之消費」，在這些國家的網路消費照國內外一般消費 1% 計算（App 依網路交易判斷）。其他條件同「國內外一般消費 1%」。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「並限以中國信託LINE Pay卡完成綁定有效臺灣LINE Pay帳號，方可參加本活動」）。分期交易沒有回饋。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/12/31，之後的條款官網還沒公布。 No cap. 2027 plan (notice page) and the 116 年度不回饋交易項目 PDF (source 6) read 2026-12-31; exclusions unchanged.",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "linepay-foreign-instore",
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay"
+            ],
+            "regions": [
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AX",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BL",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GF",
+              "GG",
+              "GH",
+              "GI",
+              "GL",
+              "GM",
+              "GN",
+              "GP",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IM",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JE",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MF",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MQ",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NC",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PF",
+              "PG",
+              "PH",
+              "PK",
+              "PM",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RE",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TF",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WF",
+              "WS",
+              "XK",
+              "YE",
+              "YT",
+              "ZA",
+              "ZM",
+              "ZW"
+            ],
+            "userConditions": [
+              {
+                "id": "linepay-bound",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外實體商店加碼最高2.8%回饋(含國內外一般消費1%+國外實體商店加碼1.8%)",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.paymentMethods",
+              "quote": "刷卡消費交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易（包括以實體卡、Apple Pay、Google Pay、Samsung Pay於實體商店支付）",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "※國外實體商店加碼排除歐盟及本行不回饋項目，活動詳情依本行官網公告為準。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於部分歐洲地區國家(即奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含 7-11、全家、萊爾富、OK 超商之實體門市或線上商城)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 6
+            },
+            {
+              "field": "window.start",
+              "quote": "本加碼活動辦法期間：LINE Pay信用卡自2027/1/1至2027/12/31止，LINE Pay簽帳金融卡自2027/1/1至2027/6/30止。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "本加碼活動辦法期間：LINE Pay信用卡自2027/1/1至2027/12/31止，LINE Pay簽帳金融卡自2027/1/1至2027/6/30止。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "linepay-foreign-instore-1_8-2027",
+          "kind": "percentage",
+          "name": "國外實體商店加碼 1.8%",
+          "notes": "國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay於實體商店支付)」；網路交易、條碼支付、第三方支付不算（LINE Pay 公告的韓國指定商店掃碼例外，App 不估）。限信用卡，LINE Pay 簽帳金融卡在國外只有 1%。常見問題寫「國外實體商店加碼排除歐盟及本行不回饋項目」。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要卡片綁定臺灣 LINE Pay 帳號才會入點（「並限以中國信託LINE Pay卡完成綁定有效臺灣LINE Pay帳號，方可參加本活動」）。分期交易沒有回饋。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/12/31，之後的條款官網還沒公布。 Total 2.8% = general 1% + this 1.8%. No cap (FAQ: 「中國信託 LINE Pay 信用卡於國外實體商店消費最高可享 2.8% 回饋無上限」). 2027 plan (notice page) and the 116 年度不回饋交易項目 PDF (source 6) read 2026-12-31; exclusions unchanged.",
+          "paymentHint": "實體卡或 Apple Pay 在店內刷；條碼支付、第三方支付不算",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.018,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-12-31",
+            "start": "2027-01-01"
+          }
         }
       ],
       "name": "中國信託LINE Pay卡",
       "network": "Visa",
-      "notes": "【把關重點】(1) 國外實體商店 2.8%（一般 1% + 加碼 1.8%）無上限，限信用卡，到 2026/12/31；2027 年回饋計劃與加碼官網尚未公布。(2) 點數要卡片綁定臺灣 LINE Pay 帳號才會入點（LINE POINTS，退貨扣點不足時以 1 點＝1 元收取）。(3) 國外 1.8% 只算實體商店面對面交易（實體卡、Apple Pay）；國外網購只有 1%。(4) 中信不回饋項目：便利商店（沒限定台灣）、儲值（Suica 等）、歐盟 27 國＋英國、冰島、列支敦斯登、挪威的實體商店。(5) 國外交易手續費 1.5%（Visa 1% + 中信 0.5%），國外以新臺幣交易也收。(6) 分期交易沒有回饋。 Foreign fee 1.5% = network 1% + CTBC 0.5%: 「加計發卡機構應向各該國際組織給付之手續費，及發卡機構以交易金額之0.5%計算之國外交易服務費後結付」 and the network table 「VISA 1% 1% MasterCard 1% 1%」 (TWD purchases abroad or with a foreign acquirer are charged too). Rounding: 「以刷卡金額乘以回饋率後計算後四捨五入至整數入點」 (example 「2,580*(1%+1.8%)=72點」), so round per transaction. Re-read 2026-12-25: minisite index, 回饋計劃, FAQ, 脆自遊 (curl); finances and 不回饋交易項目 (Chrome). The 不回饋交易項目 page is headed 「116年度不回饋交易項目」 but its text still says 「自民國115/1/1起至115/12/31(含)止」.",
+      "notes": "【把關重點】(1) 國外實體商店 2.8%（一般 1% + 加碼 1.8%）無上限，限信用卡；2027 年計劃已公布，同樣是 1% + 1.8%，信用卡到 2027/12/31（簽帳金融卡到 2027/6/30）。(2) 點數要卡片綁定臺灣 LINE Pay 帳號才會入點（LINE POINTS，退貨扣點不足時以 1 點＝1 元收取）。(3) 國外 1.8% 只算實體商店面對面交易（實體卡、Apple Pay）；國外網購只有 1%。(4) 中信不回饋項目：便利商店（沒限定台灣）、儲值（Suica 等）、歐盟 27 國＋英國、冰島、列支敦斯登、挪威的實體商店。(5) 國外交易手續費 1.5%（Visa 1% + 中信 0.5%），國外以新臺幣交易也收。(6) 分期交易沒有回饋。 Foreign fee 1.5% = network 1% + CTBC 0.5%: 「加計發卡機構應向各該國際組織給付之手續費，及發卡機構以交易金額之0.5%計算之國外交易服務費後結付」 and the network table 「VISA 1% 1% MasterCard 1% 1%」 (TWD purchases abroad or with a foreign acquirer are charged too). Rounding: 「以刷卡金額乘以回饋率後計算後四捨五入至整數入點」 (example 「2,580*(1%+1.8%)=72點」), so round per transaction. Re-read 2026-12-25: minisite index, 回饋計劃, FAQ, 脆自遊 (curl); finances and 不回饋交易項目 (Chrome). The 不回饋交易項目 page is headed 「116年度不回饋交易項目」 but its text still says 「自民國115/1/1起至115/12/31(含)止」. Re-read 2026-12-31: 2027 回饋計劃 and FAQ (watch snapshots), 116 年度不回饋交易項目 PDF (curl, same 14 exclusions as 115).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -8740,38 +9425,43 @@
       "shortName": "LINE Pay",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託LINE Pay卡 活動網站首頁",
           "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/index.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
-          "title": "中國信託LINE Pay卡：回饋計劃（115年回饋計劃與行銷加碼）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "中國信託LINE Pay卡：回饋計劃（2027 年回饋計劃與國外實體商店加碼）",
           "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託LINE Pay卡：常見問題",
           "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/faq.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託LINE Pay卡：脆自遊（旅遊與國外實體店活動）",
           "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託 信用卡/放款財務資訊（國外交易手續費）",
           "url": "https://www.ctbcbank.com/twrbo/zh_tw/index/ctbc_aboutCTBC/ctbc_legal/ctbc_finances.html?targetTab=ctbc_finances_tab2"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託 不回饋交易項目（115/1/1–115/12/31）",
           "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_feedback/cc_nofeedback.html"
+        },
+        {
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "中國信託 116 年度不回饋交易項目（116/1/1–116/12/31，PDF）",
+          "url": "https://www.ctbcbank.com/content/dam/twrbo/pdf/creditcard/116_Non_FeedbackProgram.pdf"
         }
       ],
       "unmodelledBenefits": [
-        "2026/10/1–12/31 不限國別國外實體店再加碼 2.2%（合計 5%）：需在中信活動登錄平台登錄（每週二 00:00 開放 3,000 名），完成登錄後的消費才算；加碼部分活動期間每歸戶上限 450 點，「2.2%加碼回饋限量20,000名，如額滿將不再提供回饋」，請款入帳日須在 2027/1/20 前，加碼點數 2027/2/25 起陸續入點。未列入估算：回饋名額依消費先後排序（得獎名額限制），模型無法表達。",
+        "2027/1/1–3/31 不限國別國外實體消費最高 LINE POINTS 5%（需登錄；常見問題：「2027/1/1-2027/3/31不限國別國外實體消費最高享 LINE POINTS 5%(需登錄)」）：活動辦法官網還沒公布（脆自遊頁仍是 2026 年的活動）；上一期（2026/10/1–12/31）是限量 20,000 名、完成登錄後的消費才算、加碼每歸戶上限 450 點。未列入估算。",
         "旅遊平台加碼（Hotels.com 最高 16%、KKday、Klook、Trip.com、Airbnb、易遊網、完美行滑雪等）：要走指定網頁、輸入代碼、登錄或限量，多數活動到 2026/12/31，App 不估。",
         "國內百大品牌商店加碼（最高 16%）、一卡通搭大眾運輸 1%、新戶首刷禮：國內消費或限新戶，不在日本旅遊估算內。"
       ],
@@ -8792,7 +9482,7 @@
       },
       "id": "ctbc-uniopen",
       "issuer": "中國信託",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-31",
       "layers": [
         {
           "eligibility": {
@@ -8839,7 +9529,7 @@
           "id": "uniopen-domestic-1-2026q4",
           "kind": "percentage",
           "name": "國內一般消費 1%",
-          "notes": "國內一般消費＝「國內一般刷卡交易，不含本行不回饋交易項目」；國外一般消費的定義包含「交易幣別為外幣」，所以在台灣以外幣計價的交易算國外 2%（另一層）。官網沒寫清楚：共同排除項目列了便利商店，但 uniopen 官網範例裡統一超商消費有算進國內一般消費 1%，照官網範例國內便利商店不排除。繳稅、學費、全聯、電信費、儲值、分期等不回饋；計劃沒有限制付款方式。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 uniopen 國內外回饋條款官網尚未公布（現行活動到 2026/12/31）。 No cap.",
+          "notes": "國內一般消費＝「國內一般刷卡交易，不含本行不回饋交易項目」；國外一般消費的定義包含「交易幣別為外幣」，所以在台灣以外幣計價的交易算國外 2%（另一層）。官網沒寫清楚：共同排除項目列了便利商店，但 uniopen 官網範例裡統一超商消費有算進國內一般消費 1%，照官網範例國內便利商店不排除。繳稅、學費、全聯、電信費、儲值、分期等不回饋；計劃沒有限制付款方式。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期活動到 2026/12/31 為止。 No cap.",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
@@ -9132,7 +9822,7 @@
           "id": "uniopen-foreign-2-2026q4",
           "kind": "percentage",
           "name": "國外一般消費 2%",
-          "notes": "國外一般消費＝外幣交易或交易國別不是台灣（實體與網路都算），「不含本行不回饋交易項目，不回饋交易項目請依 uniopen 聯名卡回饋計劃辦理」；計劃沒有限制付款方式。用 Agoda、Booking.com 等訂房若以新臺幣在台灣請款，就只算國內 1%。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。這些國家的網路消費仍算，由「歐洲部分國家網路消費 2%」計算。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 uniopen 國內外回饋條款官網尚未公布（現行活動到 2026/12/31）。 No cap (「國外一般消費2%」「回饋無上限」). Total, not on top of the domestic 1%.",
+          "notes": "國外一般消費＝外幣交易或交易國別不是台灣（實體與網路都算），「不含本行不回饋交易項目，不回饋交易項目請依 uniopen 聯名卡回饋計劃辦理」；計劃沒有限制付款方式。用 Agoda、Booking.com 等訂房若以新臺幣在台灣請款，就只算國內 1%。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。這些國家的網路消費仍算，由「歐洲部分國家網路消費 2%」計算。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期活動到 2026/12/31 為止。 No cap (「國外一般消費2%」「回饋無上限」). Total, not on top of the domestic 1%.",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
@@ -9236,7 +9926,7 @@
           "id": "uniopen-foreign-2-eu-online-2026q4",
           "kind": "percentage",
           "name": "歐洲部分國家網路消費 2%",
-          "notes": "共同排除項目只排除歐盟 27 國＋英國、冰島、列支敦斯登、挪威的「實體商店之消費」，在這些國家的網路消費照國外一般消費 2% 計算（App 依網路交易判斷）。其他條件同「國外一般消費 2%」。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 uniopen 國內外回饋條款官網尚未公布（現行活動到 2026/12/31）。 No cap.",
+          "notes": "共同排除項目只排除歐盟 27 國＋英國、冰島、列支敦斯登、挪威的「實體商店之消費」，在這些國家的網路消費照國外一般消費 2% 計算（App 依網路交易判斷）。其他條件同「國外一般消費 2%」。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期活動到 2026/12/31 為止。 No cap.",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
@@ -9310,7 +10000,7 @@
           "id": "uniopen-foreign-2-twfx-2026q4",
           "kind": "percentage",
           "name": "台灣外幣交易 2%",
-          "notes": "國外一般消費的定義是「交易幣別為外幣，或交易國別非臺灣之實體與線上交易」，所以在台灣以外幣計價的交易也算國外一般消費 2%。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 uniopen 國內外回饋條款官網尚未公布（現行活動到 2026/12/31）。 No cap.",
+          "notes": "國外一般消費的定義是「交易幣別為外幣，或交易國別非臺灣之實體與線上交易」，所以在台灣以外幣計價的交易也算國外一般消費 2%。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期活動到 2026/12/31 為止。 No cap.",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
@@ -9611,7 +10301,7 @@
           "id": "uniopen-foreign-instore-1-2026q4",
           "kind": "percentage",
           "name": "國外實體商店加碼 1%",
-          "notes": "國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay 於實體商店支付)」；網路交易、條碼支付、第三方支付不算。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：2027 年的 uniopen 國內外回饋條款官網尚未公布（現行活動到 2026/12/31）。 No cap (「國外實體商店消費加碼1%」「回饋無上限」); 2% + 1% = 3% for foreign physical stores.",
+          "notes": "國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay 於實體商店支付)」；網路交易、條碼支付、第三方支付不算。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。這期活動到 2026/12/31 為止。 No cap (「國外實體商店消費加碼1%」「回饋無上限」); 2% + 1% = 3% for foreign physical stores.",
           "paymentHint": "實體卡或 Apple Pay 在店內刷；條碼支付、第三方支付不算",
           "period": {
             "dateBasis": "transactionDate",
@@ -9922,7 +10612,7 @@
           "id": "uniopen-foreign-instore-8-2026q4",
           "kind": "percentage",
           "name": "國外實體商店再加碼 8%",
-          "notes": "陷阱：每戶每月上限 500 點（「國外實體商店消費再加碼8% (每戶回饋上限500點/月)」），月份以消費日 1 日至月底計，且「次月5日前商店完成請款」；月底的消費若商店晚請款就沒有 8%。加碼點數於消費月月底加計 30 天內撥入已連結的 uniopen 會員帳號。國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay 於實體商店支付)」；網路交易、條碼支付、第三方支付不算。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。陷阱：2027 年的 uniopen 國內外回饋條款官網尚未公布（現行活動到 2026/12/31）。 Cap quote joins two consecutive lines of the product page; the minisite shows 「國外實體商店消費加碼 8% (每月回饋上限500點)」. 2% + 1% + 8% = 11%.",
+          "notes": "陷阱：每戶每月上限 500 點（「國外實體商店消費再加碼8% (每戶回饋上限500點/月)」），月份以消費日 1 日至月底計，且「次月5日前商店完成請款」；月底的消費若商店晚請款就沒有 8%。加碼點數於消費月月底加計 30 天內撥入已連結的 uniopen 會員帳號。國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay 於實體商店支付)」；網路交易、條碼支付、第三方支付不算。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。這期活動到 2026/12/31 為止。 Cap quote joins two consecutive lines of the product page; the minisite shows 「國外實體商店消費加碼 8% (每月回饋上限500點)」. 2% + 1% + 8% = 11%.",
           "paymentHint": "實體卡或 Apple Pay 在店內刷；條碼支付、第三方支付不算",
           "period": {
             "dateBasis": "transactionDate",
@@ -9935,11 +10625,1153 @@
             "end": "2026-12-31",
             "start": "2026-09-01"
           }
+        },
+        {
+          "eligibility": {
+            "originalCurrencies": [
+              "TWD"
+            ],
+            "regions": [
+              "TW"
+            ],
+            "userConditions": [
+              {
+                "id": "uniopen-linked",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "*國內一般消費1%(回饋無上限)",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "為取得刷卡OPENPOINT回饋，請務必於核卡後完成連結uniopen會員，回饋之OPENPOINT以OPENPOINT APP揭露為準，若回饋時已解除uniopen會員連結將無法取得回饋。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.originalCurrencies",
+              "quote": "國外一般消費定義:國外一般刷卡交易(指交易幣別為外幣，或交易國別非臺灣之實體與線上交易)。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "國內一般消費、統一企業集團消費加碼、統一企業集團消費達檻加碼及icash Pay加碼之活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國內一般消費、統一企業集團消費加碼、統一企業集團消費達檻加碼及icash Pay加碼之活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "uniopen-domestic-1-2027h1",
+          "kind": "percentage",
+          "name": "國內一般消費 1%",
+          "notes": "國內一般消費＝「國內一般刷卡交易，不含本行不回饋交易項目」；國外一般消費的定義包含「交易幣別為外幣」，所以在台灣以外幣計價的交易算國外 2%（另一層）。官網沒寫清楚：共同排除項目列了便利商店，但 uniopen 官網範例裡統一超商消費有算進國內一般消費 1%，照官網範例國內便利商店不排除。繳稅、學費、全聯、電信費、儲值、分期等不回饋；計劃沒有限制付款方式。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 No cap.",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "eligibility": {
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "regions": [
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AX",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BL",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GF",
+              "GG",
+              "GH",
+              "GI",
+              "GL",
+              "GM",
+              "GN",
+              "GP",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IM",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JE",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MF",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MQ",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NC",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PF",
+              "PG",
+              "PH",
+              "PK",
+              "PM",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RE",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TF",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WF",
+              "WS",
+              "XK",
+              "YE",
+              "YT",
+              "ZA",
+              "ZM",
+              "ZW"
+            ],
+            "userConditions": [
+              {
+                "id": "uniopen-linked",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外一般消費2%",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "國外一般消費定義:國外一般刷卡交易(指交易幣別為外幣，或交易國別非臺灣之實體與線上交易)。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於部分歐洲地區國家(即奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "為取得刷卡OPENPOINT回饋，請務必於核卡後完成連結uniopen會員，回饋之OPENPOINT以OPENPOINT APP揭露為準，若回饋時已解除uniopen會員連結將無法取得回饋。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.start",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "uniopen-foreign-2-2027h1",
+          "kind": "percentage",
+          "name": "國外一般消費 2%",
+          "notes": "國外一般消費＝外幣交易或交易國別不是台灣（實體與網路都算），「不含本行不回饋交易項目，不回饋交易項目請依 uniopen 聯名卡回饋計劃辦理」；計劃沒有限制付款方式。用 Agoda、Booking.com 等訂房若以新臺幣在台灣請款，就只算國內 1%。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。這些國家的網路消費仍算，由「歐洲部分國家網路消費 2%」計算。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 No cap (「國外一般消費2%」「回饋無上限」). Total, not on top of the domestic 1%.",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.02,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "eligibility": {
+            "channels": [
+              "online"
+            ],
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "regions": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "GB",
+              "IS",
+              "LI",
+              "NO"
+            ],
+            "userConditions": [
+              {
+                "id": "uniopen-linked",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外一般消費2%",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "為取得刷卡OPENPOINT回饋，請務必於核卡後完成連結uniopen會員，回饋之OPENPOINT以OPENPOINT APP揭露為準，若回饋時已解除uniopen會員連結將無法取得回饋。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.channels",
+              "quote": "於部分歐洲地區國家(即奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "window.start",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "uniopen-foreign-2-eu-online-2027h1",
+          "kind": "percentage",
+          "name": "歐洲部分國家網路消費 2%",
+          "notes": "共同排除項目只排除歐盟 27 國＋英國、冰島、列支敦斯登、挪威的「實體商店之消費」，在這些國家的網路消費照國外一般消費 2% 計算（App 依網路交易判斷）。其他條件同「國外一般消費 2%」。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 No cap.",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.02,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "eligibility": {
+            "excludeOriginalCurrencies": [
+              "TWD"
+            ],
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "regions": [
+              "TW"
+            ],
+            "userConditions": [
+              {
+                "id": "uniopen-linked",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外一般消費2%",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "為取得刷卡OPENPOINT回饋，請務必於核卡後完成連結uniopen會員，回饋之OPENPOINT以OPENPOINT APP揭露為準，若回饋時已解除uniopen會員連結將無法取得回饋。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "eligibility.excludeOriginalCurrencies",
+              "quote": "國外一般消費定義:國外一般刷卡交易(指交易幣別為外幣，或交易國別非臺灣之實體與線上交易)。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "uniopen-foreign-2-twfx-2027h1",
+          "kind": "percentage",
+          "name": "台灣外幣交易 2%",
+          "notes": "國外一般消費的定義是「交易幣別為外幣，或交易國別非臺灣之實體與線上交易」，所以在台灣以外幣計價的交易也算國外一般消費 2%。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 No cap.",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.02,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "uniopen-foreign-instore-1",
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay"
+            ],
+            "regions": [
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AX",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BL",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GF",
+              "GG",
+              "GH",
+              "GI",
+              "GL",
+              "GM",
+              "GN",
+              "GP",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IM",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JE",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MF",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MQ",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NC",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PF",
+              "PG",
+              "PH",
+              "PK",
+              "PM",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RE",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TF",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WF",
+              "WS",
+              "XK",
+              "YE",
+              "YT",
+              "ZA",
+              "ZM",
+              "ZW"
+            ],
+            "userConditions": [
+              {
+                "id": "uniopen-linked",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國外實體商店消費加碼1%",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.paymentMethods",
+              "quote": "國外實體商店消費認定：該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay 於實體商店支付)；網路交易、條碼支付或第三方支付恕不列入消費計算。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於部分歐洲地區國家(即奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "為取得刷卡OPENPOINT回饋，請務必於核卡後完成連結uniopen會員，回饋之OPENPOINT以OPENPOINT APP揭露為準，若回饋時已解除uniopen會員連結將無法取得回饋。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.start",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "uniopen-foreign-instore-1-2027h1",
+          "kind": "percentage",
+          "name": "國外實體商店加碼 1%",
+          "notes": "國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay 於實體商店支付)」；網路交易、條碼支付、第三方支付不算。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。官網沒寫清楚：活動期間看消費日還是請款日，照字面以消費日（活動期間內的消費）計。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 No cap (「國外實體商店消費加碼1%」「回饋無上限」); 2% + 1% = 3% for foreign physical stores.",
+          "paymentHint": "實體卡或 Apple Pay 在店內刷；條碼支付、第三方支付不算",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "uniopen-foreign-instore-8",
+          "cap": {
+            "limit": 400,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "merchants": {
+              "exclude": [
+                "ctbc-convenience-excluded",
+                "transit-topup"
+              ]
+            },
+            "paymentMethods": [
+              "physicalCard",
+              "applePay"
+            ],
+            "regions": [
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AX",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BL",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GF",
+              "GG",
+              "GH",
+              "GI",
+              "GL",
+              "GM",
+              "GN",
+              "GP",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IM",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JE",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MF",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MQ",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NC",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PF",
+              "PG",
+              "PH",
+              "PK",
+              "PM",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RE",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TF",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WF",
+              "WS",
+              "XK",
+              "YE",
+              "YT",
+              "ZA",
+              "ZM",
+              "ZW"
+            ],
+            "userConditions": [
+              {
+                "id": "uniopen-linked",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "eligibility.regions",
+              "quote": "於部分歐洲地區國家(即奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.merchants",
+              "quote": "儲值卡、儲值金(含自動儲值)。",
+              "sourceIndex": 2
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "為取得刷卡OPENPOINT回饋，請務必於核卡後完成連結uniopen會員，回饋之OPENPOINT以OPENPOINT APP揭露為準，若回饋時已解除uniopen會員連結將無法取得回饋。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.start",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "window.end",
+              "quote": "國外一般消費、國外實體商店消費及國外實體商店消費加碼活動期間為2027/01/01-2027/06/30。",
+              "sourceIndex": 1
+            },
+            {
+              "field": "rate",
+              "quote": "國外實體商店消費再加碼3%",
+              "sourceIndex": 0
+            },
+            {
+              "field": "cap.limit",
+              "quote": "國外實體商店消費再加碼3% (每戶回饋上限400點/月)",
+              "sourceIndex": 0
+            },
+            {
+              "field": "period",
+              "quote": "參加國外實體商店消費加碼活動每月回饋上限計算方式為每月1日至月底日，且次月10日前商店完成請款。",
+              "sourceIndex": 1
+            }
+          ],
+          "id": "uniopen-foreign-instore-3-2027h1",
+          "kind": "percentage",
+          "name": "國外實體商店再加碼 3%",
+          "notes": "陷阱：每戶每月上限 400 點（「國外實體商店消費再加碼3% (每戶回饋上限400點/月)」），月份以消費日 1 日至月底計，且「次月10日前商店完成請款」；月底的消費若商店晚請款就沒有 3%。加碼點數於消費月月底加計 30 天內撥入已連結的 uniopen 會員帳號。國外實體商店消費＝「該筆交易請款時，消費地或商店登記之國別碼於國外(非台灣)，且須為面對面交易(包括以實體卡、Apple Pay、Google Pay、Samsung Pay 於實體商店支付)」；網路交易、條碼支付、第三方支付不算。陷阱：中信不回饋交易項目排除「於部分歐洲地區國家(即奧地利、…英國、冰島、列支敦斯登及挪威等國家之消費)實體商店之消費」（歐盟 27 國＋英國、冰島、列支敦斯登、挪威）。官網沒寫清楚：清單只列國家名，沒提這些國家的海外領地，照字面只排除所列國家本身。官網沒寫清楚：不回饋交易項目寫「便利商店消費(含7-11、全家、萊爾富、OK超商之實體門市或線上商城)」，沒限定台灣，照字面日本 7-Eleven、全家、LAWSON 等便利商店也不回饋；「儲值卡、儲值金(含自動儲值)」也不回饋，Suica／PASMO／ICOCA 儲值不算。點數要在中信銀行 APP 完成 uniopen 會員連結（手機號碼一致）才會撥入；「若回饋時已解除uniopen會員連結將無法取得回饋」。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 Cap quote joins two consecutive lines of the product page; the minisite shows 「國外實體商店消費加碼 3% (每月回饋上限400點)」. 2% + 1% + 3% = 6%. Same campaign as the 2026 Q4 8% re-bonus (campaignId kept).",
+          "paymentHint": "實體卡或 Apple Pay 在店內刷；條碼支付、第三方支付不算",
+          "period": {
+            "dateBasis": "transactionDate",
+            "type": "calendarMonth"
+          },
+          "rate": 0.03,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
         }
       ],
       "name": "uniopen聯名卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 國外一般 2%、國外實體商店 3%（2% + 1%）無上限，國外實體再加碼 8% 每戶每月上限 500 點，最高 11%；全部活動到 2026/12/31，2027 年條款官網尚未公布。(2) 8% 加碼每月以消費日 1 日至月底計，商店要在次月 5 日前請款。(3) 所有 OPENPOINT 都要在中信銀行 APP 完成 uniopen 會員連結才會撥入（OPENPOINT 1 點可折抵 1 元）。(4) 中信共同排除項目：便利商店（沒限定台灣）、儲值（Suica 等）、歐盟 27 國＋英國、冰島、列支敦斯登、挪威的實體商店。(5) 國外交易手續費 1.5%（Mastercard 1% + 中信 0.5%），國外以新臺幣交易也收。(6) 分期交易沒有回饋。 Foreign fee 1.5% = network 1% + CTBC 0.5%: 「加計發卡機構應向各該國際組織給付之手續費，及發卡機構以交易金額之0.5%計算之國外交易服務費後結付」 and the network table 「VISA 1% 1% MasterCard 1% 1%」. Points: 「單筆刷卡消費點數計算四捨五入至小數點第二位(第三位四捨五入)」, so no rounding to whole points; 「每 1點OPENPOINT 可折抵 1元」. Re-read 2026-12-25: product page, minisite (curl); 回饋計劃／共同排除項目, finances and 不回饋交易項目 (Chrome).",
+      "notes": "【把關重點】(1) 2027/1/1–6/30：國外一般 2%、國外實體商店 3%（2% + 1%）無上限，國外實體再加碼 3% 每戶每月上限 400 點，最高 6%（2026 年 9–12 月是加碼 8%、上限 500 點）；2027/7/1 起的條款官網還沒公布。(2) 3% 加碼每月以消費日 1 日至月底計，商店要在次月 10 日前請款。(3) 所有 OPENPOINT 都要在中信銀行 APP 完成 uniopen 會員連結才會撥入（OPENPOINT 1 點可折抵 1 元）。(4) 中信共同排除項目：便利商店（沒限定台灣）、儲值（Suica 等）、歐盟 27 國＋英國、冰島、列支敦斯登、挪威的實體商店。(5) 國外交易手續費 1.5%（Mastercard 1% + 中信 0.5%），國外以新臺幣交易也收。(6) 分期交易沒有回饋。 Foreign fee 1.5% = network 1% + CTBC 0.5%: 「加計發卡機構應向各該國際組織給付之手續費，及發卡機構以交易金額之0.5%計算之國外交易服務費後結付」 and the network table 「VISA 1% 1% MasterCard 1% 1%」. Points: 「單筆刷卡消費點數計算四捨五入至小數點第二位(第三位四捨五入)」, so no rounding to whole points; 「每 1點OPENPOINT 可折抵 1元」. Re-read 2026-12-25: product page, minisite (curl); 回饋計劃／共同排除項目, finances and 不回饋交易項目 (Chrome). Re-read 2026-12-31 (watch snapshots): product page, minisite and 2027 回饋計劃／共同排除項目 (same exclusions as 115).",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -9953,36 +11785,37 @@
       "shortName": "uniopen",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "uniopen聯名卡 - 中國信託（卡片特色與注意事項）",
           "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_product/cc_introduction_index/C_uniopen.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託 uniopen 聯名卡 活動網站（國內外回饋、旅遊優惠）",
           "url": "https://mkt.ctbcbank.com/long/creditcard/N2025052600033_01/index.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
-          "title": "中國信託uniopen聯名卡回饋計劃與共同排除項目（115年；OPENPOINT 撥付需完成 uniopen 會員連結）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "中國信託uniopen聯名卡回饋計劃與共同排除項目（2027/1/1–2027/12/31；OPENPOINT 撥付需完成 uniopen 會員連結）",
           "url": "https://mkt.ctbcbank.com/long/creditcard/N2025080100010_01/index.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託 信用卡/放款財務資訊（國外交易手續費）",
           "url": "https://www.ctbcbank.com/twrbo/zh_tw/index/ctbc_aboutCTBC/ctbc_legal/ctbc_finances.html?targetTab=ctbc_finances_tab2"
         },
         {
-          "retrievedAt": "2026-12-25T08:20:09+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "中國信託 不回饋交易項目（115/1/1–115/12/31）",
           "url": "https://www.ctbcbank.com/twrbo/zh_tw/cc_index/cc_feedback/cc_nofeedback.html"
         }
       ],
       "unmodelledBenefits": [
-        "統一企業集團加碼 2%（每戶每月上限 500 點）、踩點任務最高加碼 4%（每戶每月上限 500 點）、綁定 icash Pay 最高加碼 4%（每會員每月上限 150 點）：國內消費，不在日本旅遊估算內。",
+        "統一企業集團加碼 2%（每戶每月上限 300 點）、統一企業集團品牌當月累計滿 5,000 元加碼 100 點、綁定 icash Pay 單筆滿 199 元最高加碼 3%（每會員每月上限 150 點）（2027/1/1–6/30）：國內消費，不在日本旅遊估算內。",
         "Agoda 萬事達卡專屬頁訂房折扣（世界卡 12%、鈦金卡 8%，訂房至 2027/3/31、入住至 2027/6/30）與易遊網機票／訂房折扣碼（限 2027/6/30 前出發或入住，限量）：屬於折扣，不是刷卡回饋，App 不估。",
         "新卡禮／新戶禮與各項國內品牌優惠：限新戶或國內消費，不在日本旅遊估算內。",
-        "uniopen 綁定 Apple Pay 雙重禮（2026/12/23–2027/3/31，需先在中信銀 APP 領券）：首次綁定並完成首筆交易送 50 點（限量，每卡一次）；當月完成 5 筆 Apple Pay 日本實體商店交易送 50 點（限量，每卡每月一次，各期請款入帳期限 2027/2/12、3/10、4/10）。未列入估算：以交易筆數計、每月獎勵份額有限，模型無法表達。"
+        "uniopen 綁定 Apple Pay 雙重禮（2026/12/23–2027/3/31，需先在中信銀 APP 領券）：首次綁定並完成首筆交易送 50 點（限量，每卡一次）；當月完成 5 筆 Apple Pay 日本實體商店交易送 50 點（限量，每卡每月一次，各期請款入帳期限 2027/2/12、3/10、4/10）。未列入估算：以交易筆數計、每月獎勵份額有限，模型無法表達。",
+        "Trip.com（機票 3%、訂房 7%，單筆折扣上限 NT$800）、KKday、Klook 等 uniopen 專屬折扣碼（2027/1/1–6/30，多數限量）：屬於折扣，不是刷卡回饋，App 不估。"
       ],
       "userConditions": [
         {
@@ -13606,7 +15439,7 @@
       },
       "id": "rakuten-panda-j",
       "issuer": "台灣樂天信用卡",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-31",
       "layers": [
         {
           "campaignId": "pandaj-tw-base",
@@ -13650,7 +15483,7 @@
           "id": "pandaj-tw-0_5",
           "kind": "percentage",
           "name": "國內一般消費 0.5%",
-          "notes": "陷阱：優惠期間只到 2026/12/31，2027/1/1 起的回饋條款官網（Panda J 卡頁、最新優惠活動、最新消息）都還沒公告。一般消費（樂天「2026年一般消費定義公告」）不含：分期付款交易、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、機上或郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易。App 只能排除全聯。國內一般消費限台、澎、金、馬地區（含網站交易），商店國別不是 TW 或空白就不算。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 No cap (「國內一般消費均享0.5%無上限」). Domestic and overseas rewards are computed separately (「國內、海外消費刷卡金分別獨立計算」). Statement basis (posting date); rewards floor per transaction and are credited on the next statement.",
+          "notes": "這期優惠到 2026/12/31 為止。一般消費（樂天「2026年一般消費定義公告」）不含：分期付款交易、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、機上或郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易。App 只能排除全聯。國內一般消費限台、澎、金、馬地區（含網站交易），商店國別不是 TW 或空白就不算。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 No cap (「國內一般消費均享0.5%無上限」). Domestic and overseas rewards are computed separately (「國內、海外消費刷卡金分別獨立計算」). Statement basis (posting date); rewards floor per transaction and are credited on the next statement.",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -13714,7 +15547,7 @@
           "id": "pandaj-tw-designated-2_5",
           "kind": "percentage",
           "name": "國內指定通路加碼 2.5%",
-          "notes": "陷阱：優惠期間只到 2026/12/31，2027/1/1 起的回饋條款官網（Panda J 卡頁、最新優惠活動、最新消息）都還沒公告。每期帳單（正附卡合併）加碼上限 250 元，行動支付、航空、加油站、旅行社合計。帳單上的通路名稱要和樂天系統設定相符才有加碼，LINE Pay 的請款名稱要顯示「連加*」「連支*」「LINE PAY*」等，不符只有 0.5%（官網：「若名稱不符將僅提供一般消費回饋」）。航空公司限「透過航空公司購買之機票消費」。旅行社含機票、票券、訂房、旅遊行程。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 Designated channels (official list): 街口支付、LINE Pay；中華航空、長榮航空、星宇航空；台灣中油、全國加油站、台亞加油站、統一精工、福懋加油站、台灣糖業、山隆通運；雄獅旅遊、可樂旅遊、東南旅遊、五福旅遊、易遊網、易飛網、山富旅遊、鳳凰旅遊、百威旅遊、大興旅遊、長汎旅遊、康迅旅遊. Stacks on the 0.5% (最高 3%). Cap per household per statement (「最高NT250元/每歸戶每期帳單」), posting-date basis.",
+          "notes": "這期優惠到 2026/12/31 為止。每期帳單（正附卡合併）加碼上限 250 元，行動支付、航空、加油站、旅行社合計。帳單上的通路名稱要和樂天系統設定相符才有加碼，LINE Pay 的請款名稱要顯示「連加*」「連支*」「LINE PAY*」等，不符只有 0.5%（官網：「若名稱不符將僅提供一般消費回饋」）。航空公司限「透過航空公司購買之機票消費」。旅行社含機票、票券、訂房、旅遊行程。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 Designated channels (official list): 街口支付、LINE Pay；中華航空、長榮航空、星宇航空；台灣中油、全國加油站、台亞加油站、統一精工、福懋加油站、台灣糖業、山隆通運；雄獅旅遊、可樂旅遊、東南旅遊、五福旅遊、易遊網、易飛網、山富旅遊、鳳凰旅遊、百威旅遊、大興旅遊、長汎旅遊、康迅旅遊. Stacks on the 0.5% (最高 3%). Cap per household per statement (「最高NT250元/每歸戶每期帳單」), posting-date basis.",
           "paymentHint": "機票要向航空公司直接買；LINE Pay 帳單名稱要是「連加*」「連支*」「LINE PAY*」等",
           "period": {
             "dateBasis": "postingDate",
@@ -13970,7 +15803,7 @@
           "id": "pandaj-overseas-1_5",
           "kind": "percentage",
           "name": "海外一般消費 1.5%",
-          "notes": "陷阱：優惠期間只到 2026/12/31，2027/1/1 起的回饋條款官網（Panda J 卡頁、最新優惠活動、最新消息）都還沒公告。歐洲地區國家（歐盟 27 國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算一般消費，這些國家只算網站消費（另一層「歐洲網購」；官網：「惟歐盟地區網站消費回饋維持不變。」）。一般消費（樂天「2026年一般消費定義公告」）不含：分期付款交易、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、機上或郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易。海外消費要帳單上同時收了海外交易服務費才算；在國外以新臺幣結帳也算這 1.5%（不算日韓泰加碼）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 No cap (「海外一般消費均享1.5%無上限」).",
+          "notes": "這期優惠到 2026/12/31 為止。歐洲地區國家（歐盟 27 國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算一般消費，這些國家只算網站消費（另一層「歐洲網購」；官網：「惟歐盟地區網站消費回饋維持不變。」）。一般消費（樂天「2026年一般消費定義公告」）不含：分期付款交易、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、機上或郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易。海外消費要帳單上同時收了海外交易服務費才算；在國外以新臺幣結帳也算這 1.5%（不算日韓泰加碼）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 No cap (「海外一般消費均享1.5%無上限」).",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -14053,7 +15886,7 @@
           "id": "pandaj-overseas-1_5-europe-online",
           "kind": "percentage",
           "name": "海外一般消費 1.5%（歐洲網購）",
-          "notes": "陷阱：優惠期間只到 2026/12/31，2027/1/1 起的回饋條款官網（Panda J 卡頁、最新優惠活動、最新消息）都還沒公告。歐洲地區國家（歐盟 27 國、英國、冰島、列支敦斯登、挪威）只有網站消費算海外一般消費，實體商店不算。 Online-only twin of pandaj-overseas-1_5.",
+          "notes": "這期優惠到 2026/12/31 為止。歐洲地區國家（歐盟 27 國、英國、冰島、列支敦斯登、挪威）只有網站消費算海外一般消費，實體商店不算。 Online-only twin of pandaj-overseas-1_5.",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -14122,7 +15955,7 @@
           "id": "pandaj-jkt-2_5",
           "kind": "percentage",
           "name": "日韓泰當地實體消費加碼 2.5%",
-          "notes": "陷阱：優惠期間只到 2026/12/31，2027/1/1 起的回饋條款官網（Panda J 卡頁、最新優惠活動、最新消息）都還沒公告。每期帳單（正附卡合併）加碼上限 300 元，日本、韓國、泰國合計；超過只剩 1.5%。只限當地實體商店而且用當地貨幣（日本＝日幣）結帳；網路消費、刷新臺幣（DCC）都沒有這 2.5%。陷阱：商店晚請款落到不同期帳單時不合併計算（官網：「恕無法同時累計」）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 Stacks on the overseas 1.5% (最高 4%). Cap per household per statement (「最高NT300元/每歸戶每期帳單」), posting-date basis.",
+          "notes": "這期優惠到 2026/12/31 為止。每期帳單（正附卡合併）加碼上限 300 元，日本、韓國、泰國合計；超過只剩 1.5%。只限當地實體商店而且用當地貨幣（日本＝日幣）結帳；網路消費、刷新臺幣（DCC）都沒有這 2.5%。陷阱：商店晚請款落到不同期帳單時不合併計算（官網：「恕無法同時累計」）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 Stacks on the overseas 1.5% (最高 4%). Cap per household per statement (「最高NT300元/每歸戶每期帳單」), posting-date basis.",
           "paymentHint": "要在當地實體店用當地貨幣（日幣）結帳，不要選新臺幣（DCC）",
           "period": {
             "dateBasis": "postingDate",
@@ -14135,11 +15968,539 @@
             "end": "2026-12-31",
             "start": "2026-07-01"
           }
+        },
+        {
+          "campaignId": "pandaj-tw-base",
+          "eligibility": {
+            "merchants": {
+              "exclude": [
+                "rakuten-excluded-tw"
+              ]
+            },
+            "regions": [
+              "TW"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "國內一般消費均享0.5%無上限",
+              "sourceIndex": 0
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期Panda J卡(包含經典卡面及富士山限定卡面)之正、附卡所消費帳單金額合併歸戶計算，消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants.exclude",
+              "quote": "全聯福利中心/大全聯之線上及線下消費",
+              "sourceIndex": 3
+            },
+            {
+              "field": "window.start",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "pandaj-tw-0_5-2027h1",
+          "kind": "percentage",
+          "name": "國內一般消費 0.5%",
+          "notes": "陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。一般消費（樂天「2026年一般消費定義公告」）不含：分期付款交易、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、機上或郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易。App 只能排除全聯。國內一般消費限台、澎、金、馬地區（含網站交易），商店國別不是 TW 或空白就不算。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 No cap (「國內一般消費均享0.5%無上限」). Domestic and overseas rewards are computed separately (「國內、海外消費刷卡金分別獨立計算」). Statement basis (posting date); rewards floor per transaction and are credited on the next statement.",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.005,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "pandaj-tw-designated",
+          "cap": {
+            "limit": 200,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "merchants": {
+              "include": [
+                "rakuten-pandaj-designated-tw"
+              ]
+            },
+            "regions": [
+              "TW"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期Panda J卡(包含經典卡面及富士山限定卡面)之正、附卡所消費帳單金額合併歸戶計算，消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants.include",
+              "quote": "3大國內航空公司：中華航空、長榮航空、星宇航空(限透過航空公司購買之機票消費)",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "rate",
+              "quote": "指定通路再加碼2.5%(最高NT200元/每期帳單上限)",
+              "sourceIndex": 0
+            },
+            {
+              "field": "cap.limit",
+              "quote": "本活動於國內一般消費享0.5%刷卡金無上限，指定通路加碼2.5%(NT200元/每歸戶每期帳單上限)；海外一般消費享1.5%無上限，日本、韓國及泰國當地實體消費(且刷當地幣別：日幣/韓元/泰銖)加碼2.5%(NT250元/每歸戶每期帳單上限)。國內、海外消費刷卡金分別獨立計算。",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "pandaj-tw-designated-2_5-2027h1",
+          "kind": "percentage",
+          "name": "國內指定通路加碼 2.5%",
+          "notes": "陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。每期帳單（正附卡合併）加碼上限 200 元（2026 下半年是 250 元），行動支付、航空、加油站、旅行社合計。帳單上的通路名稱要和樂天系統設定相符才有加碼，LINE Pay 的請款名稱要顯示「連加*」「連支*」「LINE PAY*」等，不符只有 0.5%（官網：「若名稱不符將僅提供一般消費回饋」）。航空公司限「透過航空公司購買之機票消費」。旅行社含機票、票券、訂房、旅遊行程。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 Designated channels (official list): 街口支付、LINE Pay；中華航空、長榮航空、星宇航空；台灣中油、全國加油站、台亞加油站、統一精工、福懋加油站、台灣糖業、山隆通運；雄獅旅遊、可樂旅遊、東南旅遊、五福旅遊、易遊網、易飛網、山富旅遊、鳳凰旅遊、百威旅遊、大興旅遊、長汎旅遊、康迅旅遊. Stacks on the 0.5% (最高 3%). Cap per household per statement (「NT200元/每歸戶每期帳單上限」), posting-date basis.",
+          "paymentHint": "機票要向航空公司直接買；LINE Pay 帳單名稱要是「連加*」「連支*」「LINE PAY*」等",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.025,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "pandaj-overseas",
+          "eligibility": {
+            "regions": [
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AQ",
+              "AR",
+              "AS",
+              "AU",
+              "AW",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BF",
+              "BH",
+              "BI",
+              "BJ",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BV",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "EH",
+              "ER",
+              "ET",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GL",
+              "GM",
+              "GN",
+              "GQ",
+              "GS",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HM",
+              "HN",
+              "HT",
+              "ID",
+              "IL",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MR",
+              "MS",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PN",
+              "PR",
+              "PS",
+              "PW",
+              "PY",
+              "QA",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SG",
+              "SH",
+              "SJ",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UM",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WS",
+              "XK",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "海外一般消費均享1.5%無上限",
+              "sourceIndex": 0
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期Panda J卡(包含經典卡面及富士山限定卡面)之正、附卡所消費帳單金額合併歸戶計算，消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "由收單機構所設定之交易商店之國別非TW之交易、非以新臺幣為交易幣別或海外以新臺幣交易（含網站交易），並由本公司帳單上同時列示收取該筆交易之海外交易服務費者，本活動外幣交易定義以本公司系統認定為準。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "歐洲地區國家實體商店交易及其他經本公司公告排除之項目",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "pandaj-overseas-1_5-2027h1",
+          "kind": "percentage",
+          "name": "海外一般消費 1.5%",
+          "notes": "陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。歐洲地區國家（歐盟 27 國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算一般消費，這些國家只算網站消費（另一層「歐洲網購」；官網：「惟歐盟地區網站消費回饋維持不變。」）。一般消費（樂天「2026年一般消費定義公告」）不含：分期付款交易、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、機上或郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易。海外消費要帳單上同時收了海外交易服務費才算；在國外以新臺幣結帳也算這 1.5%（不算日韓泰加碼）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 No cap (「海外一般消費均享1.5%無上限」).",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.015,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "pandaj-overseas-eu-online",
+          "eligibility": {
+            "channels": [
+              "online"
+            ],
+            "regions": [
+              "AT",
+              "BE",
+              "BG",
+              "HR",
+              "CY",
+              "CZ",
+              "DK",
+              "EE",
+              "FI",
+              "FR",
+              "DE",
+              "GR",
+              "HU",
+              "IE",
+              "IT",
+              "LV",
+              "LT",
+              "LU",
+              "MT",
+              "NL",
+              "PL",
+              "PT",
+              "RO",
+              "SK",
+              "SI",
+              "ES",
+              "SE",
+              "IS",
+              "LI",
+              "NO",
+              "GB"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "海外一般消費均享1.5%無上限",
+              "sourceIndex": 0
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期Panda J卡(包含經典卡面及富士山限定卡面)之正、附卡所消費帳單金額合併歸戶計算，消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "惟歐盟地區網站消費回饋維持不變。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "pandaj-overseas-1_5-europe-online-2027h1",
+          "kind": "percentage",
+          "name": "海外一般消費 1.5%（歐洲網購）",
+          "notes": "陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。歐洲地區國家（歐盟 27 國、英國、冰島、列支敦斯登、挪威）只有網站消費算海外一般消費，實體商店不算。 Online-only twin of pandaj-overseas-1_5.",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.015,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "pandaj-jkt",
+          "cap": {
+            "limit": 250,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "originalCurrencies": [
+              "JPY",
+              "KRW",
+              "THB"
+            ],
+            "regions": [
+              "JP",
+              "KR",
+              "TH"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期Panda J卡(包含經典卡面及富士山限定卡面)之正、附卡所消費帳單金額合併歸戶計算，消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.channels",
+              "quote": "加碼指定海外國家實體消費之定義如下：於日本、韓國及泰國當地實體商店消費且及消費幣別須為當地幣別：日本/日幣、韓國/韓元、及泰國/泰銖。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "優惠期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "rate",
+              "quote": "日韓泰(含日幣/韓元/泰銖)實體交易再加碼2.5%(最高NT250元/每期帳單上限)",
+              "sourceIndex": 0
+            },
+            {
+              "field": "cap.limit",
+              "quote": "本活動於國內一般消費享0.5%刷卡金無上限，指定通路加碼2.5%(NT200元/每歸戶每期帳單上限)；海外一般消費享1.5%無上限，日本、韓國及泰國當地實體消費(且刷當地幣別：日幣/韓元/泰銖)加碼2.5%(NT250元/每歸戶每期帳單上限)。國內、海外消費刷卡金分別獨立計算。",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "pandaj-jkt-2_5-2027h1",
+          "kind": "percentage",
+          "name": "日韓泰當地實體消費加碼 2.5%",
+          "notes": "陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。每期帳單（正附卡合併）加碼上限 250 元（2026 下半年是 300 元），日本、韓國、泰國合計；超過只剩 1.5%。只限當地實體商店而且用當地貨幣（日本＝日幣）結帳；網路消費、刷新臺幣（DCC）都沒有這 2.5%。陷阱：商店晚請款落到不同期帳單時不合併計算（官網：「恕無法同時累計」）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 Stacks on the overseas 1.5% (最高 4%). Cap per household per statement (「NT250元/每歸戶每期帳單上限」), posting-date basis.",
+          "paymentHint": "要在當地實體店用當地貨幣（日幣）結帳，不要選新臺幣（DCC）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.025,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
         }
       ],
       "name": "樂天Panda J卡",
       "network": "JCB",
-      "notes": "陷阱總覽：(1) 現行回饋只到 2026/12/31，2027/1/1 起的條款官網還沒公告。(2) 日韓泰加碼 2.5% 限當地實體店＋當地貨幣（日幣），每期帳單上限 300 元（約 12,000 元消費）；網路與 DCC 只有 1.5%。(3) 歐洲地區實體商店消費沒有回饋，網站消費照算。(4) 官網回饋條文沒有指定或排除付款方式；卡片介紹頁寫「支援：感應支付、Line Pay、街口支付」，沒寫 Apple Pay，卡片的付款方式只列實體卡（含感應）和網路。(5) 國外交易服務費 1.5%（常見問題：「加收以每筆交易金額1.5%計算之國外交易服務費後結付(1%為信用卡國際組織收取之費用)」）。(6) 年費 2,000 元：首年要設定電子帳單才免，次年要維持電子帳單且一年刷滿 12 次（正附卡合併）。 Rounding: 「本活動回饋以當期帳單新增交易之請款金額逐筆交易計算並無條件捨去後加總至新臺幣元為止，並於次期帳單回饋。」 Network JCB: the bank's 2026/12/01 notice names the card 「樂天 Panda JCB 卡－富士山限定卡面」 and the card list shows 「JCB 支援：感應支付、Line Pay、街口支付」.",
+      "notes": "陷阱總覽：(1) 2027/1/1–6/30 條款已公布：海外 1.5% 無上限＋日韓泰當地實體加碼 2.5%，國內 0.5%＋指定通路加碼 2.5%（每期上限 200 元，2026 下半年 250 元）。(2) 日韓泰加碼 2.5% 限當地實體店＋當地貨幣（日幣），每期帳單上限 250 元（約 10,000 元消費；2026 下半年 300 元）；網路與 DCC 只有 1.5%。(3) 歐洲地區實體商店消費沒有回饋，網站消費照算。(4) 官網回饋條文沒有指定或排除付款方式；卡片介紹頁寫「支援：感應支付、Line Pay、街口支付」，沒寫 Apple Pay，卡片的付款方式只列實體卡（含感應）和網路。(5) 國外交易服務費 1.5%（常見問題：「加收以每筆交易金額1.5%計算之國外交易服務費後結付(1%為信用卡國際組織收取之費用)」）。(6) 年費 2,000 元：首年要設定電子帳單才免，次年要維持電子帳單且一年刷滿 12 次（正附卡合併）。 Rounding: 「本活動回饋以當期帳單新增交易之請款金額逐筆交易計算並無條件捨去後加總至新臺幣元為止，並於次期帳單回饋。」 Network JCB: the bank's 2026/12/01 notice names the card 「樂天 Panda JCB 卡－富士山限定卡面」 and the card list shows 「JCB 支援：感應支付、Line Pay、街口支付」.",
       "paymentMethods": [
         "physicalCard",
         "online"
@@ -14152,55 +16513,55 @@
       "shortName": "樂天PandaJ",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
-          "title": "台灣樂天信用卡 樂天Panda J卡 卡片優惠說明與注意事項（優惠期間 2026/7/1–2026/12/31）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "台灣樂天信用卡 樂天Panda J卡 卡片優惠說明與注意事項（優惠期間 2027/1/1–2027/6/30）",
           "url": "https://www.card.rakuten.com.tw/corp/ads/04.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 各項費用計算說明（國外交易手續費）",
           "url": "https://www.card.rakuten.com.tw/corp/disclosure/charges.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 常見問題（國外交易服務費 1.5%）",
           "url": "https://www.card.rakuten.com.tw/corp/support/faq.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 2026年一般消費定義公告（樂翔卡除外）",
           "url": "https://image.card.tw.r10s.com/pdf/txn_rule_v1.pdf"
         },
         {
-          "retrievedAt": "2026-12-22T09:45:00+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡回應年費相關詢問（2026/12/01，樂天 Panda JCB 卡）",
           "url": "https://image.card.tw.r10s.com/pdf/annual_fee_20261201.pdf"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
-          "title": "樂天信用卡 最新優惠活動（無 2027 年 Panda J 回饋條款）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "樂天信用卡 最新優惠活動",
           "url": "https://www.card.rakuten.com.tw/corp/campaign/index.xhtml"
         },
         {
-          "retrievedAt": "2026-12-22T09:45:00+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 日本旅遊專屬優惠",
           "url": "https://www.card.rakuten.com.tw/corp/japan-benefit/"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
-          "title": "樂天信用卡 最新消息（無 2027 年 Panda J 回饋公告）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "樂天信用卡 最新消息",
           "url": "https://www.card.rakuten.com.tw/corp/news/index.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 卡片介紹（樂天Panda J卡 JCB 支援：感應支付、Line Pay、街口支付）",
           "url": "https://www.card.rakuten.com.tw/corp/product/index.xhtml"
         }
       ],
       "unmodelledBenefits": [
-        "新戶首刷禮：2026/7/1–12/31 線上申辦、核卡後 45 天內一般消費滿 NT$3,999 送 Panda 旅行組（新戶限申辦日前 180 日內未持有樂天卡正卡者），不是刷卡金",
-        "好友推薦禮：被推薦人 2026/1/1–12/31 申辦並於 2027/1/15 前核卡、45 天內有一般消費，推薦人得 NT$400 刷卡金",
-        "日本旅遊優惠（官網「日本旅遊優惠」頁，期限多到 2027 年）：BicCamera、大國藥妝、唐吉訶德、東急百貨店、多慶屋、三井 OUTLET 等出示優惠券刷樂天卡享折扣（免稅外再 5%–10% OFF），屬店家折扣，不是刷卡金，App 不估",
+        "新戶首刷禮：2027/1/1–6/30 線上申辦、核卡後 45 天內一般消費滿 NT$3,999 送 Panda 旅行組（新戶限申辦日前 180 日內未持有樂天卡正卡者），不是刷卡金",
+        "好友推薦禮：被推薦人 2027/1/1–12/31 申辦並於 2028/1/15 前核卡、核卡後 45 天內有一般消費並請款入帳，推薦人得 NT$400 刷卡金",
+        "日本旅遊優惠（官網「日本旅遊優惠」頁）：BicCamera、松本清、大國藥妝、愛電王 EDION、NIPPON Rent-A-Car 等出示優惠券刷樂天卡享折扣，屬店家折扣，不是刷卡金，App 不估",
         "JCB 日本活動（三越・伊勢丹最高 6 萬日圓現金回饋、家電／藥妝免稅店優惠等）：樂天 JCB 卡通用，多至 2026/12/31，需依各活動頁登錄或出示，App 不估"
       ],
       "userConditions": [],
@@ -14740,20 +17101,55 @@
               "field": "period.dateBasis",
               "quote": "上述活動皆須於消費當月登錄，每月每戶最高回饋NT$600，最高3.5%回饋含原樂家+卡可獲得之2.5%現金回饋",
               "sourceIndex": 1
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 10
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 10
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 9
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 9
+            },
+            {
+              "field": "fixedReward",
+              "quote": "日本、韓國、新加坡、泰國、美國單月累積滿NT$60,000，加贈NT$600",
+              "sourceIndex": 10
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "日本、韓國、新加坡、泰國、美國單月累積滿NT$60,000，加贈NT$600",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "單月累積滿額活動每月每戶限回饋一次，指定地區加碼回饋限商店登記之國別碼為日本、韓國、新加坡、泰國、美國為準，相關交易判斷最終以遠東商銀及國際組織的系統資料為準。",
+              "sourceIndex": 9
             }
           ],
           "fixedReward": 600,
           "id": "lejia-region-bonus-2027h1",
           "kind": "milestone",
           "name": "日韓新泰美單月滿 6 萬加贈 600 元",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。日本、韓國、美國、新加坡、泰國合計同一個月滿 60,000 元才送 600 元，每月每戶限一次。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網只寫「日韓美新泰限定」「上述活動皆須於消費當月登錄」，沒寫怎麼判定國家、看消費日還是入帳日；App 照字面以消費國家和消費當月計。外幣消費金額以帳單新臺幣金額計（不含海外交易清算手續費）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Stacks on the overseas 2.5% (最高 3.5%: 「最高3.5%回饋含原樂家+卡可獲得之2.5%現金回饋」).",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。日本、韓國、美國、新加坡、泰國合計同一個月滿 60,000 元才送 600 元，每月每戶限一次。國家以商店登記的國別碼判定（「指定地區加碼回饋限商店登記之國別碼為日本、韓國、新加坡、泰國、美國為準」），依消費日計（「本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。」）。外幣消費金額以帳單新臺幣金額計（不含海外交易清算手續費）。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Stacks on the overseas 2.5% (最高 3.5%: 「最高3.5%回饋含原樂家+卡可獲得之2.5%現金回饋」).",
           "paymentHint": "每個月都要在消費當月登錄",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
           },
           "registration": {
-            "note": "官網沒公布開放時間；正卡持卡人須在刷卡消費當月到「信用卡活動登錄專區」登錄，未在當月登錄視同放棄。（卡片官網：「上述活動皆須於消費當月登錄」。）",
+            "note": "官網沒公布開放時間；正卡持卡人須在刷卡消費當月到「信用卡活動登錄專區」登錄，未在當月登錄視同放棄。（活動辦法：須於刷卡消費當月登錄，未於期間內登錄視同放棄。）",
             "required": true,
             "scope": "perMonth",
             "url": "https://ecard.feib.com.tw/ActivityPromotion/index.do"
@@ -14828,6 +17224,21 @@
           "retrievedAt": "2026-12-25T08:25:17+08:00",
           "title": "遠東商銀 遠東樂家+卡 首刷及年費",
           "url": "https://www.feib.com.tw/upload/creditcard/YACard/page6.html"
+        },
+        {
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "遠東商銀 2027-1H遠銀卡海外消費 活動頁與注意事項",
+          "url": "https://ecard.feib.com.tw/Activity/2027H1OverSea/"
+        },
+        {
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "2027-1H遠銀卡海外消費 活動頁圖片（單月累積滿額每滿 3 萬回饋 600、上限 6,000；日韓新泰美單月滿 6 萬加贈 600；2027/1/1~2027/6/30）",
+          "url": "https://ecard.feib.com.tw/Activity/2027H1OverSea/img/content_B1.png"
+        },
+        {
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "2027-1H遠銀卡海外消費 活動頁圖片（遠東樂家+卡 原權益最高2.5%現金回饋無上限＋指定地區滿額活動最高1%）",
+          "url": "https://ecard.feib.com.tw/Activity/2027H1OverSea/img/content_B2.png"
         }
       ],
       "unmodelledBenefits": [
@@ -19659,11 +22070,6 @@
               "sourceIndex": 1
             },
             {
-              "field": "window.end",
-              "quote": "各項優惠除特別標示外，均適用2026/12/31止，如有延長不另行通知。",
-              "sourceIndex": 0
-            },
-            {
               "field": "window.start",
               "quote": "而另一張「小小兵Bello回饋卡」消費享國內1.234%、國外2.234%現金回饋，回饋率不僅趣味又好記，在全球環球影城消費還有享最高10%現金回饋",
               "sourceIndex": 4
@@ -19672,12 +22078,17 @@
               "field": "window.start",
               "quote": "2023/01/09",
               "sourceIndex": 4
+            },
+            {
+              "field": "window.end",
+              "quote": "各項優惠除特別標示外，均適用2027/12/31止，如有延長不另行通知。",
+              "sourceIndex": 0
             }
           ],
           "id": "minions-domestic-1_234",
           "kind": "percentage",
           "name": "國內一般消費 1.234%",
-          "notes": "官網沒寫開始日：卡片頁只寫「各項優惠除特別標示外，均適用2026/12/31止，如有延長不另行通知」；上海商銀 2023/01/09 的新聞稿已寫國內 1.234%、國外 2.234%、環球影城最高 10%，App 從這天起算。官網沒寫清楚：回饋以「當期新增一般消費」計算（照字面以入帳到當期帳單計），優惠「均適用2026/12/31止」沒寫看消費日還是入帳日，App 照字面以消費日 2026/12/31 為止。陷阱：2027 年的條款官網還沒公布（銀行寫「如有延長不另行通知」），2027/1/1 起 App 不算回饋。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：國內不回饋的項目很多（聯合信用卡處理中心小額支付平台的超商、停車場、速食店，全聯、全支付、icash Pay／全盈+PAY 超商消費，繳費平台、電信費等）。 Statement cap 1,000 TWD shared with the overseas reward.",
+          "notes": "官網沒寫開始日：卡片頁只寫「各項優惠除特別標示外，均適用2027/12/31止，如有延長不另行通知」；上海商銀 2023/01/09 的新聞稿已寫國內 1.234%、國外 2.234%、環球影城最高 10%，App 從這天起算。官網沒寫清楚：回饋以「當期新增一般消費」計算（照字面以入帳到當期帳單計），優惠「均適用2027/12/31止」沒寫看消費日還是入帳日，App 照字面以消費日 2027/12/31 為止。卡片頁 2026/12/31 把期限改成 2027/12/31（活動網站 apply.scsb.com.tw 還寫 2026/12/31 止），App 照卡片頁算到 2027/12/31。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：國內不回饋的項目很多（聯合信用卡處理中心小額支付平台的超商、停車場、速食店，全聯、全支付、icash Pay／全盈+PAY 超商消費，繳費平台、電信費等）。 Statement cap 1,000 TWD shared with the overseas reward.",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -19686,7 +22097,7 @@
           "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
-            "end": "2026-12-31",
+            "end": "2027-12-31",
             "start": "2023-01-09"
           }
         },
@@ -19722,11 +22133,6 @@
               "sourceIndex": 1
             },
             {
-              "field": "window.end",
-              "quote": "各項優惠除特別標示外，均適用2026/12/31止，如有延長不另行通知。",
-              "sourceIndex": 0
-            },
-            {
               "field": "eligibility.regions",
               "quote": "「國外消費」指交易請款之商店登記國別碼非台灣地區之一般消費。",
               "sourceIndex": 1
@@ -19740,12 +22146,17 @@
               "field": "window.start",
               "quote": "2023/01/09",
               "sourceIndex": 4
+            },
+            {
+              "field": "window.end",
+              "quote": "各項優惠除特別標示外，均適用2027/12/31止，如有延長不另行通知。",
+              "sourceIndex": 0
             }
           ],
           "id": "minions-overseas-2_234",
           "kind": "percentage",
           "name": "國外一般消費 2.234%",
-          "notes": "官網沒寫開始日：卡片頁只寫「各項優惠除特別標示外，均適用2026/12/31止，如有延長不另行通知」；上海商銀 2023/01/09 的新聞稿已寫國內 1.234%、國外 2.234%、環球影城最高 10%，App 從這天起算。官網沒寫清楚：回饋以「當期新增一般消費」計算（照字面以入帳到當期帳單計），優惠「均適用2026/12/31止」沒寫看消費日還是入帳日，App 照字面以消費日 2026/12/31 為止。陷阱：2027 年的條款官網還沒公布（銀行寫「如有延長不另行通知」），2027/1/1 起 App 不算回饋。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。官網沒寫清楚：排除項目只寫「悠遊卡自動加值」，沒提 Suica 等日本交通卡儲值，照字面算一般消費。陷阱：每期帳單回饋合計上限 1,000 元（國內＋國外一起算），國外 2.234% 大約刷 NT$44,800 就到頂。陷阱：ANA Pay、Wise／Revolut 等轉帳匯款平台、分期付款不回饋。 國外消費 is by merchant country code (「「國外消費」指交易請款之商店登記國別碼非台灣地區之一般消費。」), so DCC (paying in TWD abroad) still counts but costs the DCC markup. The EU in-store exclusion does not apply to this card (「但世界商務卡、商務鈦金卡(含小小兵信用卡、公司商務卡)、商務御璽卡(含簡單卡)之交易不在此限」). USJ is left to its own layer because its 10% already includes this rate (「註3全球環球影城樂園及六大國內指定影城之回饋率內含原小小兵信用卡之回饋。」).",
+          "notes": "官網沒寫開始日：卡片頁只寫「各項優惠除特別標示外，均適用2027/12/31止，如有延長不另行通知」；上海商銀 2023/01/09 的新聞稿已寫國內 1.234%、國外 2.234%、環球影城最高 10%，App 從這天起算。官網沒寫清楚：回饋以「當期新增一般消費」計算（照字面以入帳到當期帳單計），優惠「均適用2027/12/31止」沒寫看消費日還是入帳日，App 照字面以消費日 2027/12/31 為止。卡片頁 2026/12/31 把期限改成 2027/12/31（活動網站 apply.scsb.com.tw 還寫 2026/12/31 止），App 照卡片頁算到 2027/12/31。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。官網沒寫清楚：排除項目只寫「悠遊卡自動加值」，沒提 Suica 等日本交通卡儲值，照字面算一般消費。陷阱：每期帳單回饋合計上限 1,000 元（國內＋國外一起算），國外 2.234% 大約刷 NT$44,800 就到頂。陷阱：ANA Pay、Wise／Revolut 等轉帳匯款平台、分期付款不回饋。 國外消費 is by merchant country code (「「國外消費」指交易請款之商店登記國別碼非台灣地區之一般消費。」), so DCC (paying in TWD abroad) still counts but costs the DCC markup. The EU in-store exclusion does not apply to this card (「但世界商務卡、商務鈦金卡(含小小兵信用卡、公司商務卡)、商務御璽卡(含簡單卡)之交易不在此限」). USJ is left to its own layer because its 10% already includes this rate (「註3全球環球影城樂園及六大國內指定影城之回饋率內含原小小兵信用卡之回饋。」).",
           "paymentHint": "用當地貨幣結帳（官網：國外消費看商店登記國別）",
           "period": {
             "dateBasis": "postingDate",
@@ -19755,7 +22166,7 @@
           "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
-            "end": "2026-12-31",
+            "end": "2027-12-31",
             "start": "2023-01-09"
           }
         },
@@ -19787,11 +22198,6 @@
               "sourceIndex": 1
             },
             {
-              "field": "window.end",
-              "quote": "各項優惠除特別標示外，均適用2026/12/31止，如有延長不另行通知。",
-              "sourceIndex": 0
-            },
-            {
               "field": "eligibility.merchants",
               "quote": "註1「全球環球影城樂園」指交易商店名稱含「UNIVERSAL STUDIO」之一般消費。",
               "sourceIndex": 1
@@ -19805,12 +22211,17 @@
               "field": "window.start",
               "quote": "2023/01/09",
               "sourceIndex": 4
+            },
+            {
+              "field": "window.end",
+              "quote": "各項優惠除特別標示外，均適用2027/12/31止，如有延長不另行通知。",
+              "sourceIndex": 0
             }
           ],
           "id": "minions-universal-10",
           "kind": "percentage",
           "name": "環球影城樂園 10%（含原回饋）",
-          "notes": "官網沒寫開始日：卡片頁只寫「各項優惠除特別標示外，均適用2026/12/31止，如有延長不另行通知」；上海商銀 2023/01/09 的新聞稿已寫國內 1.234%、國外 2.234%、環球影城最高 10%，App 從這天起算。官網沒寫清楚：回饋以「當期新增一般消費」計算（照字面以入帳到當期帳單計），優惠「均適用2026/12/31止」沒寫看消費日還是入帳日，App 照字面以消費日 2026/12/31 為止。陷阱：2027 年的條款官網還沒公布（銀行寫「如有延長不另行通知」），2027/1/1 起 App 不算回饋。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：只認帳單商店名稱含「UNIVERSAL STUDIO」的交易，透過 Klook、KKday、旅行社或其他平台買票不算。官網沒寫清楚：10% 已含原本的 2.234%，這一項每期帳單上限 500 元；超過後沒寫剩下的金額還有沒有 2.234%，照字面這項回饋到上限就停。陷阱：這 500 元也算在每期合計 1,000 元上限裡，App 沒辦法同時套兩個上限，同一期其他消費多時 App 可能高估。",
+          "notes": "官網沒寫開始日：卡片頁只寫「各項優惠除特別標示外，均適用2027/12/31止，如有延長不另行通知」；上海商銀 2023/01/09 的新聞稿已寫國內 1.234%、國外 2.234%、環球影城最高 10%，App 從這天起算。官網沒寫清楚：回饋以「當期新增一般消費」計算（照字面以入帳到當期帳單計），優惠「均適用2027/12/31止」沒寫看消費日還是入帳日，App 照字面以消費日 2027/12/31 為止。卡片頁 2026/12/31 把期限改成 2027/12/31（活動網站 apply.scsb.com.tw 還寫 2026/12/31 止），App 照卡片頁算到 2027/12/31。官網沒有限定或排除付款方式，實體卡、Apple Pay、網路刷卡都算。陷阱：只認帳單商店名稱含「UNIVERSAL STUDIO」的交易，透過 Klook、KKday、旅行社或其他平台買票不算。官網沒寫清楚：10% 已含原本的 2.234%，這一項每期帳單上限 500 元；超過後沒寫剩下的金額還有沒有 2.234%，照字面這項回饋到上限就停。陷阱：這 500 元也算在每期合計 1,000 元上限裡，App 沒辦法同時套兩個上限，同一期其他消費多時 App 可能高估。",
           "paymentHint": "帳單商店名稱要有 UNIVERSAL STUDIO（官網）",
           "period": {
             "dateBasis": "postingDate",
@@ -19820,14 +22231,14 @@
           "verification": "verified",
           "window": {
             "dateBasis": "transactionDate",
-            "end": "2026-12-31",
+            "end": "2027-12-31",
             "start": "2023-01-09"
           }
         }
       ],
       "name": "小小兵回饋卡",
       "network": "Mastercard",
-      "notes": "【把關重點】(1) 國外 2.234%、國內 1.234%、環球影城（含日本 USJ）10%，每期帳單回饋合計上限 1,000 元，USJ 另有每期 500 元上限。(2) 上海商銀寫各項優惠「均適用2026/12/31止，如有延長不另行通知」，2027 年條款尚未公布，2027/1/1 起 App 不算回饋。(3) 國外交易服務費 1.5%（國際組織 1% ＋ 上海商銀 0.5%），扣掉後國外淨回饋約 0.7%。(4) 官網沒有限定付款方式，實體卡、Apple Pay、網路刷卡都算。(5) 回饋金折抵次期小小兵卡一般消費，停卡就失效。 Foreign fee: 「加計上海商銀應向各該國際組織給付之手續費（目前為1%）及上海商銀以交易金額0.5%合併計算後之國外交易服務費後結付。」. Rounding: 「小小兵卡現金回饋計算，係以當期新增「一般消費」，依每筆消費折合等值新台幣金額後，依下表回饋比例計算其回饋金，回饋金不足元之部分無條件捨去」 (per transaction). Network: 「※以上活動由Mastercard國際組織提供」. Apple Pay at card level: the bank's new-customer gift counts spending with this card through 「指定支付為: Apple Pay / Google Pay / Samsung Pay / LINE Pay」 (source 2). window.start 2023-01-09 is the date of the bank's news release that states these rates (source 4); the current pages give only the end date. Re-researched 2026-12-25 under the owner's literal-reading rules.",
+      "notes": "【把關重點】(1) 國外 2.234%、國內 1.234%、環球影城（含日本 USJ）10%，每期帳單回饋合計上限 1,000 元，USJ 另有每期 500 元上限。(2) 卡片頁寫各項優惠「均適用2027/12/31止，如有延長不另行通知」（2026/12/31 更新；活動網站還寫 2026/12/31），國內 1.234%、國外 2.234%、環球影城 10% 算到 2027/12/31。(3) 國外交易服務費 1.5%（國際組織 1% ＋ 上海商銀 0.5%），扣掉後國外淨回饋約 0.7%。(4) 官網沒有限定付款方式，實體卡、Apple Pay、網路刷卡都算。(5) 回饋金折抵次期小小兵卡一般消費，停卡就失效。 Foreign fee: 「加計上海商銀應向各該國際組織給付之手續費（目前為1%）及上海商銀以交易金額0.5%合併計算後之國外交易服務費後結付。」. Rounding: 「小小兵卡現金回饋計算，係以當期新增「一般消費」，依每筆消費折合等值新台幣金額後，依下表回饋比例計算其回饋金，回饋金不足元之部分無條件捨去」 (per transaction). Network: 「※以上活動由Mastercard國際組織提供」. Apple Pay at card level: the bank's new-customer gift counts spending with this card through 「指定支付為: Apple Pay / Google Pay / Samsung Pay / LINE Pay」 (source 2). window.start 2023-01-09 is the date of the bank's news release that states these rates (source 4); the current pages give only the end date. Re-researched 2026-12-25 under the owner's literal-reading rules.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -19841,8 +22252,8 @@
       "shortName": "小小兵",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:30:00+08:00",
-          "title": "小小兵回饋卡 | 上海商業儲蓄銀行（卡片頁）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "小小兵回饋卡 | 上海商業儲蓄銀行（卡片頁：各項優惠均適用 2027/12/31 止）",
           "url": "https://www.scsb.com.tw/content/card/card_1110222.html"
         },
         {
@@ -19867,9 +22278,9 @@
         }
       ],
       "unmodelledBenefits": [
-        "六大國內指定影城（威秀、秀泰、新光、國賓、in89、喜樂時代）12%（含原回饋，每期帳單上限 200 元，需上海商銀帳戶自動扣繳，2026/7/1–12/31）：國內、依商店名稱與 MCC 認定，App 不估。",
+        "指定超市／美妝通路最高 3%（2027/1/1–6/30，每期帳單每歸戶上限 200 元，須已設定上海商銀帳戶自動扣繳卡款，活動詳情另見官網）：國內消費，App 不估。（2026 下半年的六大國內指定影城 12% 已結束。）",
         "新戶禮（2026/7/1–12/31）：新戶核卡 2 個月內以 Apple Pay／Google Pay／Samsung Pay／LINE Pay 刷滿 NT$7,999 或其他方式刷滿 NT$9,888，可兌換小小兵拖拉包（限量 5,000 個）；是贈品不是現金，App 不估。",
-        "Mastercard 提供的機場接送、eSIM、捷絲旅等優惠需預約或登錄、每月限量，App 不估。"
+        "Mastercard 2027 尊榮禮遇（機場接送、海外機場接送 9 折起、U.First 貴賓室、eSIM、捷絲旅、AVIS 租車等）需預約或登錄、每月限量，App 不估。"
       ],
       "verification": "verified"
     },
@@ -21513,13 +23924,13 @@
       "shortName": "Pi卡",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "玉山 Pi 拍錢包信用卡｜玉山銀行（產品頁：一般消費、Pi 拍錢包加碼、冬日旅行季、注意事項）",
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/co-branded-card/pi-card"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
-          "title": "2026年玉山 Pi 卡 活動頁（一般消費最高3%回饋、拍錢包5%回饋）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "2027年玉山 Pi 卡 活動頁（一般消費最高3%回饋、拍錢包5%回饋）",
           "url": "https://event.esunbank.com.tw/credit/pi-card/index.html"
         },
         {
@@ -21547,7 +23958,7 @@
         "冬日旅行季（2026/12/1–2027/2/28）：活動一 日本、韓國、香港、泰國、越南、新加坡實體商店累積滿 5 萬元起加碼 0.5%／0.8%／1.5% 玉山 e point，上限 3,000 點；全玉山信用卡合併累積、每歸戶一份（App 只在 Unicard 估），需於 2027/2/28 前登錄 esun.co/ROXpw，國外實體商店須於 2027/3/15 前請款入帳",
         "Pi 拍錢包 App 綁 Pi 卡在台灣 Pi 拍錢包通路單筆滿 499 元最高 5% P幣（含基本 1%，需登錄及玉山臺幣帳戶自動扣款，每月每歸戶上限 300 P幣，2026/9/1–2027/2/28）：付款方式不在 App 模型內",
         "新戶（2026/12/1–2027/2/28 申辦核卡）核卡後 3 個月一般消費加碼 5% P幣（每月每歸戶上限 150P）與 60 天滿 10 萬滿額禮：以核卡日起算，App 不估",
-        "至 2026/12/31 的限時活動：保費 1.2% P幣、申辦玉山自扣加碼 5%（上限 250 元）、Apple 系列滿額禮、旅遊通路滿額禮等，以官網為準"
+        "申辦玉山自扣加碼 5% 刷卡金（2027/1/4–3/31，限 2027/1/3 時還沒有生效中玉山帳戶自動扣繳卡費的 Pi 卡正卡人，需申辦並登錄，新增一般消費回饋上限 150 元）：限新申辦自扣者，App 不估；保費 1.2% P幣（2026/12/31 止）已從產品頁拿掉，其他限時活動以官網為準"
       ],
       "userConditions": [
         {
@@ -25441,7 +27852,7 @@
       },
       "id": "rakuten-tigerair",
       "issuer": "台灣樂天信用卡",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-31",
       "layers": [
         {
           "campaignId": "tigerair-tw-base",
@@ -25490,7 +27901,7 @@
           "id": "tigerair-tw-0_5",
           "kind": "percentage",
           "name": "國內一般消費 0.5%",
-          "notes": "陷阱：活動期間只到 2026/12/31，而且要在 2027/1/15 前請款入帳；2027/1/1 起的回饋條款官網（樂虎卡頁、最新優惠活動、最新消息）都還沒公告。一般消費不含：特約商店分期、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、郵購與機上／郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易；App 只能排除全聯。國內限台、澎、金馬（含網站交易），商店國別不是 TW 或空白就不算。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 No cap (「國內消費享0.5%刷卡金回饋無上限」). Domestic and overseas rewards are computed separately. Statement basis (posting date); rewards floor per transaction and are credited on the next statement.",
+          "notes": "陷阱：活動期間只到 2026/12/31，而且要在 2027/1/15 前請款入帳。一般消費不含：特約商店分期、全聯／大全聯、聯合信用卡處理中心小額支付平台（便利商店、連鎖速食、餐飲、手搖飲、停車費等）、各項代繳與稅款、電信費、醫療院所、郵購與機上／郵輪購物、境外投資與匯兌平台，以及歐洲地區國家的實體商店交易；App 只能排除全聯。國內限台、澎、金馬（含網站交易），商店國別不是 TW 或空白就不算。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。 No cap (「國內消費享0.5%刷卡金回饋無上限」). Domestic and overseas rewards are computed separately. Statement basis (posting date); rewards floor per transaction and are credited on the next statement.",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -25570,7 +27981,7 @@
           "id": "tigerair-tw-designated-2_5",
           "kind": "percentage",
           "name": "國內指定通路加碼 2.5% tigerpoints",
-          "notes": "這 2.5% 是 tigerpoints（台灣虎航點數），不是刷卡金；銀行把 0.5% 刷卡金加 2.5% tigerpoints 合稱「國內消費享最高3%回饋」，App 依此以 1 點＝1 元計，但點數只能在台灣虎航使用。點數只入正卡人綁定的 tigerclub 會員帳戶，回饋時還沒綁定不補發。每期帳單（正附卡合併）上限 500 tigerpoints。指定通路只有 LINE Pay、街口支付、台灣虎航（官網、APP 及機上購物）。陷阱：活動期間只到 2026/12/31，而且要在 2027/1/15 前請款入帳；2027/1/1 起的回饋條款官網（樂虎卡頁、最新優惠活動、最新消息）都還沒公告。 Stacks on the domestic 0.5% (最高 3%). Cap per statement (「最高500 tigerpoints/每期帳單」), posting-date basis.",
+          "notes": "這 2.5% 是 tigerpoints（台灣虎航點數），不是刷卡金；銀行把 0.5% 刷卡金加 2.5% tigerpoints 合稱「國內消費享最高3%回饋」，App 依此以 1 點＝1 元計，但點數只能在台灣虎航使用。點數只入正卡人綁定的 tigerclub 會員帳戶，回饋時還沒綁定不補發。每期帳單（正附卡合併）上限 500 tigerpoints。指定通路只有 LINE Pay、街口支付、台灣虎航（官網、APP 及機上購物）。陷阱：活動期間只到 2026/12/31，而且要在 2027/1/15 前請款入帳。 Stacks on the domestic 0.5% (最高 3%). Cap per statement (「最高500 tigerpoints/每期帳單」), posting-date basis.",
           "paymentHint": "LINE Pay／街口綁樂虎卡付款，或在台灣虎航官網、APP 用樂虎卡刷",
           "period": {
             "dateBasis": "postingDate",
@@ -25634,7 +28045,7 @@
           "id": "tigerair-jpkr-2",
           "kind": "percentage",
           "name": "日韓當地實體消費 2%",
-          "notes": "只限日本、韓國當地實體商店，而且要刷當地貨幣（日本＝日幣）；日本網站消費、在店裡選新臺幣結帳（DCC）都沒有這 2%。條文的海外回饋只有「指定海外(日本/韓國)實體消費」，其他國家和一般海外網路消費沒有回饋。陷阱：活動期間只到 2026/12/31，而且要在 2027/1/15 前請款入帳；2027/1/1 起的回饋條款官網（樂虎卡頁、最新優惠活動、最新消息）都還沒公告。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 No cap (「指定海外實體消費享2%刷卡金回饋無上限」). Japan/Korea in-store with JPY/KRW only (card page table 「日本/日幣、韓國/韓圜」).",
+          "notes": "只限日本、韓國當地實體商店，而且要刷當地貨幣（日本＝日幣）；日本網站消費、在店裡選新臺幣結帳（DCC）都沒有這 2%。條文的海外回饋只有「指定海外(日本/韓國)實體消費」，其他國家和一般海外網路消費沒有回饋。陷阱：活動期間只到 2026/12/31，而且要在 2027/1/15 前請款入帳。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。 No cap (「指定海外實體消費享2%刷卡金回饋無上限」). Japan/Korea in-store with JPY/KRW only (card page table 「日本/日幣、韓國/韓圜」).",
           "paymentHint": "要在日本當地實體店用日幣結帳，不要選新臺幣（DCC）",
           "period": {
             "dateBasis": "postingDate",
@@ -25647,11 +28058,224 @@
             "end": "2026-12-31",
             "start": "2026-01-07"
           }
+        },
+        {
+          "campaignId": "tigerair-jpkr",
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "originalCurrencies": [
+              "JPY",
+              "KRW"
+            ],
+            "regions": [
+              "JP",
+              "KR"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "基本優惠享1%刷卡金回饋無上限",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期樂虎卡之正、附卡所消費帳單金額合併歸戶計算回饋至樂虎卡之正卡人綁定之tigerclub會員帳戶。消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "本活動於台灣虎航（含官網、APP及機上購物）消費享3% tigerpoints回饋，每期帳單回饋上限300 tigerpoints；日本、韓國實體消費(且刷當地幣別：日幣/韓元)享1%刷卡金回饋無上限及加碼3%刷卡金回饋，每期帳單加碼回饋上限NT$250，合計最高享4%回饋。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.originalCurrencies",
+              "quote": "本活動於台灣虎航（含官網、APP及機上購物）消費享3% tigerpoints回饋，每期帳單回饋上限300 tigerpoints；日本、韓國實體消費(且刷當地幣別：日幣/韓元)享1%刷卡金回饋無上限及加碼3%刷卡金回饋，每期帳單加碼回饋上限NT$250，合計最高享4%回饋。",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "tigerair-jpkr-1-2027h1",
+          "kind": "percentage",
+          "name": "日韓當地實體消費 1%",
+          "notes": "只限日本、韓國當地實體商店，而且要刷當地貨幣（日本＝日幣）；日本網站消費、在店裡選新臺幣結帳（DCC）都沒有回饋。條文的海外回饋只有日本、韓國實體消費，其他國家和海外網路消費沒有回饋。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 No cap (「基本優惠享1%刷卡金回饋無上限」). 2027 H1 replaces the 2026 flat 2% with 1% + a capped 3% bonus.",
+          "paymentHint": "要在日本當地實體店用日幣結帳，不要選新臺幣（DCC）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.01,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "tigerair-jpkr-bonus",
+          "cap": {
+            "limit": 250,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "channels": [
+              "inStore"
+            ],
+            "originalCurrencies": [
+              "JPY",
+              "KRW"
+            ],
+            "regions": [
+              "JP",
+              "KR"
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "加碼優惠3%刷卡金回饋（每期帳單回饋上限NT$250）",
+              "sourceIndex": 0
+            },
+            {
+              "field": "cap.limit",
+              "quote": "本活動於台灣虎航（含官網、APP及機上購物）消費享3% tigerpoints回饋，每期帳單回饋上限300 tigerpoints；日本、韓國實體消費(且刷當地幣別：日幣/韓元)享1%刷卡金回饋無上限及加碼3%刷卡金回饋，每期帳單加碼回饋上限NT$250，合計最高享4%回饋。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期樂虎卡之正、附卡所消費帳單金額合併歸戶計算回饋至樂虎卡之正卡人綁定之tigerclub會員帳戶。消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "本活動於台灣虎航（含官網、APP及機上購物）消費享3% tigerpoints回饋，每期帳單回饋上限300 tigerpoints；日本、韓國實體消費(且刷當地幣別：日幣/韓元)享1%刷卡金回饋無上限及加碼3%刷卡金回饋，每期帳單加碼回饋上限NT$250，合計最高享4%回饋。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.originalCurrencies",
+              "quote": "本活動於台灣虎航（含官網、APP及機上購物）消費享3% tigerpoints回饋，每期帳單回饋上限300 tigerpoints；日本、韓國實體消費(且刷當地幣別：日幣/韓元)享1%刷卡金回饋無上限及加碼3%刷卡金回饋，每期帳單加碼回饋上限NT$250，合計最高享4%回饋。",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "tigerair-jpkr-bonus-3-2027h1",
+          "kind": "percentage",
+          "name": "日韓當地實體消費加碼 3%",
+          "notes": "加碼 3% 每期帳單（正附卡合併）上限 250 元（約 8,300 元消費），超過只剩 1%；合計最高 4%。只限日本、韓國當地實體商店，而且要刷當地貨幣（日本＝日幣）；日本網站消費、在店裡選新臺幣結帳（DCC）都沒有回饋。條文的海外回饋只有日本、韓國實體消費，其他國家和海外網路消費沒有回饋。官網沒寫清楚：排除清單沒有列日本交通卡（Suica／PASMO／ICOCA）儲值，App 照字面算一般消費。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 Stacks on the 1% (「合計最高享4%回饋」). Cap per household per statement, posting-date basis.",
+          "paymentHint": "要在日本當地實體店用日幣結帳，不要選新臺幣（DCC）",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.03,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
+        },
+        {
+          "campaignId": "tigerair-tw-designated",
+          "cap": {
+            "limit": 300,
+            "unit": "reward"
+          },
+          "eligibility": {
+            "merchants": {
+              "include": [
+                "rakuten-tigerair-tigerair-tw"
+              ]
+            },
+            "regions": [
+              "TW"
+            ],
+            "userConditions": [
+              {
+                "id": "tigerclub-linked",
+                "value": true
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "field": "rate",
+              "quote": "台灣虎航(含官網、APP及機上購物)消費享3% tigerpoints",
+              "sourceIndex": 0
+            },
+            {
+              "field": "cap.limit",
+              "quote": "本活動於台灣虎航（含官網、APP及機上購物）消費享3% tigerpoints回饋，每期帳單回饋上限300 tigerpoints；日本、韓國實體消費(且刷當地幣別：日幣/韓元)享1%刷卡金回饋無上限及加碼3%刷卡金回饋，每期帳單加碼回饋上限NT$250，合計最高享4%回饋。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027年1月1日至2027年6月30日",
+              "sourceIndex": 0
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本活動回饋以當期樂虎卡之正、附卡所消費帳單金額合併歸戶計算回饋至樂虎卡之正卡人綁定之tigerclub會員帳戶。消費金額依帳單列示之消費日及新臺幣金額為準，若因商店較晚請款或因結帳日及入帳日遇假日順延(變動)等因素致分列於不同期帳單，恕無法同時累計。",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.merchants.include",
+              "quote": "台灣虎航(含官網、APP及機上購物)消費享3% tigerpoints",
+              "sourceIndex": 0
+            },
+            {
+              "field": "eligibility.userConditions",
+              "quote": "本活動回饋以當期樂虎卡之正、附卡所消費帳單金額合併歸戶計算回饋至樂虎卡之正卡人綁定之tigerclub會員帳戶。",
+              "sourceIndex": 0
+            }
+          ],
+          "id": "tigerair-tigerair-3-2027h1",
+          "kind": "percentage",
+          "name": "台灣虎航消費 3% tigerpoints",
+          "notes": "這 3% 是 tigerpoints（台灣虎航點數），不是刷卡金，App 以 1 點＝1 元計，但點數只能在台灣虎航使用。點數只入正卡人綁定的 tigerclub 會員帳戶，回饋時還沒綁定不補發。每期帳單（正附卡合併）上限 300 tigerpoints。只限台灣虎航（官網、APP 及機上購物）；2027 年起 LINE Pay、街口不再加碼，國內一般消費也沒有刷卡金。官網沒寫清楚：回饋表把台灣虎航列在「國內」，沒寫外幣計價或國外請款的虎航交易算不算；App 照表格只算商店國別為台灣的交易。官網回饋條文沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡含感應、網路刷卡）。陷阱：這期只到 2027/6/30，之後的條款官網還沒公布。 Cap per statement (「每期帳單回饋上限300 tigerpoints」), posting-date basis. Same campaign as the 2026 designated-channel tigerpoints (campaignId kept).",
+          "paymentHint": "在台灣虎航官網、APP 或機上用樂虎卡付款",
+          "period": {
+            "dateBasis": "postingDate",
+            "type": "billingCycle"
+          },
+          "rate": 0.03,
+          "verification": "verified",
+          "window": {
+            "dateBasis": "transactionDate",
+            "end": "2027-06-30",
+            "start": "2027-01-01"
+          }
         }
       ],
       "name": "樂虎卡",
       "network": "Visa",
-      "notes": "陷阱總覽：(1) 現行回饋只到 2026/12/31（還要在 2027/1/15 前請款入帳），2027/1/1 起的條款官網還沒公告。(2) 海外只有日本、韓國當地實體店刷日幣／韓圜有 2% 刷卡金（無上限）；日本網站、DCC、其他國家都沒有回饋。(3) 官網回饋條文沒有指定或排除付款方式；卡片介紹頁寫「支援：感應支付、Line Pay、街口支付」，沒寫 Apple Pay，卡片的付款方式只列實體卡（含感應）和網路。(4) 國內指定通路的 2.5% 是 tigerpoints，只能在台灣虎航用，而且要先綁定 tigerclub 會員。(5) 國外交易服務費 1.5%（常見問題：「加收以每筆交易金額1.5%計算之國外交易服務費後結付(1%為信用卡國際組織收取之費用)」）。(6) 年費 688 元：首年設定電子帳單免年費，次年起要維持電子帳單且一年一般消費滿 12 次（正附卡合併）。 Rounding: 「本活動回饋以當期帳單新增交易之請款金額逐筆無條件捨去法計算至新臺幣元為止，並於次期帳單回饋」. Network Visa: the bank's card list shows 「VISA 支援：感應支付、Line Pay、街口支付」 in the 樂虎卡 block that links to ads/16.",
+      "notes": "陷阱總覽：(1) 2027/1/1–6/30 條款已公布：日本、韓國當地實體店刷日幣／韓圜 1% 無上限＋加碼 3%（每期帳單加碼上限 250 元），合計最高 4%；台灣虎航消費 3% tigerpoints（每期上限 300 點）；國內一般消費不再有刷卡金。2026 年的回饋要在 2027/1/15 前請款入帳。(2) 日本網站、DCC、其他國家都沒有回饋。(3) 官網回饋條文沒有指定或排除付款方式；卡片介紹頁寫「支援：感應支付、Line Pay、街口支付」，沒寫 Apple Pay，卡片的付款方式只列實體卡（含感應）和網路。(4) 台灣虎航的 tigerpoints 回饋（2026 年國內指定通路 2.5%、2027 上半年 3%），只能在台灣虎航用，而且要先綁定 tigerclub 會員。(5) 國外交易服務費 1.5%（常見問題：「加收以每筆交易金額1.5%計算之國外交易服務費後結付(1%為信用卡國際組織收取之費用)」）。(6) 年費 688 元：首年設定電子帳單免年費，次年起要維持電子帳單且一年一般消費滿 12 次（正附卡合併）。 Rounding: 「本活動回饋以當期帳單新增交易之請款金額逐筆無條件捨去法計算至新臺幣元為止，並於次期帳單回饋」. Network Visa: the bank's card list shows 「VISA 支援：感應支付、Line Pay、街口支付」 in the 樂虎卡 block that links to ads/16.",
       "paymentMethods": [
         "physicalCard",
         "online"
@@ -25664,52 +28288,51 @@
       "shortName": "樂虎卡",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
-          "title": "台灣樂天信用卡 樂虎卡 卡片優惠說明與注意事項（活動期間 2026/1/7–2026/12/31）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "台灣樂天信用卡 樂虎卡 卡片優惠說明與注意事項（活動期間 2027/1/1–2027/6/30）",
           "url": "https://www.card.rakuten.com.tw/corp/ads/16.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 各項費用計算說明（國外交易手續費）",
           "url": "https://www.card.rakuten.com.tw/corp/disclosure/charges.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 常見問題（國外交易服務費 1.5%）",
           "url": "https://www.card.rakuten.com.tw/corp/support/faq.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
-          "title": "樂天信用卡 最新優惠活動（樂虎卡全新升級 2026/1/7–12/31，無 2027 年回饋條款）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "樂天信用卡 最新優惠活動（樂虎卡購票最高 85 折 2027/1/1–6/30）",
           "url": "https://www.card.rakuten.com.tw/corp/campaign/index.xhtml"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 卡片介紹（樂虎卡 VISA）",
           "url": "https://www.card.rakuten.com.tw/corp/product/index.xhtml"
         },
         {
-          "retrievedAt": "2026-12-22T11:30:00+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 日本旅遊專屬優惠",
           "url": "https://www.card.rakuten.com.tw/corp/japan-benefit/"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
           "title": "樂天信用卡 Visa卡旅日優惠大補帖（No.2479，由 Visa 提供）",
           "url": "https://www.card.rakuten.com.tw/corp/campaign/cpn.xhtml?code=2479"
         },
         {
-          "retrievedAt": "2026-12-25T08:25:17+08:00",
-          "title": "樂天信用卡 最新消息（無 2027 年樂虎卡回饋公告）",
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "樂天信用卡 最新消息",
           "url": "https://www.card.rakuten.com.tw/corp/news/index.xhtml"
         }
       ],
       "unmodelledBenefits": [
-        "新戶首刷禮：2026/7/1–12/31 線上申辦樂虎卡正卡，核卡後 45 天內一般消費滿 NT$3,000 送 300 tigerpoints（新戶＝申辦日前 180 日內未持有樂天卡正卡；要先綁定 tigerclub），不是刷卡金",
-        "台灣虎航購票優惠（2026/1/7–12/31）：透過樂虎卡專屬購票網頁、登入已綁定的虎航會員買來回機票最高 85 折（限 tigerlight 票價、名額有限）；正卡人生日當月最高 8 折加優先行李；出示實體樂虎卡優先登機。屬機票折扣，App 不估",
+        "新戶首刷禮：2027/1/1–6/30 線上申辦樂虎卡正卡，核卡後 45 天內一般消費滿 NT$3,000 送 300 tigerpoints（新戶＝申辦日前 180 日內未持有樂天卡正卡；要先綁定 tigerclub），不是刷卡金",
+        "台灣虎航購票優惠（2027/1/1–6/30）：透過樂虎卡專屬購票網頁、登入已綁定的虎航會員買來回機票最高 85 折（限 tigerlight 票價、名額有限）；出示實體樂虎卡優先登機。屬機票折扣，App 不估",
         "KKday 樂虎卡專屬折扣碼（2026/8/1–2027/3/31）：滿 NT$10,000 現折 1,050，屬折扣，App 不估",
         "日本旅遊優惠（樂天信用卡通用，官網「日本旅遊專屬優惠」）：指定店家出示優惠券刷樂天卡享折扣、日本租車 10% OFF、JAL ABC 行李宅配折 300 日圓等，屬店家折扣，App 不估",
-        "大魯閣：新戶首刷禮動滋幣、平日「天天樂虎卡日」優惠，App 不估",
         "Visa 卡旅日優惠大補帖（由 Visa 提供，樂天 Visa 卡適用）：購物前到 Visa Select 優選回饋網頁註冊報名（報名前之交易不適用）；日本藥妝店、電器城單筆刷卡憑證（不含稅）滿 2 萬日圓回饋 2 千日圓（至 2027/8/14，結帳時掃券碼、15 天內上傳憑證）、東京寶格麗酒店 3%、大丸／松阪屋等百貨指定品牌滿額回饋（至 2027/3/26）；限指定店家、要報名與上傳，App 不估。"
       ],
       "userConditions": [
@@ -30277,20 +32900,60 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-30k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 3 萬送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 First step of 「每滿30,000元，回饋600元」 (card page, 外幣消費 tab).",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 First step of 「每滿30,000元，回饋600元」 (card page, 外幣消費 tab).",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
           },
           "registration": {
-            "note": "官網沒公布開放時間；正卡持卡人須在刷卡消費當月到「信用卡活動登錄專區」登錄，未在當月登錄視同放棄。（卡片官網：「上述活動均須當月刷卡當月登錄」。）",
+            "note": "官網沒公布開放時間；正卡持卡人須在刷卡消費當月到「信用卡活動登錄專區」登錄，未在當月登錄視同放棄。（活動辦法：須於刷卡消費當月登錄，未於期間內登錄視同放棄。）",
             "required": true,
             "scope": "perMonth",
             "url": "https://ecard.feib.com.tw/ActivityPromotion/index.do"
@@ -30548,13 +33211,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-60k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 6 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 2 of 「每滿…30,000…回饋…600」: the month's total reaches 60,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 2 of 「每滿…30,000…回饋…600」: the month's total reaches 60,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -30820,13 +33523,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-90k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 9 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 3 of 「每滿…30,000…回饋…600」: the month's total reaches 90,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 3 of 「每滿…30,000…回饋…600」: the month's total reaches 90,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -31092,13 +33835,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-120k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 12 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 4 of 「每滿…30,000…回饋…600」: the month's total reaches 120,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 4 of 「每滿…30,000…回饋…600」: the month's total reaches 120,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -31364,13 +34147,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-150k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 15 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 5 of 「每滿…30,000…回饋…600」: the month's total reaches 150,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 5 of 「每滿…30,000…回饋…600」: the month's total reaches 150,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -31636,13 +34459,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-180k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 18 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 6 of 「每滿…30,000…回饋…600」: the month's total reaches 180,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 6 of 「每滿…30,000…回饋…600」: the month's total reaches 180,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -31908,13 +34771,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-210k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 21 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 7 of 「每滿…30,000…回饋…600」: the month's total reaches 210,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 7 of 「每滿…30,000…回饋…600」: the month's total reaches 210,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -32180,13 +35083,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-240k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 24 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 8 of 「每滿…30,000…回饋…600」: the month's total reaches 240,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 8 of 「每滿…30,000…回饋…600」: the month's total reaches 240,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -32452,13 +35395,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-270k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 27 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 9 of 「每滿…30,000…回饋…600」: the month's total reaches 270,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 9 of 「每滿…30,000…回饋…600」: the month's total reaches 270,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -32724,13 +35707,53 @@
               "field": "eligibility.regions",
               "quote": "歐洲地區國家實體商店刷卡不提供HAPPY GO點數，亦不列入外幣消費活動計算",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "每滿NT$30,000，回饋NT$600(回饋上限NT$6,000)",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "外幣消費定義為消費地非TW或TWN之交易，且刷卡有收取「國外交易清算手續費」之帳單交易納入回饋，刷卡交易範圍包含實體商店及國外網站",
+              "sourceIndex": 10
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "於歐洲地區國家(即英國、奧地利、比利時、保加利亞、克羅埃西亞、賽普勒斯、捷克、丹麥、愛沙尼亞、芬蘭、法國、德國、希臘、匈牙利、愛爾蘭、義大利、拉脫維亞、立陶宛、盧森堡、馬爾他、荷蘭、波蘭、葡萄牙、羅馬尼亞、斯洛伐克、斯洛維尼亞、西班牙、瑞典、冰島、列支敦斯登及挪威等國家消費)實體商店刷卡消費；惟歐洲地區上述國家網站消費回饋維持不變",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-fx-300k-2027h1",
           "kind": "milestone",
           "name": "外幣消費單月滿 30 萬再送 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。官網沒寫清楚：2027 上半年的活動辦法頁（ecard.feib.com.tw/Activity/2027H1OverSea/）2026/12/25 讀取時仍是 404，卡片官網沒定義「外幣消費」，也沒寫看消費日還是入帳日；App 照字面算在國外的消費、以消費當月計（「上述活動均須當月刷卡當月登錄」）。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 10 of 「每滿…30,000…回饋…600」: the month's total reaches 300,000.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。同一個月的外幣消費（以帳單新臺幣金額）每滿 30,000 元送 600 元，每月每戶上限 6,000 元；App 把每一級拆成一層（滿 3 萬、6 萬…30 萬，各 600 元），差 1 元就沒有下一級，零頭不累積。外幣消費＝消費地不是台灣而且帳單收了國外交易清算手續費，含國外網站，依消費日計（2027 上半年活動辦法：「外幣消費定義為消費地非TW或TWN之交易…」、「本行以消費日統計…」）；在國外選新臺幣結帳（DCC）也算。遠東快樂無限卡、快樂世界商務卡等高階卡不適用單月累積滿額活動，這裡只適用一般遠東快樂信用卡。歐洲地區國家（歐盟各國、英國、冰島、列支敦斯登、挪威）的實體商店消費不算外幣消費，網站消費照算；但門檻是同一個月所有外幣消費合計，App 沒辦法把歐洲網站消費和其他國家的消費合併算門檻，所以這幾國的消費都沒算進去。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Step 10 of 「每滿…30,000…回饋…600」: the month's total reaches 300,000.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
@@ -32795,20 +35818,55 @@
               "field": "eligibility.regions",
               "quote": "於日本、韓國、新加坡、泰國、美國單月累積滿60,000元，加贈600元(不累贈)",
               "sourceIndex": 0
+            },
+            {
+              "field": "window.start",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "window.end",
+              "quote": "活動期間：2027/1/1~2027/6/30",
+              "sourceIndex": 11
+            },
+            {
+              "field": "registration.required",
+              "quote": "正卡持卡人參加單月累積滿額活動及指定地區加碼活動，須於刷卡消費當月至「遠銀官網首頁→信用卡→信用卡優惠→信用卡活動登錄專區」登錄，未於期間內登錄，視同放棄回饋資格。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "period.dateBasis",
+              "quote": "本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。",
+              "sourceIndex": 10
+            },
+            {
+              "field": "fixedReward",
+              "quote": "日本、韓國、新加坡、泰國、美國單月累積滿NT$60,000，加贈NT$600",
+              "sourceIndex": 11
+            },
+            {
+              "field": "threshold.minimum",
+              "quote": "日本、韓國、新加坡、泰國、美國單月累積滿NT$60,000，加贈NT$600",
+              "sourceIndex": 11
+            },
+            {
+              "field": "eligibility.regions",
+              "quote": "單月累積滿額活動每月每戶限回饋一次，指定地區加碼回饋限商店登記之國別碼為日本、韓國、新加坡、泰國、美國為準，相關交易判斷最終以遠東商銀及國際組織的系統資料為準。",
+              "sourceIndex": 10
             }
           ],
           "fixedReward": 600,
           "id": "happy-region-bonus-2027h1",
           "kind": "milestone",
           "name": "日韓新泰美單月滿 6 萬加贈 600",
-          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。日本、韓國、新加坡、泰國、美國合計同一個月滿 60,000 元才加贈 600 元，不累贈、每月每戶限一次。官網沒寫清楚：2027 上半年活動辦法頁（2027H1OverSea）2026/12/25 讀取時仍是 404，卡片官網沒寫怎麼判定國家、看消費日還是入帳日；App 照字面以消費國家和消費當月計。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Stacks on the single-month steps.",
+          "notes": "每個月都要在消費當月登錄，沒登錄就沒有。日本、韓國、新加坡、泰國、美國合計同一個月滿 60,000 元才加贈 600 元，不累贈、每月每戶限一次。國家以商店登記的國別碼判定（「指定地區加碼回饋限商店登記之國別碼為日本、韓國、新加坡、泰國、美國為準」），依消費日計（「本行以消費日統計符合活動定義之外幣消費交易金額計算回饋之刷卡金。」）。官網這個活動沒有指定或排除付款方式，App 照字面算這張卡所有付款方式（實體卡、網路刷卡）。2027/7/1 起尚未公告。 Stacks on the single-month steps.",
           "paymentHint": "記得當月登錄",
           "period": {
             "dateBasis": "transactionDate",
             "type": "calendarMonth"
           },
           "registration": {
-            "note": "官網沒公布開放時間；正卡持卡人須在刷卡消費當月到「信用卡活動登錄專區」登錄，未在當月登錄視同放棄。（卡片官網：「上述活動均須當月刷卡當月登錄」。）",
+            "note": "官網沒公布開放時間；正卡持卡人須在刷卡消費當月到「信用卡活動登錄專區」登錄，未在當月登錄視同放棄。（活動辦法：須於刷卡消費當月登錄，未於期間內登錄視同放棄。）",
             "required": true,
             "scope": "perMonth",
             "url": "https://ecard.feib.com.tw/ActivityPromotion/index.do"
@@ -33068,6 +36126,16 @@
           "retrievedAt": "2026-12-25T08:25:17+08:00",
           "title": "遠東商銀 信用卡卡片總覽（遠東快樂信用卡卡面）",
           "url": "https://www.feib.com.tw/introduce/cardInfo?type=1"
+        },
+        {
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "遠東商銀 2027-1H遠銀卡海外消費 活動頁與注意事項",
+          "url": "https://ecard.feib.com.tw/Activity/2027H1OverSea/"
+        },
+        {
+          "retrievedAt": "2026-12-31T09:10:00+08:00",
+          "title": "2027-1H遠銀卡海外消費 活動頁圖片（單月累積滿額每滿 3 萬回饋 600、上限 6,000；日韓新泰美單月滿 6 萬加贈 600；2027/1/1~2027/6/30）",
+          "url": "https://ecard.feib.com.tw/Activity/2027H1OverSea/img/content_B1.png"
         }
       ],
       "unmodelledBenefits": [
@@ -37238,10 +40306,18 @@
       "tags": [
         "airline"
       ]
+    },
+    {
+      "id": "rakuten-tigerair-tigerair-tw",
+      "merchantKeys": [
+        "tigerair-taiwan"
+      ],
+      "name": "樂虎卡 台灣虎航（官網、APP、機上購物）",
+      "tags": []
     }
   ],
-  "note": "approved 2026-12-30T08:53:28+08:00 by mac",
-  "ruleSetVersion": "2026-12-30T08:53:28+08:00",
+  "note": "approved 2026-12-31T08:56:16+08:00 by telegram",
+  "ruleSetVersion": "2026-12-31T08:56:16+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }

@@ -4927,7 +4927,7 @@
       },
       "id": "esun-kumamon",
       "issuer": "玉山銀行",
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-31",
       "layers": [
         {
           "eligibility": {
@@ -5188,13 +5188,18 @@
               "field": "eligibility.merchants",
               "quote": "指定商店資格依信用卡帳單顯示之商店名稱認定，帳單名稱須包含指定商店名稱，始享加碼6%回饋。",
               "sourceIndex": 0
+            },
+            {
+              "field": "registration",
+              "quote": "玉山熊本熊卡|2027年第一季指定商店消費加碼6%活動登錄",
+              "sourceIndex": 4
             }
           ],
           "id": "kuma-designated-6-2027q1",
           "kind": "percentage",
           "name": "指定日韓商店加碼 6%",
           "notes": "陷阱：帳單上的店名要含指定店名（例如敘敘苑要有「JOJOEN」、松本清要有「MATSUMOTO KIYOSHI」）；開在百貨公司、購物中心、飯店、車站、美食街裡的分店，帳單看不出店名就不算（官網）。陷阱：樂天旅遊只限日文版網站訂房，切到中文版會變成台灣網站交易，不算（官網）。陷阱：指定商店 6% 不分日本、韓國、台灣（街口支付）與日本 PayPay，每期帳單合計上限 400 元（官網：「與其他日本、韓國指定商店加碼回饋合併計算」）；台灣街口支付的 6% 也吃這 400 元，App 看不到那些消費。陷阱：韓國的指定商店用熊本熊雙幣卡會以日圓結算（官網建議韓國用一般卡）。官網沒寫清楚：指定日本商店清單列了 SUICA、PASMO、ICOCA 交通卡儲值，但非一般消費公告把儲值卡儲值金列為非一般消費、共同注意事項又寫「活動門檻限新增一般消費」；App 照指定商店清單的字面給這些儲值 6%，日本一般消費 2.5% 那層照公告不給。官網沒寫清楚：條文只寫「持熊本熊卡刷…之消費」，沒提 Apple Pay，也沒排除；App 照字面算實體卡、Apple Pay 與網路刷卡，只排除官網寫明的玉山 Wallet 綁 PayPay。官網沒寫清楚：活動期間看消費日還是入帳日；App 照字面以消費日（活動期間內的消費）計。陷阱：2027/3/31 之後的指定商店活動官網還沒公布。 The 2027/1/1–3/31 designated stores of Japan and Korea (台日韓指定商店 list; the Taiwan part is 街口支付, a payment method the app does not model). Japan PayPay is the separate layer kuma-paypay-6-2027q1, same cap group and registration.",
-          "paymentHint": "2027/1/1 起先到 esun.co/7SJqP 登錄再刷；帳單店名要含指定店名",
+          "paymentHint": "先到 esun.co/7SJqP 登錄再刷（登錄後的消費才算）；帳單店名要含指定店名",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -5202,7 +5207,7 @@
           "rate": 0.06,
           "registration": {
             "afterRegistrationOnly": true,
-            "note": "官網沒公布開放時間：2027/1/1~2027/3/31 優惠總覽寫日本 6%「活動需登錄」，連到 esun.co/7SJqP（遊韓國、遊台灣的指定商店 6% 也連這裡，「加碼6%回饋需登錄，活動期間僅需登錄1次」）；2026/12/30 查時這個登錄頁顯示「活動尚未開放登錄」，官網沒寫何時開放。登錄完成後的消費才算（官網：「本活動須於完成活動登錄後方享指定商店加碼6%現金回饋」）。官網沒寫清楚：遊日本的「指定日本商店消費」寫「活動期間：2026/7/1~2026/12/31(活動延長至2027/3/31)」、「活動需登錄且活動期間內僅需登錄1次」，立即登錄連到 esun.co/Hppc9（那個登錄頁寫活動期間 2026/07/01 ~ 2026/12/31）；官網沒寫 2026 年在 Hppc9 的登錄是否涵蓋 2027/1–3 月。App 照 2027/1/1~2027/3/31 優惠總覽與台日韓指定商店的字面，以 7SJqP 為這一期的登錄。",
+            "note": "官網沒公布開放時間：2027/1/1~2027/3/31 優惠總覽、遊韓國、遊台灣與台日韓指定商店的 6% 都連到 esun.co/7SJqP（「加碼6%回饋需登錄，活動期間僅需登錄1次」）；這個登錄頁標題是「玉山熊本熊卡|2027年第一季指定商店消費加碼6%活動登錄」、活動期間 2027/01/01 ~ 2027/03/31，2026/12/30 查時顯示「活動尚未開放登錄」，2026/12/31 查時已可登錄，官網沒寫開放的時間。登錄完成後的消費才算（官網：「本活動須於完成活動登錄後方享指定商店加碼6%現金回饋」）。官網沒寫清楚：遊日本的「指定日本商店消費」寫「活動期間：2026/7/1~2026/12/31(活動延長至2027/3/31)」，立即登錄仍連到 esun.co/Hppc9（2026H2 的登錄頁，活動期間 2026/07/01 ~ 2026/12/31）；官網沒寫 2026 年在 Hppc9 的登錄是否涵蓋 2027/1–3 月。App 照登錄頁標題與 2027 年各區的字面，以 7SJqP 為這一期的登錄。",
             "required": true,
             "scope": "perCampaign",
             "url": "https://esun.co/7SJqP"
@@ -5297,6 +5302,11 @@
               "field": "eligibility.merchants.exclude",
               "quote": "儲值卡 (原電子票證) 儲值金 (含自動儲值) 及電子支付儲值 (含自動儲值) 儲值金。",
               "sourceIndex": 6
+            },
+            {
+              "field": "registration",
+              "quote": "玉山熊本熊卡|2027年第一季韓國實體消費2.5%活動登錄",
+              "sourceIndex": 7
             }
           ],
           "id": "kuma-kr-2_5-2027q1",
@@ -5310,7 +5320,7 @@
           },
           "rate": 0.025,
           "registration": {
-            "note": "須於 2027/3/31 前由正卡人登錄（官網：「本活動須於2027/3/31前完成登錄，活動期間內僅需登錄1次」）；韓國實體 2.5% 與指定商店 6% 要分別登錄。官網沒公布開放時間：2026/12/30 查時登錄頁 esun.co/voFp5 顯示「活動尚未開放登錄」。",
+            "note": "須於 2027/3/31 前由正卡人登錄（官網：「本活動須於2027/3/31前完成登錄，活動期間內僅需登錄1次」）；韓國實體 2.5% 與指定商店 6% 要分別登錄。登錄頁 esun.co/voFp5 標題是「玉山熊本熊卡|2027年第一季韓國實體消費2.5%活動登錄」。官網沒公布開放時間：2026/12/30 查時顯示「活動尚未開放登錄」，2026/12/31 查時已可登錄。",
             "required": true,
             "scope": "perCampaign",
             "url": "https://esun.co/voFp5"
@@ -5513,7 +5523,7 @@
           "kind": "percentage",
           "name": "日本 PayPay 指定商店 6%",
           "notes": "陷阱：指定商店 6% 不分日本、韓國、台灣（街口支付）與日本 PayPay，每期帳單合計上限 400 元（官網）。陷阱：PayPay 只給指定商店 6%，不給日本一般消費 2.5%（官網）。2027 年官網沒寫 PayPay 免收國外交易服務費，只寫「持熊本熊卡…於國外消費，皆需收取1.5%國外交易服務費」，App 扣 1.5%。官網沒寫清楚：活動期間看消費日還是入帳日；App 照字面以消費日（活動期間內的消費）計。 Same registration and cap group as kuma-designated-6-2027q1.",
-          "paymentHint": "用玉山 Wallet 綁熊本熊卡掃 PayPay（新臺幣扣款）；2027/1/1 起先到 esun.co/7SJqP 登錄",
+          "paymentHint": "用玉山 Wallet 綁熊本熊卡掃 PayPay（新臺幣扣款）；先到 esun.co/7SJqP 登錄",
           "period": {
             "dateBasis": "postingDate",
             "type": "billingCycle"
@@ -5522,7 +5532,7 @@
           "registration": {
             "afterRegistrationOnly": true,
             "coveredBy": "kuma-designated-6-2027q1",
-            "note": "日本 PayPay 是 2027/1/1 起的指定商店之一（官網：「玉山Wallet綁定日本PayPay(以新臺幣扣款)」），和指定商店 6% 同一個登錄（esun.co/7SJqP，「活動期間內僅需登錄1次」）；登錄完成後的消費才算。官網沒公布開放時間（2026/12/30 查時顯示「活動尚未開放登錄」）。",
+            "note": "日本 PayPay 是 2027/1/1 起的指定商店之一（官網：「玉山Wallet綁定日本PayPay(以新臺幣扣款)」），和指定商店 6% 同一個登錄（esun.co/7SJqP，「活動期間內僅需登錄1次」）；登錄完成後的消費才算。官網沒公布開放時間（2026/12/30 查時顯示「活動尚未開放登錄」，2026/12/31 查時已可登錄）。",
             "required": true,
             "scope": "perCampaign",
             "url": "https://esun.co/7SJqP"
@@ -5537,7 +5547,7 @@
       ],
       "name": "玉山熊本熊卡",
       "network": "JCB",
-      "notes": "【把關重點】(1) 日本一般消費 2.5% 到 2027/6/30（官網「活動延長至2027/6/30」），無上限；日本便利商店與交通卡儲值依非一般消費公告不給 2.5%。(2) 指定日本商店 6%：2026 年每期上限 500 元、登錄 esun.co/Hppc9；2027/1/1~3/31 每期上限 400 元，日本、韓國、台灣指定商店與日本 PayPay 合計，官網總覽連到 esun.co/7SJqP 登錄（2026/12/25 顯示「活動尚未開放登錄」，官網沒公布開放時間）；遊日本頁寫同一活動「延長至2027/3/31」、立即登錄仍連 Hppc9，兩處沒說清楚，App 以 7SJqP 為 2027 年的登錄。兩期都「完成活動登錄後方享」。(3) 2027/1/1~3/31 韓國實體消費累積滿 NT$6,666 享 2.5%，要另外登錄 esun.co/voFp5（尚未開放）。(4) 國外交易服務費 1.5%；PayPay 只寫 2026 年免收，App 一律扣 1.5%。(5) Apple Pay：條文沒排除，App 算；玉山 Wallet 綁 PayPay 不給 2.5%。(6) 回饋於當期帳單折抵、逐筆無條件捨去；商店晚請款跨到不同期帳單不合併計算。(7) 雙幣卡在國外以日圓繳款，韓國消費也以日圓結算。 Foreign fee: 「持熊本熊卡(含一般卡與雙幣卡)於國外消費，皆需收取1.5%國外交易服務費。」. Rounding: 「每期帳單現金回饋採逐筆消費無條件捨去法計算至新臺幣元」. Apple Pay is supported by the card (product page FAQ); Google Pay is not supported for JCB cards. Read 2026-12-25 with curl (full text): product page, Japan and PayPay event pages, FAQ, the three registration pages (Hppc9 KU2607, 7SJqP KU2612, voFp5 KU2701) and the exclusion notice.",
+      "notes": "【把關重點】(1) 日本一般消費 2.5% 到 2027/6/30（官網「活動延長至2027/6/30」），無上限；日本便利商店與交通卡儲值依非一般消費公告不給 2.5%。(2) 指定日本商店 6%：2026 年每期上限 500 元、登錄 esun.co/Hppc9；2027/1/1~3/31 每期上限 400 元，日本、韓國、台灣指定商店與日本 PayPay 合計，官網總覽連到 esun.co/7SJqP 登錄（2026/12/31 已可登錄，官網沒公布開放時間）；遊日本頁寫同一活動「延長至2027/3/31」、立即登錄仍連 Hppc9，兩處沒說清楚，App 以 7SJqP 為 2027 年的登錄。兩期都「完成活動登錄後方享」。(3) 2027/1/1~3/31 韓國實體消費累積滿 NT$6,666 享 2.5%，要另外登錄 esun.co/voFp5（2026/12/31 已可登錄）。(4) 國外交易服務費 1.5%；PayPay 只寫 2026 年免收，App 一律扣 1.5%。(5) Apple Pay：條文沒排除，App 算；玉山 Wallet 綁 PayPay 不給 2.5%。(6) 回饋於當期帳單折抵、逐筆無條件捨去；商店晚請款跨到不同期帳單不合併計算。(7) 雙幣卡在國外以日圓繳款，韓國消費也以日圓結算。 Foreign fee: 「持熊本熊卡(含一般卡與雙幣卡)於國外消費，皆需收取1.5%國外交易服務費。」. Rounding: 「每期帳單現金回饋採逐筆消費無條件捨去法計算至新臺幣元」. Apple Pay is supported by the card (product page FAQ); Google Pay is not supported for JCB cards. Read 2026-12-31 with curl (full text): product page, Japan and PayPay event pages, FAQ, the three registration pages (Hppc9 KU2607, 7SJqP KU2612, voFp5 KU2701) and the exclusion notice.",
       "paymentMethods": [
         "physicalCard",
         "applePay",
@@ -5552,43 +5562,43 @@
       "shortName": "熊本熊",
       "sources": [
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
           "title": "玉山熊本熊卡｜玉山銀行（產品頁：優惠總覽、遊日本、遊韓國、遊台灣、綁PayPay、台日韓指定商店、注意事項）",
           "url": "https://www.esunbank.com/zh-tw/personal/credit-card/intro/bank-card/kumamon_card"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
           "title": "2026年玉山熊本熊卡-日本旅遊消費最高享8.5%回饋",
           "url": "https://event.esunbank.com.tw/credit/kumamon-card/japan-discount.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
           "title": "2026年玉山熊本熊卡-日本PayPay享5%優惠！",
           "url": "https://event.esunbank.com.tw/credit/kumamon-card/japan-discount-paypay.html"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
           "title": "玉山熊本熊卡 熊友問答 FAQ",
           "url": "https://event.esunbank.com.tw/credit/kumamon-card/faq.html"
         },
         {
-          "retrievedAt": "2026-12-30T02:00:00+08:00",
-          "title": "玉山熊本熊卡 2027/1–3 月指定商店加碼 6% 活動登錄頁（KU2612；官網連結 esun.co/7SJqP 轉到這裡；2026/12/30 仍顯示「活動尚未開放登錄」）",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
+          "title": "玉山熊本熊卡｜2027年第一季指定商店消費加碼6%活動登錄（KU2612；官網連結 esun.co/7SJqP 轉到這裡；2026/12/30 顯示「活動尚未開放登錄」，2026/12/31 已可登錄）",
           "url": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=KU2612&mac=7b1ed9e40961358206536e82be91e9f1a90e59304bb6d3369e15ca3152aa1245&PRJCD=ACTIVITY"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
           "title": "玉山熊本熊卡｜2026H2指定日本商店消費加碼6%活動登錄（遊日本的「立即登錄」連結）",
           "url": "https://esun.co/Hppc9"
         },
         {
-          "retrievedAt": "2026-12-25T08:19:25+08:00",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
           "title": "玉山信用卡 / 簽帳金融卡一般消費不包含的項目公告（公告日期 2026年12月1日）",
           "url": "https://event.esunbank.com.tw/credit/notice/index.html"
         },
         {
-          "retrievedAt": "2026-12-30T02:00:00+08:00",
-          "title": "玉山熊本熊卡 2027/1–3 月韓國實體消費 2.5% 活動登錄頁（KU2701；官網連結 esun.co/voFp5 轉到這裡；2026/12/30 仍顯示「活動尚未開放登錄」）",
+          "retrievedAt": "2026-12-31T10:05:01+08:00",
+          "title": "玉山熊本熊卡｜2027年第一季韓國實體消費2.5%活動登錄（KU2701；官網連結 esun.co/voFp5 轉到這裡；2026/12/30 顯示「活動尚未開放登錄」，2026/12/31 已可登錄）",
           "url": "https://card.esunbank.com.tw/EsunCreditweb/txnservice/Activity/RegisterEvent?EventId=KU2701&mac=a18db6cddc55bc210b040f66bb5b31e3a1204db563e677d78c105d259c14cb41&PRJCD=ACTIVITY"
         }
       ],
@@ -40316,8 +40326,8 @@
       "tags": []
     }
   ],
-  "note": "approved 2026-12-31T08:56:16+08:00 by telegram",
-  "ruleSetVersion": "2026-12-31T08:56:16+08:00",
+  "note": "approved 2026-12-31T10:05:10+08:00 by telegram",
+  "ruleSetVersion": "2026-12-31T10:05:10+08:00",
   "schemaVersion": 1,
   "timezone": "Asia/Taipei"
 }
